@@ -22,8 +22,9 @@ Important to make the data understandable for users that rely on assistive techn
 - Use **table headers** to describe the columns and rows.
 - If possible, give the table a **caption** to describe the purpose of the table. If that is not possible, add a **heading** just above the table with a heading level that fits within the [heading structure]({{site.baseurl}}/docs/topics/content/headings/) of the page.
 
-{: .info .callout }
+<div markdown="block" class="callout callout-info">
 How to create tables in frontend development is addressed in the “Frontend code” section [Tables in code]({{site.baseurl}}/docs/topics/code/tables/).
+</div>
 
 <table>
 <caption>The cities of WordCamp Europe</caption>

@@ -12,8 +12,9 @@ For error messages, the same applies as for descriptions: the best location is a
 
 How to do this is described in the guideline [Place descriptions between label and form field]({{site.baseurl}}/docs/topics/forms/descriptions/location-description/).
 
-{: .callout .info }
+<div markdown="block" class="callout callout-info">
 Note: Placing the message above the form field is **best practice** and not a WCAG requirement.
+</div>
 
 ## Resources
 

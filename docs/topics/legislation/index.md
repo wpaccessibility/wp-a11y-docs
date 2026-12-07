@@ -24,8 +24,9 @@ In most legislation, the same basis for compliance is used: WCAG, the Web Conten
 
 For example, if you sell to customers in the U.S., you need to look at the Americans with Disabilities Act. For the European Union, the European Accessibility Act applies. Both ultimately refer to WCAG as the technical standard for accessibility. Other than meeting those standards, you may have other obligations as well, like accessibility statements and self-reporting of known barriers.
 
-{: .callout .info }
+<div markdown="block" class="callout callout-info">
 **Note**: if you are building a WordPress plugin or theme, your software may be used in any jurisdiction. Your WordPress Admin dashboard interfaces as well as public-facing outputs should conform to WCAG. Your customers may need your application to meet their local accessibility standards in to legally use it.
+</div>
 
 ## The Americans with Disabilities Act
 

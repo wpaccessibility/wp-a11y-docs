@@ -31,9 +31,10 @@ These are tools built to offer in-editor or content-specific accessibility suppo
 
 ## Criteria for inclusion on this page
 
-{: .callout .info }
+<div markdown="block" class="callout callout-info">
 Do you want to add your plugin to this list?
 Please [contact the Documentation Team]({{site.baseurl}}/docs/about/contact/) or open an [issue on GitHub](https://github.com/wpaccessibility/wp-a11y-docs/issues) with your request.
+</div>
 
 The plugin:
 

@@ -22,8 +22,9 @@ A [legend](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/
 </fieldset>
 ```
 
-{: .callout .info }
+<div markdown="block" class="callout callout-info">
 **Info:** Screen readers read the information in variable ways; most announce the legend text when you reach the first field in a fieldset. The legend should be short and descriptive because some screen readers will announce it on every form field within the group.
+</div>
 
 ## Heading in a legend
 

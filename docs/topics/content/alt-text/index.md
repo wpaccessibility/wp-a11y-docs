@@ -14,8 +14,9 @@ contributors:
 
 The alternative text or “alt text” is used to provide an alternative to an image for users who can’t see it. Screen readers will announce that alternative text, so visitors that can not see the image will also know what it shows and won’t miss information. How do you add good alt text in your WordPress content?
 
-{: .info .callout }
+<div markdown="block" class="callout callout-info">
 How to implement and name images in development is addressed in the "Frontend code" section [Images]({{site.baseurl}}/docs/topics/code/images/) of this documentation.
+</div>
 
 ## The alternative text describes the purpose of an image
 

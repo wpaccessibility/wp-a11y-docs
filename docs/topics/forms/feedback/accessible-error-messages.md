@@ -32,8 +32,9 @@ Only ask for information you truly need in order to process the request. The few
 
 Be clear about why you need sensitive personal information, such as an identification number, race, religion or medical data. Check your local legislation to see if you are allowed to request such private information in an open online form.
 
-{: .callout  .info }
+<div markdown="block" class="callout callout-info">
 In the Netherlands there are strict rules about [when to ask for a citizen service number](https://www.rijksoverheid.nl/onderwerpen/privacy-en-persoonsgegevens/vraag-en-antwoord/welke-organisaties-mogen-mijn-burgerservicenummer-bsn-gebruiken#:~:text=Alle%20overheidsorganisaties%20mogen%20gebruik%20maken%20van%20uw%20burgerservicenummer%20(BSN)). Canada has similar rules governing [how you can request Personally Identifying Information (PII)](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/).
+</div>
 
 
 ### How will I ask for this information?
@@ -52,8 +53,9 @@ For a deep dive into asking for dates in forms, see the GOV.UK Design System pat
 
 Don't force the user to enter information (like an email address) more than once, or expect them to remember entries entered on previous screens, like in a multistep form.
 
-{: .callout  .info }
+<div markdown="block" class="callout callout-info">
 This success criterion was added in [WCAG 2.2: 3.3.7 Redundant Entry](https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html).
+</div>
 
 ### What information can I provide in advance to help the user?
 

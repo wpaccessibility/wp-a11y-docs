@@ -12,8 +12,9 @@ A description should be short and to-the-point. But what if you need to add long
 
 ## Description decision tree in 6 questions.
 
-{: {: .callout .info }
+<div markdown="block" class="callout callout-info">
 Rich text in this context means: additional structure or interactive functionality like links, buttons, lists, headings or for example tooltips.
+</div>
 
 ### Question 1: Does the information apply to all form fields?
 

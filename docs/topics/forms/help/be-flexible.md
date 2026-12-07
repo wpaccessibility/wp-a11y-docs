@@ -10,8 +10,9 @@ description: Be flexible in accepting the data a user fills out in a field.
 
 "Be flexible in accepting the data a user fills out in a field. If it's not exactly in the format you want, change it for them in the code.
 
-{: .info .callout}
+<div markdown="block" class="callout callout-info">
 **Note**: this is best practice and not a WCAG requirement.
+</div>
 
 ## Date formats
 

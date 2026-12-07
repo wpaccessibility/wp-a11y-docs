@@ -17,8 +17,9 @@ You may think that you’re not including any images in your project. Possibly t
 
 All of these images require accessibility considerations. The W3C offers a [useful decision tree to help you decide](https://www.w3.org/WAI/tutorials/images/decision-tree/) what kind of text you need for an image. If your image is conveying information or activating a control, it’s going to need some form of [accessible name]({{site.baseurl}}/docs/topics/code/accessible-name).
 
-{: .info .callout }
+<div markdown="block" class="callout callout-info">
 This page addresses the alternative text and accessible names for images in development. How to write good alt text and add them to content is addressed in the "Content and Images" section [Alternative text for images in the content]({{site.baseurl}}/docs/topics/content/alt-text/) of this documentation.
+</div>
 
 ## Alternative text on an img
 

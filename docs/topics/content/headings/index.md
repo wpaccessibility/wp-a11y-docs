@@ -26,8 +26,9 @@ Use other heading levels from `h2` to `h6` to divide your content into meaningfu
 
 Choose heading levels by their meaning, not by their visible size. This way, artificial intelligence (AI) agents, search engines and screen readers understand the structure and meaning of the content better. 
 
-{: .info .callout }
+<div markdown="block" class="callout callout-info">
 How to implement headings in development is addressed in the “Frontend code” section [Heading structure in theme development]({{site.baseurl}}/docs/topics/code/heading-structure/).
+</div>
 
 ### Best practices for headings summarized
 
@@ -82,8 +83,9 @@ Use the browser tool **HeadingsMap** to test the heading structure of an entire 
 - [Headings Map toolbar for Chrome](https://chrome.google.com/webstore/detail/headingsmap/flbjommegcjonpdmenkdiocclhjacmbi?hl=en)
 - [Headings Map toolbar for Firefox](https://addons.mozilla.org/en-US/firefox/addon/headingsmap/)
 
-{: .callout .info }
+<div markdown="block" class="callout callout-info">
 **Note**: If you use a headings validation tool, a warning may pop up when the first heading is not an H1. This only applies when your web page needs to comply with WCAG 2 AAA (triple A). The global web standard is WCAG 2 AA (double A) and starting with an H2 (such as in the navigation) is allowed at the AA standard.
+</div>
 
 ## Resources
 

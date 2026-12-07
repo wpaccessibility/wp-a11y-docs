@@ -16,8 +16,9 @@ This overrides the natural order of visual and keyboard focus and can be confusi
 
 Do not make decisions for your users on how to read or operate a web page. Make the visible and keyboard focus predictable and sequential.
 
-{: .info .callout}
+<div markdown="block" class="callout callout-info">
 The only possible accessible use for the attribute `autofocus` can be by moving the focus after opening a [`<dialog>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog#additional_notes).
+</div>
 
 ## How to test for autofocus
 

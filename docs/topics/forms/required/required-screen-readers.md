@@ -51,9 +51,9 @@ If you decide to use `required`, also use `novalidate` on the form element to pr
 <form action="some-url" novalidate>
 ```
 
-{: .callout .info }
+<div markdown="block" class="callout callout-info">
 **Note:** The use of `aria-invalid` is addressed in [Provide feedback to screen reader users on form errors]({{site.baseurl}}/docs/topics/forms/feedback/screen-reader-feedback/). 
-
+</div>
 
 ## Resources
 
@@ -74,9 +74,10 @@ By indicating required fields, you meet WCAG success criterion [3.3.2 Labels or 
 
 Gravity Forms adds `aria-required="true"` to required fields.
 
-{: .callout .info }
+<div markdown="block" class="callout callout-info">
 **Help wanted:** We'd like to invite people familiar with form plugins to help us add instructions for WordPress form plugins. Like possibilities, settings and screenshots.
 Please [contact us]({{site.baseurl}}/docs/about/contact/) if you want to help us with this additional content.
+</div>
 
 {: .resource-h3}
 ### Other resources

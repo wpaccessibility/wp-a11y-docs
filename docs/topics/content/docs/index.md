@@ -14,8 +14,9 @@ contributors:
 
 "Digital documents" refers to all digital documents that are not rendered as web pages. When you add a digital document as a download to your content, users must be able to access and read it.
 
-{: .callout .info }
+<div markdown="block" class="callout callout-info">
 **Note**: This website is primarily about web accessibility. In this page we briefly explain what is important for PDFs (Portable Document Format) and point you to resources specialized in accessibility for digital documents.
+</div>
 
 All [WCAG success criteria for web content](https://www.w3.org/WAI/WCAG22/quickref/) also apply for digital documents if they are included in a website that needs to comply to WCAG. 
 

@@ -35,8 +35,9 @@ When using `autocomplete`, it is important that the label always remains visible
 />
 ```
 
-{: .callout .info }
+<div markdown="block" class="callout callout-info">
 Note: `aria-autocomplete` has a different purpose and usage than autocomplete on form fields. [aria-autocomplete is used in web components](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-autocomplete), for example to indicate that suggestions are available for search results.
+</div>
 
 ## Pre-fill known information where possible
 
@@ -54,9 +55,10 @@ This doesn't address 'autocomplete', but it is related: if the user is logged in
 
 Gravity Forms information about autocomplete: [Accessibility Checklist for Gravity Forms](https://docs.gravityforms.com/accessibility-checklist-for-gravity-forms/#h-advanced) and [Accessibility Guide for Developers](https://docs.gravityforms.com/accessibility-for-developers/#h-autocomplete).
 
-{: .callout .info }
+<div markdown="block" class="callout callout-info">
 **Help wanted:** We want to invite people familiar with form plugins to help us add instructions for WordPress form plugins, including options, settings, and screenshots.
 Please [contact us]({{site.baseurl}}/docs/about/contact/) if you want to help us with this additional content.
+</div>
 
 {: .resource-h3}
 ### Other resources

@@ -41,8 +41,9 @@ If a user is **zoomed in** the messages may fall outside the viewport or be over
 
 Another concern is that **screen reader users** won't receive the message at all if it isn't announced using, for example, `aria-live="polite"` or `role="status"`.
 
-{: .callout .info}
+<div markdown="block" class="callout callout-info">
 Adrian Roselli wrote an extensive article [Defining ‘Toast’ Messages](https://adrianroselli.com/2020/01/defining-toast-messages.html) about its accessibility issues.
+</div>
 
 These are not only accessibility concerns but also usability issues.
 

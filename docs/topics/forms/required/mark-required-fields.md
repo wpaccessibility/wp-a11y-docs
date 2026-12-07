@@ -47,9 +47,10 @@ By indicating required fields, you meet WCAG success criterion [3.3.2 Labels or 
 
 Gravity Forms adds the possibility to select "Required" with each form field. In the form settings you can choose the type of Required Field Indicator. The explanation of this indicator is added automatically above the form.
 
-{: .callout .info }
+<div markdown="block" class="callout callout-info">
 **Help wanted:** We want to invite people familiar with form plugins to help us add instructions for WordPress form plugins, including options, settings, and screenshots.
 Please [contact us]({{site.baseurl}}/docs/about/contact/) if you want to help us with this additional content.
+</div>
 
 {: .resource-h3}
 ### Other resources

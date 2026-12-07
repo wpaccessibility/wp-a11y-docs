@@ -32,8 +32,9 @@ According to the MDN [HTML tabindex global attribute](https://developer.mozilla.
 
 How to test with a keyboard is described with [Keyboard navigation testing]({{site.baseurl}}/docs/testing/keyboard/) in this documentation. 
 
-{: .info .callout }
+<div markdown="block" class="callout callout-info">
 **Note**: When you create different layouts for different views, always check if the tab order stays logical and predictable in every view.
+</div>
 
 ## Examples
 

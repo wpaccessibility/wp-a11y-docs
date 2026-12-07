@@ -171,9 +171,10 @@ Giving a form control an accessible name is necessary to meet the WCAG success c
 
 Gravity Forms accessibility documentation: [Labels and Placeholders](https://docs.gravityforms.com/accessibility-for-developers/#h-labels-and-placeholders).
 
-{: .callout .info }
+<div markdown="block" class="callout callout-info">
 **Help wanted:** We want to invite people familiar with form plugins to help us add instructions for WordPress form plugins, including options, settings, and screenshots.
 Please [contact us]({{site.baseurl}}/docs/about/contact/) if you want to help us with this additional content.
+</div>
 
 {: .resource-h3}
 ### Other resources

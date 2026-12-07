@@ -12,8 +12,9 @@ Headings are the backbone of your content structure and describe the content on 
 
 Visually, it only matters that these are set off in design. Using appropriate heading levels is the screen reader equivalent of good visual design: if headings are not present, then all the text is undifferentiated – if headings are used inappropriately, then content doesn’t make sense.
 
-{: .info .callout }
+<div markdown="block" class="callout callout-info">
 How to use headings in the editor is addressed in the “Content and images” section [Using headings in content]({{site.baseurl}}/docs/topics/content/headings/).
+</div>
 
 ## Rules of thumb for headings in theme development
 
@@ -52,8 +53,9 @@ Use the browser tool **HeadingsMap** to test the heading structure of an entire 
 
 Are you testing the heading structure for an accessibility-ready WordPress theme? Please follow the testing procedure outlined in the Theme Accessibility Guidelines under [Headings with meaningful structure]({{site.baseurl}}/docs/accessibility-ready/theme-guidelines/headings-structure/).
 
-{: .callout .info }
+<div markdown="block" class="callout callout-info">
 **Note**: If you use a headings validation tool, a warning may pop up when the first heading is not an H1. This only applies when your web page needs to comply with WCAG 2 AAA (triple A). The global web standard is WCAG 2 AA (double A) and starting with an H2 (such as in the navigation) is allowed at the AA standard.
+</div>
 
 ## Resources
 

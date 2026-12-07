@@ -35,8 +35,9 @@ Provide an outline or border with:
 - a color contrast ratio of at least 3:1 against adjacent colors;
 - a color contrast ratio of at least 3:1 between the same pixels in the focused and unfocused states.
 
-{: .info .callout }
+<div markdown="block" class="callout callout-info">
 The topic [Styling hover and focus]({{site.baseurl}}/docs/topics/design/focus-hover/), in the section Design and user experience of this documentation, also addresses the design guidelines of keyboard focus and mouse hover.
+</div>
 
 ## CSS :focus-visible
 

@@ -10,8 +10,9 @@ description: Options and code available for creating content in this documentati
 
 This page lists the options and code available for creating content in this documentation.
 
-{: .callout  .info }
+<div markdown="block" class="callout callout-info">
 **Please note:** WordPress.org provides a lot of style guides for documentation: [WordPress Style Guides - highlights](https://make.wordpress.org/docs/style-guide/welcome/highlights/). We value most of all: be [kind and professional]({{site.baseurl}}/docs/about/contribute/CODE_OF_CONDUCT/) in your text and please write the text yourself or make sure the reader knows who you are citing.
+</div>
 
 ## Headings
 ```markdown
@@ -178,7 +179,7 @@ For larger pieces of content, you can add to a `<p>`, `<div>`or even a landmark,
 ## Callouts
 
 ```markdown
-{: .callout  .info }
+<div markdown="block" class="callout callout-info">
 **Info:** This is an informational message and uses the “info” callout.
 
 {: .callout  .tip }
@@ -202,8 +203,9 @@ The title of the callout will be "Example".
 
 ```
 
-{: .callout  .info }
+<div markdown="block" class="callout callout-info">
 **Info:** This is an informational message and uses the “info” callout.
+</div>
 
 {: .callout  .tip }
 **Tip:** Use the “tip” callout to highlight tips.
@@ -225,9 +227,9 @@ The title of the callout will be "Example".
 
 ### Labels
 
-{: .callout  .info }
+<div markdown="block" class="callout callout-info">
 **Please note:** These are not form labels, but text labels.
-
+</div>
 
 ```markdown
 {: .label .label-blue }
