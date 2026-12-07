@@ -27,8 +27,9 @@ For WordPress, we aim to meet [WCAG accessibility guidelines](https://www.w3.org
 
 In the section [Accessibility standards and best practice]({{site.baseurl}}/docs/topics/code/) you’ll find documentation and resources.
 
-{: .callout .alert }
+<div markdown="block" class="callout callout-alert">
 **Note**: automated testing is not perfect. Automated testing doesn't catch all accessibility issues and can give false positives. Additional manual testing is always required.
+</div>
 
 ## The main topics to check
 

@@ -52,8 +52,9 @@ A legend can contain a heading. Make sure that the heading level fits correctly 
 </fieldset>
 ```
 
-{: .callout .alert }
+<div markdown="block" class="callout callout-alert">
 **Alert:** The reverse is not true: a heading may not contain a `legend`, because the `legend` needs to be an immediate child of the `fieldset`.
+</div>
 
 ```html
 <!-- this is invalid code, do not use -->

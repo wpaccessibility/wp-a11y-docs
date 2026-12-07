@@ -32,8 +32,9 @@ This page lists the options and code available for creating content in this docu
 ##### This is an H5 heading
 ###### This is an H6 heading
 
-{: .callout  .alert }
+<div markdown="block" class="callout callout-alert">
 **Alert:** In blog posts the H1 is added by the template (see [Write or edit documentation]({{site.baseurl}}/docs/about/contribute/write/#content-structure-of-a-blogpost)).
+</div>
 
 ## Summary in a larger text font.
 
@@ -187,8 +188,9 @@ For larger pieces of content, you can add to a `<p>`, `<div>`or even a landmark,
 **Tip:** Use the “tip” callout to highlight tips.
 </div>
 
-{: .callout  .alert }
+<div markdown="block" class="callout callout-alert">
 **Alert:** The “alert” callout is for alerting readers to important messages.
+</div>
 
 {: .callout  .warning }
 **Warning:** When something is particularly precarious, use the “warning” callout.
@@ -213,8 +215,9 @@ The title of the callout will be "Example".
 **Tip:** Use the “tip” callout to highlight tips.
 </div>
 
-{: .callout  .alert }
+<div markdown="block" class="callout callout-alert">
 **Alert:** The “alert” callout is for alerting readers to important messages.
+</div>
 
 {: .callout  .warning }
 **Warning:** When something is particularly precarious, use the “warning” callout.

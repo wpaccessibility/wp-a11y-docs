@@ -137,9 +137,9 @@ Read the full explanation:
 - [A link on a logo in the header, what should the alt-text be?](https://www.htmhell.dev/adventcalendar/2024/1/) by Rian Rietveld on HTMhell.
 - [The accessible name of a link on a logo in the header, in Dutch](https://nldesignsystem.nl/blog/toegankelijke-naam-link-logo-header/) on NL Design System.
 
-{: .alert .callout }
+<div markdown="block" class="callout callout-alert">
 **Please note**: There are regional differences on how to interpret the WCAG success criterion [2.4.4 Link Purpose (In Context)](https://www.w3.org/WAI/WCAG22/quickref/#link-purpose-in-context) in this case. Please consult your accessibility expert on their opinion about what the accessible name of a link to home on a logo in the header should be. 
-
+</div>
 
 ## Icons
 

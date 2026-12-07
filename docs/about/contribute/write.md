@@ -8,8 +8,9 @@ description: How to write new content for this documentation.
 
 # Write documentation
 
-{: .callout  .alert }
+<div markdown="block" class="callout callout-alert">
 **Alert:** Before you start writing new documentation, please let us know that you’d like to work on it, so we can assign the task to you. Content written without contacting the project leads first, will not be reviewed.
+</div>
 
 We keep track of the work on the documentation in the project board [WP A11y docs](https://github.com/orgs/wpaccessibility/projects/3).
 

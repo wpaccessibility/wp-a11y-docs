@@ -72,8 +72,9 @@ Learn more [about Web Accessibility Directive](https://digital-strategy.ec.europ
 
 In Europe, a standard that is relevant for WAD as well as the EAA is EN 301 549. “EN” stands for European Norm, and it contains accessibility requirements for ICT products and services. For almost all requirements that apply to websites and apps, EN 301 549 references WCAG 2. EN 301 549 also contains requirements beyond websites and apps, such as closed software, real-time communication devices and stationary hardware . 
 
-{: .callout .alert}
+<div markdown="block" class="callout callout-alert">
 **Fair warning**: meeting all the success criteria for WCAG 2.1 or 2.2 will not ensure presumption of conformity with WAD or EAA, since EN 301 549 has extra requirements. So it's an important document to keep an eye on.
+</div>
 
 Find the most [recent version of EN 301 549 (pdf)](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf)
 

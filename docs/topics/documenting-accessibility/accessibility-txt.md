@@ -15,8 +15,9 @@ An `accessibility.txt` file is a file that can be included in plugins and themes
 
 When completed thoroughly, this file helps website owners make informed decisions when choosing plugins and themes. The file is most helpful when it clearly describes accessibility audit status, testing methodology, and included accessibility features. It also provides information on reporting accessibility issues, making it easier to ensure websites remain compliant with accessibility standards over time, and developers can be notified of issues as they are identified.
 
-{: .callout .alert }
+<div markdown="block" class="callout callout-alert">
 As of **June 30th, 2026**, Accessibility Ready themes must include an `accessibility.txt` file that adheres to the WordPress theme accessibility readme standard described below.
+</div>
 
 ## Required Format
 

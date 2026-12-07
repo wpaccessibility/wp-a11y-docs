@@ -22,9 +22,9 @@ Assuming that you only request essential information in forms, most fields will 
     </figcaption>
 </figure>
 
-{: .callout .alert }
+<div markdown="block" class="callout callout-alert">
 **Note for developers**: for screen reader users, the indication if a field is required must be added in the code with a form field. Learn how to [Indicate required fields for screen readers]({{site.baseurl}}/docs/topics/forms/required/required-screen-readers/).
-
+</div>
 
 ## Resources
 

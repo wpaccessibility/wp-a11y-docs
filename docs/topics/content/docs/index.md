@@ -48,8 +48,9 @@ The list of software which is able to export a PDF is quite long. In the export 
 - [Create accessible PDFs](https://support.microsoft.com/en-us/accessibility/office-accessibility/create-accessible-pdfs) by Microsoft.
 - [Create and verify PDF accessibility (Acrobat Pro)](https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html) by Adobe for Acrobat Pro.
 
-{: .callout .alert }
+<div markdown="block" class="callout callout-alert">
 **Note**: Google Docs doesn’t support the export of a tagged and accessible PDF natively; they will require the help of a plugin.
+</div>
 
 ## Resources
 

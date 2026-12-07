@@ -8,8 +8,9 @@ nav_order: 3
 
 # Post Excerpts
 
-{: .callout .alert }
+<div markdown="block" class="callout callout-alert">
 **Alert:** This content will be updated with more modern ways to address accessibility in post excerpts.
+</div>
 
 ## Excerpt block
 

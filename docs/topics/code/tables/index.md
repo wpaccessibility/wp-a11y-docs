@@ -34,8 +34,9 @@ The `<caption>` describes the purpose of the table. It is read out by screen rea
 
 If a caption is not possible, add a heading just above the table with a heading level that fits within the [heading structure]({{site.baseurl}}/docs/topics/content/headings/) of the page.
 
-{: .callout .alert }
-**Beware**: Using `<summary>` in a table is deprecated in HTML5 and should no longer be used.
+<div markdown="block" class="callout callout-alert">
+**Beware**: Using `<div>` in a table is deprecated in HTML5 and should no longer be used.
+</div>
 
 ### Use table headers
 

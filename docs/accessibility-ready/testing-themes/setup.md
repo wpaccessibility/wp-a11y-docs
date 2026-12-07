@@ -31,8 +31,9 @@ For theme developers testing your own themes locally, the same data set is avail
 
 ### How to create your site
 
-{: .callout .alert }
+<div markdown="block" class="callout callout-alert">
 **Notice**: We are aware of some missing focus indicators and other accessibility issues with InstaWP's launcher. These issues will be reported to them for remediation. If you are unable to create a test site due to accessibility issues, tag Amber Hinds and Joe Dolson (`@alh0319 @joedolson`) in #accessibility in Make WordPress Slack, and one of them will create a site for you.
+</div>
 
 Here's how to create a testing site from our template:
 
@@ -128,7 +129,8 @@ After creating a **copy** of the Google Sheets template and renaming it, open th
 7. **Test Date:** The current date in YYYY-MM-DD format.
 8. **Tested on URL:** The URL to your test site, if applicable. This is provided for convenience only and is not expected to be permanent. Leave blank if testing on a local site.
 
-{: .callout .alert }
+<div markdown="block" class="callout callout-alert">
 **Alert:** Do not edit any other content on the Summary tab. This content will update dynamically as you change content on the "Full Review" tab.
+</div>
 
 After filling in the information on the Summary tab, you're ready to start testing!
