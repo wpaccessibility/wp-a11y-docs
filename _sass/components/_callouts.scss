@@ -15,7 +15,7 @@
   }
 }
 
-p.example {
+.callout-example {
   background: var(--color-informative-bg-document);
   border-left-color: var(--color-informative-border-default);
 
@@ -24,7 +24,7 @@ p.example {
   }
 }
 
-p.alert {
+.callout-alert {
   background: var(--color-warning-bg-document);
   border-left-color: var(--color-warning-border-default);
 
@@ -33,7 +33,7 @@ p.alert {
   }
 }
 
-p.tip {
+.callout-tip {
   background: var(--color-positive-bg-document);
   border-left-color: var(--color-positive-border-default);
 
@@ -42,7 +42,7 @@ p.tip {
   }
 }
 
-p.info {
+.callout-info {
   background: var(--color-informative-bg-default);
   border-left-color: var(--color-informative-border-default);
 
@@ -51,7 +51,7 @@ p.info {
   }
 }
 
-p.warning {
+.callout-warning {
   background: var(--color-negative-bg-default);
   border-left-color: var(--color-negative-border-default);
 
@@ -60,7 +60,7 @@ p.warning {
   }
 }
 
-p.dont {
+.callout-dont {
   background: var(--color-negative-bg-default);
   border: 2px solid var(--color-negative-border-default);
   border-radius: $border-radius;
@@ -70,7 +70,7 @@ p.dont {
   }
 }
 
-p.do {
+.callout-do {
   background: var(--color-positive-bg-default);
   border: 2px solid var(--color-positive-border-default);
   border-radius: $border-radius;
