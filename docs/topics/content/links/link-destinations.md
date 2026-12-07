@@ -12,8 +12,9 @@ contributors:
 
 # Link destinations
 
-{: .tip .callout }
+<div markdown="block" class="callout callout-tip">
 **Rule of thumb**: Always tell a visitor what to expect when selecting a link.
+</div>
 
 ## Open a link in a new window or tab?
 

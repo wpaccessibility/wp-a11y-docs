@@ -38,8 +38,9 @@ How to implement headings in development is addressed in the “Frontend code”
 - Don't skip a heading level from the top down.
 - Use real HTML heading elements instead of making text bold or large.
 
-{: .tip .callout }
+<div markdown="block" class="callout callout-tip">
 **Tip:** If you don’t like the sizes of the headings in your content, you should adjust the design of the heading rather than selecting a different heading level. Ask your web developer if needed. This helps with accessibility as well as with content adaptability. Selecting a heading based on size might make a change of theme more difficult.
+</div>
 
 ## Examples of heading structures
 

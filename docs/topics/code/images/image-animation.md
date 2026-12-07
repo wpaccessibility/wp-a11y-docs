@@ -63,8 +63,9 @@ const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
 ```
 Reduced motion doesn’t have to mean no animation at all, but it should be very minimal – no more than is absolutely necessary. When in doubt, eliminate the animation entirely.
 
-{: .tip .callout }
+<div markdown="block" class="callout callout-tip">
 **Tip**: Hidde de Vries wrote a comprehensive blog post about the implementation and accessibility aspects of prefers-reduced-motion in [Meeting “2.2.2 Pause, Stop, Hide” with prefers-reduced-motion ](https://hidde.blog/meeting-2-22-pause-stop-hide-with-prefers-reduced-motion/).
+</div>
 
 ## Resources
 

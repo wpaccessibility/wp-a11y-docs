@@ -21,8 +21,9 @@ WCAG contains a complete [list of values for autocomplete](https://www.w3.org/TR
 
 When using `autocomplete`, it is important that the label always remains visible. The user needs to know whether the correct value has been entered in the related field.
 
-{: .callout .tip }
+<div markdown="block" class="callout callout-tip">
 **Tip**: The autocomplete value for City is `address-level2`.
+</div>
 
 ## Code example
 

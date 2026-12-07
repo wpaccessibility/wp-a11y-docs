@@ -90,9 +90,10 @@ Learn more about how to calculate and test color contrast: [Color contrast of te
 
 Add captions to all videos with spoken text (or lyrics, for songs). That way people who are deaf or hard of hearing don't miss out on information.
 
-{: .tip .callout }
+<div markdown="block" class="callout callout-tip">
 **Fun fact**: Most users who turn on captioning or subtitles while watching a video or TV are not deaf. For example, people who are not native speakers of the language in the video and need supporting text; people who are in a noisy environment; or who don't want to wake their partner in bed.
 Source: [Survey: Why America is obsessed with subtitles](https://preply.com/en/blog/americas-subtitles-use/).
+</div>
 
 ## Quick check you can do right now
 

@@ -33,8 +33,9 @@ In this case, use a [description]({{site.baseurl}}/docs/topics/forms/description
 <input type="search" id="search" name="s" placeholder="For example: apples">
 ```
 
-{: .callout .tip }
+<div markdown="block" class="callout callout-tip">
 **Note**: Sufficient color contrast guidelines for text against the background also apply to placeholders. The topic [Color contrast of text against its background]({{site.baseurl}}/docs/topics/design/color/color-contrast-text/) tells you more about this.
+</div>
 
 ## Resources
 

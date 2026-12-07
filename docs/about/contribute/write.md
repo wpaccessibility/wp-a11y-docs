@@ -13,8 +13,9 @@ description: How to write new content for this documentation.
 
 We keep track of the work on the documentation in the project board [WP A11y docs](https://github.com/orgs/wpaccessibility/projects/3).
 
-{: .callout  .tip }
+<div markdown="block" class="callout callout-tip">
 **Tip:** Please write the content yourself and use AI (artificial intelligence) only to translate or to check the quality of your English.
+<div
 
 To keep all pages in the same structure, please stick to the following formats for a blogpost or an accessibility topic.
 

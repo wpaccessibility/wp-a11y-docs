@@ -84,8 +84,9 @@ An image: ![Alt text](url)
 ```
 ![Library]({{site.baseurl}}/assets/images/small-image.jpg)
 
-{: .callout  .tip }
+<div markdown="block" class="callout callout-tip">
 **Tip:** For more text options with Markdown read: [Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) on GitHub.
+</div>
 
 ## Videos
 This site uses the accessible media player Able Player.
@@ -182,8 +183,9 @@ For larger pieces of content, you can add to a `<p>`, `<div>`or even a landmark,
 <div markdown="block" class="callout callout-info">
 **Info:** This is an informational message and uses the “info” callout.
 
-{: .callout  .tip }
+<div markdown="block" class="callout callout-tip">
 **Tip:** Use the “tip” callout to highlight tips.
+</div>
 
 {: .callout  .alert }
 **Alert:** The “alert” callout is for alerting readers to important messages.
@@ -207,8 +209,9 @@ The title of the callout will be "Example".
 **Info:** This is an informational message and uses the “info” callout.
 </div>
 
-{: .callout  .tip }
+<div markdown="block" class="callout callout-tip">
 **Tip:** Use the “tip” callout to highlight tips.
+</div>
 
 {: .callout  .alert }
 **Alert:** The “alert” callout is for alerting readers to important messages.

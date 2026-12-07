@@ -27,8 +27,9 @@ The HTML basics:
 - Give the form field an ID.
 - Give the label the `for` attribute, with the value being the ID of the corresponding form field.
 
-{: .tip }
+<div markdown="block" class="callout callout-tip">
 The IDs used must be unique for the page; otherwise, the wrong input fields may be announced or get focus. A quick test to see if the connection is working: click the label and see if the field receives focus.
+</div>
 
 ### Basic example with input type="text"
 

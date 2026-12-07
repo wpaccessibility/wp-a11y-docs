@@ -50,8 +50,9 @@ Will be announced in VoiceOver as "All T-shirts are on sale, image".
 
 ## Alternative text on an svg
 
-{: .tip .callout }
+<div markdown="block" class="callout callout-tip">
 **Tip**: Carie Fisher published extensive research on how to [create accessible SVGs](https://www.smashingmagazine.com/author/carie-fisher/).
+</div>
 
 For accessibility: add `role="img"` to an SVG that serves as an image. Then the element is recognized and announced as an image by screen readers.
 

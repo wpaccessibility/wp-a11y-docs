@@ -18,8 +18,9 @@ Keep the focus while tabbing within the component:
 - Give the user a clear way out of the component. For example, a close or confirmation button and also by using the Escape key.
 - Bonus functionality: the component closes when a mouse user clicks outside the component.
 
-{: .tip .callout}
+<div markdown="block" class="callout callout-tip">
 **Tip**: The HTML element `<dialog>` can be dismissed by pressing the Esc key by default. More info about its accessibility on MDN: [dialog element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog).  
+</div>
 
 A keyboard trap and a focus trap are two different patterns:
 - **Keyboard trap** is a WCAG violation, the keyboard user is stuck and cannot escape.
