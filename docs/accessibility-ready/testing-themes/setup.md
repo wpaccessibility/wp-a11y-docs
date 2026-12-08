@@ -114,8 +114,9 @@ Accessibility-ready reports are generated with a Google Sheet template. This ens
 5. Rename your copy following this format: `YYYY-MM [Theme Name] Accessibility-Ready Test Report`.
 6. Now your report is ready to edit.
 
-{: .callout .warning }
+<div markdown="block" class="callout callout-warning">
 **Warning:** Do not edit the template. Always make a copy of the template and then edit only your copy.
+</div>
 
 ### Fill in the report summary
 After creating a **copy** of the Google Sheets template and renaming it, open the file to get started. Before testing fill in the following information on the Summary tab:
