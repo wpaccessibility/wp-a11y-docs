@@ -32,8 +32,9 @@ Chances are that the user is busy with another task on the page and misses the m
 
 The disappearing message cannot be read again; the information is lost after a few seconds.
 
-{: .callout .example}
+<div markdown="block" class="callout callout-tutorial">
 **Example**: the 'publish' button in WordPress is in the upper right corner, but triggers a toast notification in the lower left corner. This distance increases the likelihood that users will miss the notification.
+</div>
 
 **Delaying** the disappearance of the message on hover or focus can help, but the user must know this is possible, and a keyboard user may not have enough time to tab to the toast before it disappears.
 

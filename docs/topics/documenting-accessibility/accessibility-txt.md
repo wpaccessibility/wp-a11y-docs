@@ -65,11 +65,13 @@ This section provides a short summary of your approach to accessibility during t
 
 Examples:
 
-{: .callout .example }
+<div markdown="block" class="callout callout-tutorial">
 “This theme was designed and developed with accessibility best practices in mind, following WCAG 2.2 guidelines.”
+</div>
 
-{: .callout .example }
+<div markdown="block" class="callout callout-tutorial">
 “We are committed to making our plugins usable by as many people as possible, including those using assistive technologies.”
+</div>
 
 ### Quick Information
 
@@ -114,43 +116,43 @@ This section names the CSS class used in your theme or plugin to visually hide c
 
 You may use any naming convention for your class, but must visually hide content with the [required CSS for a screen reader text class.]({{site.baseurl}}/docs/topics/code/screen-reader-text/)
 
+<div markdown="block" class="callout callout-tutorial">
 **Example:**
-
-{: .callout .example }
 `.screen-reader-text`
+</div>
 
 ### Accessibility Features
 
 A list or description of accessibility enhancements built into the theme or plugin above and beyond [theme accessibility-ready requirements]({{site.baseurl}}/docs/accessibility-ready/theme-guidelines/). This section can be omitted if no features exist.
 
+<div markdown="block" class="callout callout-tutorial">
 **Example:**
-
-{: .callout  .example }
 "In addition to meeting accessibility-ready requirements, the theme provides stylesheets for light mode, dark mode, and high contrast mode. These styles will be enabled automatically based on operating system color mode preferences, but in the theme settings, there is an option to turn on a front-end toggle allowing users to switch between color modes."
+</div>
 
 ### Accessibility Help Contact
 
 This section tells users how to get help if they experience accessibility issues with your theme or plugin.
 
+<div markdown="block" class="callout callout-tutorial">
 **Examples:**
 
-{: .callout .example }
 "If you need accessibility help, email us at [support@example.com](mailto:support@example.com)."
 
-{: .callout .example }
 "Accessibility support information: [https://example.com/support](https://example.com/support)"
+</div>
 
 ### Where to Report Issues
 
 This section provides a designated channel for users to report accessibility bugs or concerns.
 
+<div markdown="block" class="callout callout-tutorial">
 **Examples:**
 
-{: .callout .example }
 [https://wordpress.org/support/theme/theme-slug-here/](https://wordpress.org/support/theme/theme-slug-here/)
 
-{: .callout .example }
 "Please report accessibility issues on our GitHub repository, https://github.com/URL."
+</div>
 
 ## Markdown
 

@@ -196,9 +196,10 @@ For larger pieces of content, you can add to a `<p>`, `<div>`or even a landmark,
 **Warning:** When something is particularly precarious, use the “warning” callout.
 </div>
 
-{: .callout  .example }
+<div markdown="block" class="callout callout-tutorial">
 **Example:** Give an example with the "example" callout.
 The title of the callout will be "Example".
+</div>
 
 {: .callout  .do }
 **Do:** Example of good practice.
@@ -224,8 +225,9 @@ The title of the callout will be "Example".
 **Warning:** When something is particularly precarious, use the “warning” callout.
 </div>
 
-{: .callout  .example }
+<div markdown="block" class="callout callout-tutorial">
 **Example:** Give an example with the example.
+</div>
 
 {: .callout  .do }
 **Do:** Example of how to do something.

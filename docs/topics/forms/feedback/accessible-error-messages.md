@@ -41,8 +41,9 @@ In the Netherlands there are strict rules about [when to ask for a citizen servi
 
 The input mechanism you use to ask for information has a profound impact on your users. Should you design new custom input fields or use recognizable, familiar patterns? Please don’t reinvent the web for something as essential as form fields. As Heydon Pickering explains in his talk [Get Your Priorities Straight](https://www.youtube.com/watch?v=ediHVy0869c): “Real people aren't looking to be delighted. People want to get the task done and get on with their lives".
 
-{: .callout  .example }
+<div markdown="block" class="callout callout-tutorial">
 For example: users recognize radio buttons as circles and checkboxes as squares. They know from experience they can choose one option from the radio buttons and multiple options from the checkboxes. Also, the [keyboard interaction](https://webaim.org/techniques/keyboard/#testing) for radio buttons and checkboxes differs from each other.
+</div>
 
 Some field types are better avoided due to poor usability, such as multi-selects. Using date pickers? Check the experience for keyboard or screen reader users.
 
@@ -88,8 +89,9 @@ One option could be that when most fields are required, mark the *optional* ones
 
 But, keep the way you indicate required/non-required fields consistent with all forms in your site.
 
-{: .callout  .example }
+<div markdown="block" class="callout callout-tutorial">
 For example: "Please complete all fields. If a field is not required, it will be labeled "(Optional)".
+</div>
 
 Whatever you choose, be consistent within the form and across all forms on your website. Inform users above the form how field requirements are indicated.
 
@@ -120,10 +122,12 @@ Use more than color alone to indicate errors. A user with visual impairments or 
 
 Messages like “This field is required” or “Invalid value” don’t offer much help. Write clear error messages that explain what’s missing or needs changing.
 
-{: .callout  .example }
+<div markdown="block" class="callout callout-tutorial">
+Examples:
 “Enter your first name”  
 “Your chosen password is too short. It must be at least 12 characters long.”  
 “The expiration date must be in the future.”
+</div>
 
 This is far more helpful than a generic message.
 
@@ -133,9 +137,10 @@ You click "Send" and… nothing happens. Or you're redirected to the homepage. W
 
 Give users clear confirmation that their form has been submitted and what will happen next. You can also include this message in a confirmation email.
 
-{: .callout  .example }
+<div markdown="block" class="callout callout-tutorial">
 A confirmation text could be:  
 Thank you for your registration for our workshop "Knitting socks". A confirmation email has been sent to user@example.com with the time and location of the workshop. If you haven't received an email? <a href="#self-1" id="self-1">Please contact us</a>.
+</div>
 
 ### How can I offer help if a user gets stuck?
 
@@ -145,9 +150,10 @@ Don't hide contact details. They shouldn't be buried at the bottom of the form, 
 
 Always offer multiple ways to get in touch on your contact page — not everyone can make a phone call.
 
-{: .callout  .example }
+<div markdown="block" class="callout callout-tutorial">
 A help text could be:  
 Do you need help filling out this form or do you have questions? <a href="#self-2" id="self-2">Please contact us</a>.
+</div>
 
 ## Conclusion
 
