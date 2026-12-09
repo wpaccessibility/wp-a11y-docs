@@ -27,25 +27,29 @@ In addition to color, use another way to add information. For example:
 
 ## Examples
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 **Don't**: Use only color to distinguish the different items in a graph.
+</div>
 
 ![graph of CMS usage with colored lines to show the data.]({{site.baseurl}}/assets/images/use-of-color-graph-only-lines.png)
 
 Source data: [Historical yearly trends in the usage statistics of content management systems](https://w3techs.com/technologies/history_overview/content_management/all/y) by W3Techs.
 
-{: .callout .do }
+<div markdown="block" class="callout callout-tip">
 **Do**: In addition to colors, use line shapes and/or symbols, so colorblind users can understand the data too.
+</div>
 
 ![graph of CMS usage with differently shaped symbols for the data.]({{site.baseurl}}/assets/images/use-of-color-graph-lines-and-icons.png)
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 **Don't**: Use only color to indicate a link in a paragraph of text. Visitors may miss important links.
+</div>
 
 <p>Forgotten vegetables are those <a href="https://en.wikipedia.org/wiki/Neglected_and_underutilized_crop" style="color: green; text-decoration: none;">once-common crops</a> that have largely disappeared from modern diets. They were very common before, but now our food choices have changed.</p>
 
-{: .callout .do }
+<div markdown="block" class="callout callout-tip">
 **Do**: Underline the link a paragraph of text.
+</div>
 
 <p>Forgotten vegetables are those <a href="https://en.wikipedia.org/wiki/Neglected_and_underutilized_crop" style="color: green;">once-common crops</a> that have largely disappeared from modern diets. They were very common before, but now our food choices have changed.</p>
 

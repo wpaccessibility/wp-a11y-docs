@@ -38,24 +38,27 @@ How to test with a keyboard is described with [Keyboard navigation testing]({{si
 
 ## Examples
 
-{: .dont .callout }
+<div markdown="block" class="callout callout-warning">
 **Don't**: add a tabindex to an element that has already native keyboard focus.
+</div>
 
 ```html
 <!-- No not copy, this is incorrect code -->
 <button tabindex="0">Click me</button>
 ```
 
-{: .dont .callout }
+<div markdown="block" class="callout callout-warning">
 **Don't**: add `tabindex="-1"` to a focusable element. Keyboard users can not access that element, only mouse users can. 
+</div>
 
 ```html
 <!-- No not copy, this is incorrect code -->
 <button tabindex="-1">Click me</button>
 ```
 
-{: .do  .callout }
+<div markdown="block" class="callout callout-tip">
 **Do**: depend on the native behavior of an HTML element.
+</div>
 
 There are exceptions to this rule, such as the floating tabindex pattern used in patterns like tab lists, like [Tabs with Manual Activation](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/examples/tabs-manual/) (example by the W3C.)
 
@@ -63,8 +66,9 @@ There are exceptions to this rule, such as the floating tabindex pattern used in
 <button>Click me</button>
 ```
 
-{: .dont .callout }
+<div markdown="block" class="callout callout-warning">
 **Don't**: decide the tab order for your user.
+</div>
 
 ```html
 <!-- No not copy, this is user unfriendly code -->
@@ -74,9 +78,9 @@ There are exceptions to this rule, such as the floating tabindex pattern used in
     <li><a href="some-url" tabindex="1">Contact</a></li>
 </ul>
 ```
-
-{: .do .callout }
+<div markdown="block" class="callout callout-tip">
 **Do**: present the elements in the right order in the document source.
+</div>
 
 ```html
 <ul>
@@ -86,8 +90,9 @@ There are exceptions to this rule, such as the floating tabindex pattern used in
 </ul>
 ```
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 **Don't**: add a positive tabindex to a form field. Not everyone may want to fill out the form, more about this with [Avoid using a positive tabindex on a form field]({{site.baseurl}}/docs/topics/forms/tabindex/#avoid-using-a-positive-tabindex-on-a-form-field) in this documentation.
+</div>
 
 ```html
 <!-- do not copy, this is not keyboard user-friendly -->
@@ -95,8 +100,9 @@ There are exceptions to this rule, such as the floating tabindex pattern used in
 <input id="first-name" tabindex="1" autocomplete="given-name" >
 ```
 
-{: .callout .do }
+<div markdown="block" class="callout callout-tip">
 **Do**: leave the natural tab order of a web page intact.
+</div>
 
 ```html
 <label for="first-name">First name</label>

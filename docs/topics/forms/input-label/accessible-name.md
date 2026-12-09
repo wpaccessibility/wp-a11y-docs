@@ -113,8 +113,9 @@ Visual text or equivalent, like a search icon, should always be visible, so sigh
 
 If you must hide a label or control from vision, use the CSS class [.screen-reader-text]({{site.baseurl}}/docs/topics/code/screen-reader-text/) or equivalent.
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 Don't use the CSS `display: none`, `visibility: hidden` or the HTML attribute `hidden` on a label, as that also removes the element, and its accessible name, from the accessibility tree.
+</div>
 
 ```html
 <!-- this in incorrect code, the visual text Go is not describing what you need to fill out -->
@@ -130,11 +131,12 @@ Don't use the CSS `display: none`, `visibility: hidden` or the HTML attribute `h
 <button>Search</button>
 ```
 
-{: .callout .do }
+<div markdown="block" class="callout callout-tip">
 Always add a visible hint about how to fill out the form field.  
 <label for="search-text" class="screen-reader-text">Search this website</label>
 <input type="text" name="s" id="search-text">
 <button>Search</button>
+</div>
 
 ```html
 <label for="search-text" class="screen-reader-text">Search this website</label>

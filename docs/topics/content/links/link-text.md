@@ -37,13 +37,15 @@ With these types of links, users have to read the whole sentence to understand t
 <figcaption>Useless, non-descriptive link text in the Apple VoiceOver link list.</figcaption>
 </figure>
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 **Don't**: write poor quality (non-descriptive) link text:        
 If you are interested in our work, [click here](#dummy-link) to subscribe to our newsletter. You can [download](#dummy-link) the manual of the espresso machine, or contact us for more [info](#dummy-link).
+</div>
 
-{: .callout .do }
+<div markdown="block" class="callout callout-tip">
 **Do**: write helpful (descriptive) link text:  
 [Subscribe to our newsletter](#dummy-link) if you are interested in our work. You can download the [manual as a PDF](#dummy-link) of the espresso machine, or [contact us](#dummy-link) for more info.
+</div>
 
 ## Avoid fancy character combinations in your links
 
@@ -56,38 +58,43 @@ Avoid for example in your link texts:
 
 ASCII art is invariably meaningless to screen reader users. Emoticons are occasionally interpretable, but are confusing and difficult to understand. “Leetspeak” is unpronounceable, and creates difficulties for comprehension. Emoji are independently accessible; they do have text alternatives. However, a large number of emoji can make the text effectively impossible to comprehend.
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 **Don't**: overload your link text with emoji.     
 <a href="#self-1" id="self-1">I 👏 approve 👏 this 👏 message 👏 </a>.
+</div>
 
-{: .callout .do }
+<div markdown="block" class="callout callout-tip">
 **Do**: keep your link text clean, to the point and simple.  
 <a href="#self-2" id="self-2">I approve this message</a> 👏 .
-
+</div>
 
 ## Avoid writing links in all caps
 
 Sequences of all capital letters are harder to read for people with dyslexia, screen readers may interpret short capitalized words as abbreviations, and read the words out character by character. This is also true if text is capitalized using CSS.
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 **Don't**: use all caps as link text.      
 <a href="#self-3" id="self-3">ACT NOW</a>.
+</div>
 
-{: .callout .do }
+<div markdown="block" class="callout callout-tip">
 **Do**: use sentence case or title case as link text.    
 <a href="#self-4" id="self-4">Act now</a> or <a href="#self-5" id="self-5">Act Now</a>.   
+</div>
 
 ## Avoid using complete URLs as link text
 
 Some URLs are highly readable, such as “wordpress.org”. Others are almost impossible to parse as language. In most cases, you should avoid using a URL as the visible link text. If you are explicitly referring to a web address, keep it short: [wordpress.org](https://www.wordpress.org) instead of [https://www.wordpress.org](https://www.wordpress.org).
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 **Don't**: use a url as link text:    
 We keep track of all the issues in: [https://github.com/wpaccessibility/wp-a11y-docs/issues/85](https://github.com/wpaccessibility/wp-a11y-docs/issues/85).
+</div>
 
-{: .callout .do }
+<div markdown="block" class="callout callout-tip">
 **Do**: write meaningful and readable link text:    
 We keep track of all the issues in: [Content pages: create or review or rewrite](https://github.com/wpaccessibility/wp-a11y-docs/issues/85).
+</div>
 
 ## Avoid the title attribute on links
 
@@ -95,15 +102,17 @@ You should not use the title attribute on links, because the title attribute is 
 
 In addition, screen readers announce the title attribute inconsistently. You must be sure that all users get the information they need and the title attribute doesn’t provide that certainty.
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 **Don't**: use a title attribute on links.   
 `<a href="some-url" title="download the PDF">manual</a>`    
 <a href="#self-6" id="self-6" title="download the PDF">manual</a>
+</div>
 
-{: .callout .do }
+<div markdown="block" class="callout callout-tip">
 **Do**: add all info in the link text, so everyone has the same information and it is always visible.  
 `<a href="some-url">download the manual as PDF</a>`    
 <a href="#self-7" id="self-7">download the manual as PDF</a>
+</div>
 
 ## Resources
 

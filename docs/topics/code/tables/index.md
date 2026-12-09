@@ -50,8 +50,9 @@ The W3C published an excellent tutorial for more complex tables on [how to write
 
 ## Examples
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 **Don't**: use a table purely for layout.  Using a table only for layout and not for displaying data makes the content hard to understand for screen reader user, because unrelated information about the table structure is also announced. 
+</div>
 
 ```html
 // Incorrect: don’t use a table for layout only, for example, in forms.
@@ -64,8 +65,9 @@ The W3C published an excellent tutorial for more complex tables on [how to write
 </table>
 ```
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 **Don't**: use DIVs and CSS only to show tabular information. This way the HTML doesn't give any semantic information to screen reader users about how the data is structured. This relates to the WCAG success criterion [1.3.1 Info and Relationships](https://www.w3.org/WAI/WCAG22/quickref/#info-and-relationships) for more info.
+</div>
 
 ```html
 // Incorrect: don’t use meaningless divs to display meaningful data.
@@ -86,8 +88,9 @@ The W3C published an excellent tutorial for more complex tables on [how to write
 </div>
 ```
 
-{: .callout .do }
+<div markdown="block" class="callout callout-tip">
 **Do**: use an HTML table with table headers and table calls to show tabular information. With a caption to give the table its accessible name.
+</div>
 
 ```html
 // A data table in its most basic form.

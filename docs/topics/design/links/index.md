@@ -25,13 +25,15 @@ For styling hover and focus states of links, read [Styling focus and hover state
 
 When you create your underlining styles with CSS, make sure the underline has a color contrast ratio of at least 3:1 against its background color.
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 **Don't**: remove the underlining from links to only use color. Color-blind visitors (about 8% of the population) may miss the link.    
 I love cats, so I watch <a href="#self-1" id="self-1" style="text-decoration: none; color: darkgreen">cat videos</a> on YouTube.
+</div>
 
-{: .callout .do }
+<div markdown="block" class="callout callout-tip">
 **Do**: underline links in the content, everyone gets that it's a link.     
 I love cats, so I watch <a href="#self-2" id="self-2" style="color: darkgreen">cat videos</a> on YouTube.
+</div>
 
 ## Resources
 

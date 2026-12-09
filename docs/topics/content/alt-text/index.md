@@ -67,31 +67,37 @@ Alt text also is useful for [Answer Engine Optimisation](https://dubbot.com/dubb
 
 When announcing an image, the screen reader announces the alt text and the fact that it is an image. 
 
-{: .dont .callout}
+<div markdown="block" class="callout callout-warning">
 **Don't**: Add the words "Image of", `Image of a nest of kittens.`.   
 Screen readers already add the information that it's an image.
+</div>
 
-{: .do .callout}
+<div markdown="block" class="callout callout-tip">
 **Do:** Be brief and to the point.  
 Add the alt text `A nest of kittens.`.
+</div>
 
 ### Explain the essence of an image
 
 Think about what you want to tell with an image and capture that in the alt text.
 
-{: .dont .callout}
+<div markdown="block" class="callout callout-warning">
 **Don't**: Describe everything that's on the image, like the alt text:  
 "A photo of Jane, she is wearing her vintage dress by Dior, in her garden in full bloom, the sun is shining, she is smiling into the camera while holding a cup of coffee.".
+</div>
 
 In a fashion blog, the relevant information might be "wearing a vintage dress by Dior", on a gardening page the background garden might be most important, describe what's important in the image.
 
-{: .do .callout}
+<div markdown="block" class="callout callout-warning">
 Be to the point, like the alt text for a portrait:  
-"Jane, smiling into the camera.".  
+"Jane, smiling into the camera.". 
+
 The alt text for a photo of Jane, showing off her dress:   
 "Jane, in vintage Dior.".    
+
 The alt text for a photo of Jane in her garden:    
-"Jane, in her garden in full bloom.".  
+"Jane, in her garden in full bloom.".
+</div>
 
 ## Resources
 

@@ -40,8 +40,9 @@ Is there a form on the page?
 
 ## Examples
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 **Don't**: Surprise your user by opening a dialog unexpectedly after hovering over or tabbing to a button.
+</div>
 
 ```html
 <button 
@@ -51,15 +52,17 @@ Is there a form on the page?
 </button>
 ```
 
-{: .callout .do }
+<div markdown="block" class="callout callout-tip">
 **Do**: Give the user the choice if they want to open a dialog.
+</div>
 
 ```html
 <button onclick="toggleDialog('dialog')">On Sale!</button>
 ```
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 **Don't**: Submit the form as soon as the user selects an option.
+</div>
 
 ```html
 <form>
@@ -72,8 +75,9 @@ Is there a form on the page?
 </form>
 ```
 
-{: .callout .do }
+<div markdown="block" class="callout callout-tip">
 **Do**: Give the user control over when to submit the form by adding a submit button.
+</div>
 
 ```html
 <form>

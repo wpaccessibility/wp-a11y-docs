@@ -58,8 +58,9 @@ How to test with a keyboard is described with [Keyboard navigation testing]({{si
 
 ## Examples
 
-{: .dont .callout }
+<div markdown="block" class="callout callout-warning">
 **Don't**: remove the outline without adding custom styling.
+</div>
 
 ```css
 button {
@@ -67,8 +68,9 @@ button {
 }
 ```
 
-{: .do .callout }
+<div markdown="block" class="callout callout-tip">
 **Do**: add custom styling when you remove the default outline.
+</div>
 
 ```css
 button {

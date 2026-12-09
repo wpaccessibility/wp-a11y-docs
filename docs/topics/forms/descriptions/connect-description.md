@@ -52,8 +52,9 @@ For the documentation about descriptions in fieldsets read [Description with a f
 
 ## Examples
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 No connection between a form field and its description.
+</div>
 
 ```html
 <!-- do not copy, this is incorrect -->
@@ -69,8 +70,9 @@ No connection between a form field and its description.
 />
 ```
 
-{: .callout .do }
+<div markdown="block" class="callout callout-tip">
 Connection between a form field and its description.
+</div>
 
 ```html
 <label for="new-password">New password</label>

@@ -197,15 +197,16 @@ For larger pieces of content, you can add to a `<p>`, `<div>`or even a landmark,
 </div>
 
 <div markdown="block" class="callout callout-tutorial">
-**Example:** Give an example with the "example" callout.
-The title of the callout will be "Example".
+**Tutorial:** Give an example with the "tutorial" callout.
 </div>
 
-{: .callout  .do }
+<div markdown="block" class="callout callout-tip">
 **Do:** Example of good practice.
+</div>
 
-{: .callout  .dont }
+<div markdown="block" class="callout callout-warning">
 **Don't:** Example of bad practice.
+</div>
 
 ```
 
@@ -229,11 +230,12 @@ The title of the callout will be "Example".
 **Example:** Give an example with the example.
 </div>
 
-{: .callout  .do }
+<div markdown="block" class="callout callout-tip">
 **Do:** Example of how to do something.
 
-{: .callout  .dont }
+<div markdown="block" class="callout callout-warning">
 **Don't:** Example of how not to do something.
+</div>
 
 ### Labels
 

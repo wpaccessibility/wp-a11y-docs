@@ -30,8 +30,9 @@ Always add the `alt` attribute to an `img` element. The `alt` attribute can:
 
 When the alt attribute is not present, a screen reader may announce the **filename** or other information instead. Blind users will miss information that is on the image.
 
-{: .dont .callout }
+<div markdown="block" class="callout callout-warning">
 **Don't**: Remove the `alt` attribute
+</div>
 
 ```html
 <!-- Do not copy,this is incorrect code -->
@@ -39,8 +40,9 @@ When the alt attribute is not present, a screen reader may announce the **filena
 ```
 Will be announced in VoiceOver as "IMG_123, image".
 
-{: .do .callout }
+<div markdown="block" class="callout callout-tip">
 Do: Add an `alt` attribute, describing the purpose of the image.
+</div>
 
 ```html
 <img src="IMG_123.jpg" alt="All T-shirts are on sale">
@@ -151,8 +153,9 @@ For example, if you use a close button with an "X"-icon, make sure that button i
 
 ### Examples for icons
 
-{: .dont .callout }
+<div markdown="block" class="callout callout-warning">
 **Don't** Forget giving a button, containing only a menu icon, an accessible name.
+</div>
 
 ```html
 <!-- 
@@ -166,8 +169,9 @@ is announced just as "Button" by a screen reader.
 ```
 
 
-{: .do .callout }
+<div markdown="block" class="callout callout-tip">
 **Do:** Provide an accessible name to the button.
+</div>
 
 Use an aria-label on the button, this will be the accessible name.
 ```html

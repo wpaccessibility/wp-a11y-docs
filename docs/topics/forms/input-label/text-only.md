@@ -42,11 +42,12 @@ The popular [WordPress form plugin Contact Form 7](https://wordpress.org/plugins
 
 ## Examples
 
-{: .callout .do }
+<div markdown="block" class="callout callout-tip">
 Place the link to the terms of delivery outside and above the label.  
 <a href="#self-1" id="self-1">The terms of delivery</a>.  
 <input id="alv3" type="checkbox"/>
 <label for="alv3">I agree with the terms of delivery</label>
+</div>
 
 ```html
 <p>
@@ -58,11 +59,11 @@ Place the link to the terms of delivery outside and above the label.
 
 Note that the reading order is also meaningful: first the link to the terms and after that the checkbox to agree with them.
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 Place the link to the terms of delivery inside the label.  
 <input id="alv4" type="checkbox"/>
 <label for="alv4">I agree with <a href="#self-2" id="self-2">the terms of delivery</a></label>
-
+</div>
 
 ```html
 

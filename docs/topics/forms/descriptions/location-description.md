@@ -23,8 +23,9 @@ Also check the [description decision tree]({{site.baseurl}}/docs/topics/forms/de
 
 ## Examples
 
-{: .callout .do }
+<div markdown="block" class="callout callout-tip">
 Place descriptions in a consistent location, preferably between the label and the form field.
+</div>
 
 ```html
 <label for="new-password">New password</label>
@@ -40,8 +41,9 @@ Place descriptions in a consistent location, preferably between the label and th
 />
 ```
 
-{: .callout .do }
+<div markdown="block" class="callout callout-tip">
 Place all descriptions, including error messages, in a consistent location, preferably between the label and the form field.
+</div>
 
 ```html
 <label for="name">New password</label>
@@ -61,8 +63,9 @@ Place all descriptions, including error messages, in a consistent location, pref
 ```
 
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 Avoid placing the description below the form field.
+</div>
 
 ```html
 <!-- do not copy, this is not user-friendly -->
@@ -80,8 +83,9 @@ Avoid placing the description below the form field.
 ```
 
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 Do not place a description above the form field and an error message below it. Be consistent in the location of descriptions.
+</div>
 
 ```html
 <!-- do not copy, this is not user-friendly -->

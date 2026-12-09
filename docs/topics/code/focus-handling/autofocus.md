@@ -26,8 +26,9 @@ Load a web page and verify that keyboard and visible focus is not automatically 
 
 ## Examples
 
-{: .callout .dont }
+<div markdown="block" class="callout callout-warning">
 **Don't**: add autofocus to a form field. Not everyone may want to fill out the form, maybe they want to user the main menu or read content above the form.
+</div>
 
 ```html
 <!-- do not copy, this is not accessible and user-friendly -->
@@ -35,8 +36,9 @@ Load a web page and verify that keyboard and visible focus is not automatically 
 <input id='first-name" autofocus autocomplete="given-name" >
 ```
 
-{: .callout .do }
+<div markdown="block" class="callout callout-tip">
 **Do**: leave the natural visual and keyboard focus order of a web page intact.
+</div>
 
 ```html
 <label for="first-name">First name</label>
