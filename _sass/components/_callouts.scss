@@ -4,7 +4,8 @@
 // Callouts.
 
 .callout {
-  padding: 1rem;
+  margin-bottom: 1em;
+  padding: 0.1em 1em;
   border-left: $border-radius solid var(--color-neutral-bg-subtle);
 
   &::before {
@@ -60,6 +61,10 @@
   }
 }
 
+// Keep .callout-do and .callout-dont for legacy, hopefully we can add that classes to wp.org later on.
+// in the meantime we we use:
+// callout-warning for callout-dont.
+// callout-tip for callout-do.
 .callout-dont {
   background: var(--color-negative-bg-default);
   border: 2px solid var(--color-negative-border-default);
