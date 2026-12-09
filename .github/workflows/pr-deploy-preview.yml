@@ -49,7 +49,7 @@ jobs:
           echo "Deploying preview for PR #$PR_NUMBER"
 
       - name: Download artifact
-        uses: dawidd6/action-download-artifact@v3
+        uses: dawidd6/action-download-artifact@v28
         with:
           run_id: ${{ github.event.workflow_run.id }}
           name: pr-preview-site-${{ steps.pr.outputs.pr_number }}
