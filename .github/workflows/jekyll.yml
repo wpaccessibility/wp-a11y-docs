@@ -23,7 +23,7 @@ concurrency:
 jobs:
   # Build and deploy job
   build-and-deploy:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v7
