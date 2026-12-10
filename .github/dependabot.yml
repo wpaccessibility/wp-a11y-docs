@@ -1,0 +1,8 @@
+# Keeps the pinned GitHub Actions (e.g. ruby/setup-ruby) up to date, so they
+# keep recognizing new runner images when ubuntu-latest moves.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"

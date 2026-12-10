@@ -22,14 +22,14 @@ jobs:
       JEKYLL_ENV: production
     steps:
       - name: Checkout PR Head
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: Setup Ruby
-        uses: ruby/setup-ruby@4a9ddd6f338a97768b8006bf671dfbad383215f4
+        uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
         with:
-          ruby-version: '3.3.6'
+          ruby-version: '3.3' # Latest 3.3.x that has a prebuilt binary for the runner image
           bundler-cache: true
           cache-version: 0
 
@@ -39,7 +39,7 @@ jobs:
             bundle exec jekyll build --baseurl "/pr-preview/pr-${PR_NUMBER}"
 
       - name: Upload preview artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: pr-preview-site-${{ env.PR_NUMBER }}
           path: _site
