@@ -8,8 +8,10 @@ nav_order: 7
 
 # Place the label above the form field
 
-<div markdown="block" class="callout callout-info">
-**Info:** This is best practice and not a WCAG requirement. 
+<div class="callout callout-info">
+<p>
+<strong>Info:</strong> This is best practice and not a WCAG requirement. 
+</p>
 </div>
 
 Place the label above the form field, like a text input, textarea or select. Not next to it, below it, or inside the form field, but on the line above the form field. Do this consistently for all form fields. 

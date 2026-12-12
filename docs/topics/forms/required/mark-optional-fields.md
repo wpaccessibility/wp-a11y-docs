@@ -22,8 +22,10 @@ Assuming that you only request essential information in forms, most fields will 
     </figcaption>
 </figure>
 
-<div markdown="block" class="callout callout-alert">
-**Note for developers**: for screen reader users, the indication if a field is required must be added in the code with a form field. Learn how to [Indicate required fields for screen readers]({{site.baseurl}}/docs/topics/forms/required/required-screen-readers/).
+<div class="callout callout-alert">
+<p>
+<strong>Note for developers:</strong> for screen reader users, the indication if a field is required must be added in the code with a form field. Learn how to <a href="{{site.baseurl}}/docs/topics/forms/required/required-screen-readers/">indicate required fields for screen readers</a>.
+</p>
 </div>
 
 ## Resources
@@ -42,9 +44,11 @@ By indicating required fields, you meet WCAG success criterion [3.3.2 Labels or 
 {: .resource-h3}
 ### Indication of optional fields in WordPress form plugins
 
-<div markdown="block" class="callout callout-info">
-**Help wanted:** We want to invite people familiar with form plugins to help us add instructions for WordPress form plugins, including options, settings, and screenshots.
-Please [contact us]({{site.baseurl}}/docs/about/contact/) if you want to help us with this additional content.
+<div class="callout callout-info">
+<p>
+<strong>Help wanted:</strong> We want to invite people familiar with form plugins to help us add instructions for WordPress form plugins, including options, settings, and screenshots.
+Please <a href="{{site.baseurl}}/docs/about/contact/">contact us</a> if you want to help us with this additional content.
+</p>
 </div>
 
 {: .resource-h3}

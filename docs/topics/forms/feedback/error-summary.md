@@ -26,8 +26,10 @@ GOV.UK provides several clear examples of the [Error summary component](https://
 
 ![Screenshot of an error summary of the GOV.UK pattern library]({{site.baseurl}}/assets/images/error-summary.png)
 
-<div markdown="block" class="callout callout-info">
-For very short forms with one or two fields, this way of error indication may be overkill. But always make sure [screen reader users know there is an error]({{site.baseurl}}/docs/topics/forms/feedback/screen-reader-feedback/) and the keyboard focus is placed in a convenient spot.
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> For very short forms with one or two fields, this way of error indication may be overkill. But always make sure <a href="{{site.baseurl}}/docs/topics/forms/feedback/screen-reader-feedback/">screen reader users know there is an error</a> and the keyboard focus is placed in a convenient spot.
+</p>
 </div>
 
 Clear error messages are required to meet WCAG success criterion [3.3.1 Error Identification](https://www.w3.org/WAI/WCAG22/quickref/#error-identification) (Level A).
@@ -40,10 +42,8 @@ For a newly created form, go to the Form Settings tab and check Validation Summa
 
 ### Other form plugins
 
-<div markdown="block" class="callout callout-info">
 We'd like to invite people familiar with other plugins to add instructions for those plugins.
 Please [contact us]({{site.baseurl}}/docs/about/contact/) if you want to help us with additional content.
-</div>
 
 ## Resources
 

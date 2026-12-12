@@ -32,8 +32,8 @@ Only ask for information you truly need in order to process the request. The few
 
 Be clear about why you need sensitive personal information, such as an identification number, race, religion or medical data. Check your local legislation to see if you are allowed to request such private information in an open online form.
 
-<div markdown="block" class="callout callout-info">
-In the Netherlands there are strict rules about [when to ask for a citizen service number](https://www.rijksoverheid.nl/onderwerpen/privacy-en-persoonsgegevens/vraag-en-antwoord/welke-organisaties-mogen-mijn-burgerservicenummer-bsn-gebruiken#:~:text=Alle%20overheidsorganisaties%20mogen%20gebruik%20maken%20van%20uw%20burgerservicenummer%20(BSN)). Canada has similar rules governing [how you can request Personally Identifying Information (PII)](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/).
+<div class="callout callout-info">
+<p><strong>Note:</strong> In the Netherlands there are strict privacy rules about <a href="https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/privacy-en-persoonsgegevens/welke-organisaties-mogen-mijn-burgerservicenummer-bsn-gebruiken" hreflang="nl">when to ask for a citizen service number</a>. Canada has similar rules governing <a href="https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/">how you can request Personally Identifying Information (PII)</a>.</p>
 </div>
 
 
@@ -41,8 +41,10 @@ In the Netherlands there are strict rules about [when to ask for a citizen servi
 
 The input mechanism you use to ask for information has a profound impact on your users. Should you design new custom input fields or use recognizable, familiar patterns? Please don’t reinvent the web for something as essential as form fields. As Heydon Pickering explains in his talk [Get Your Priorities Straight](https://www.youtube.com/watch?v=ediHVy0869c): “Real people aren't looking to be delighted. People want to get the task done and get on with their lives".
 
-<div markdown="block" class="callout callout-tutorial">
-For example: users recognize radio buttons as circles and checkboxes as squares. They know from experience they can choose one option from the radio buttons and multiple options from the checkboxes. Also, the [keyboard interaction](https://webaim.org/techniques/keyboard/#testing) for radio buttons and checkboxes differs from each other.
+<div class="callout callout-tutorial">
+<p>
+<strong>For example:</strong> users recognize radio buttons as circles and checkboxes as squares. They know from experience they can choose one option from the radio buttons and multiple options from the checkboxes. Also, the <a href="https://webaim.org/techniques/keyboard/#testing">keyboard interaction</a> for radio buttons and checkboxes differs from each other.
+</p>
 </div>
 
 Some field types are better avoided due to poor usability, such as multi-selects. Using date pickers? Check the experience for keyboard or screen reader users.
@@ -54,8 +56,10 @@ For a deep dive into asking for dates in forms, see the GOV.UK Design System pat
 
 Don't force the user to enter information (like an email address) more than once, or expect them to remember entries entered on previous screens, like in a multistep form.
 
-<div markdown="block" class="callout callout-info">
-This success criterion was added in [WCAG 2.2: 3.3.7 Redundant Entry](https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html).
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> This success criterion was added in <a href="https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html">WCAG 2.2: 3.3.7 Redundant Entry</a>.
+</p>
 </div>
 
 ### What information can I provide in advance to help the user?
@@ -89,8 +93,10 @@ One option could be that when most fields are required, mark the *optional* ones
 
 But, keep the way you indicate required/non-required fields consistent with all forms in your site.
 
-<div markdown="block" class="callout callout-tutorial">
-For example: "Please complete all fields. If a field is not required, it will be labeled "(Optional)".
+<div class="callout callout-tutorial">
+<p>
+<strong>For example:</strong> Please complete all fields. If a field is not required, it will be labeled "(Optional)".
+</p>
 </div>
 
 Whatever you choose, be consistent within the form and across all forms on your website. Inform users above the form how field requirements are indicated.
@@ -103,10 +109,10 @@ Checking during typing can be confusing. Imagine typing an email address and see
 
 That leaves two options: check after leaving a field, or after submission. These can be combined. For certain fields, like dates that must be in the future, immediate checking is helpful. But checking after submission is always necessary.
 
-<div markdown="block" class="callout callout-warning">
-HTML5 form validation is not accessible at this moment (in 2025). The W3C summarizes the options in [Validating Input ](https://www.w3.org/WAI/tutorials/forms/validation/). "If your web browser supports HTML5, it will not allow you to submit the form without entering text into the input field. 
+<div class="callout callout-warning">
+<p><strong>Beware:</strong> HTML5 form validation is not accessible at this moment (in 2025). The W3C summarizes the options in <a href="https://www.w3.org/WAI/tutorials/forms/validation/">Validating Input</a>: "If your web browser supports HTML5, it will not allow you to submit the form without entering text into the input field. Instead, it will display a message that is generated by the web browser itself".</p>
 
-Instead, it will display a message that is generated by the web browser itself".  Write custom error messages and provide server side generated error messages. The W3C explains the options in [Validating Input ](https://www.w3.org/WAI/tutorials/forms/validation/).
+<p>Write custom error messages and provide server side generated error messages.</p>
 </div>
 
 ### How do I indicate that an answer is incomplete or filled out incorrectly?
@@ -122,11 +128,13 @@ Use more than color alone to indicate errors. A user with visual impairments or 
 
 Messages like “This field is required” or “Invalid value” don’t offer much help. Write clear error messages that explain what’s missing or needs changing.
 
-<div markdown="block" class="callout callout-tutorial">
-Examples:
+<div class="callout callout-tutorial">
+<p>
+<strong>Examples:</strong>
 “Enter your first name”  
 “Your chosen password is too short. It must be at least 12 characters long.”  
 “The expiration date must be in the future.”
+</p>
 </div>
 
 This is far more helpful than a generic message.
@@ -137,9 +145,11 @@ You click "Send" and… nothing happens. Or you're redirected to the homepage. W
 
 Give users clear confirmation that their form has been submitted and what will happen next. You can also include this message in a confirmation email.
 
-<div markdown="block" class="callout callout-tutorial">
-A confirmation text could be:  
+<div class="callout callout-tutorial">
+<p>
+<strong>Example:</strong> A confirmation text could be:  
 Thank you for your registration for our workshop "Knitting socks". A confirmation email has been sent to user@example.com with the time and location of the workshop. If you haven't received an email? <a href="#self-1" id="self-1">Please contact us</a>.
+</p>
 </div>
 
 ### How can I offer help if a user gets stuck?
@@ -150,9 +160,11 @@ Don't hide contact details. They shouldn't be buried at the bottom of the form, 
 
 Always offer multiple ways to get in touch on your contact page — not everyone can make a phone call.
 
-<div markdown="block" class="callout callout-tutorial">
-A help text could be:  
+<div class="callout callout-tutorial">
+<p>
+<strong>Example:</strong> A help text could be:  
 Do you need help filling out this form or do you have questions? <a href="#self-2" id="self-2">Please contact us</a>.
+</p>
 </div>
 
 ## Conclusion

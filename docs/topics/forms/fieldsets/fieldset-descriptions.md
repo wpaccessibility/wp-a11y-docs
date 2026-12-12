@@ -43,8 +43,10 @@ In HTML, simplified
 
 ## Examples
 
-<div markdown="block" class="callout callout-tip">
-**Do:** Connect a description to the form field, using aria-describedby.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> connect a description to the form field, using aria-describedby.
+</p>
 </div>
 
 ```html

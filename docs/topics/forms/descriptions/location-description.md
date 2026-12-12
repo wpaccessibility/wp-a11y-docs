@@ -8,8 +8,10 @@ nav_order: 4
 
 # Place descriptions between label and form field
 
-<div markdown="block" class="callout callout-info">
-Note: this is best practice and not a WCAG requirement. 
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> this is best practice and not a WCAG requirement. 
+</p>
 </div>
 
 Users read from the top down in a form. Place descriptions in a consistent location, preferably between the label and the text form field. Then information appears after the label at a logical point in the reading order.
@@ -23,8 +25,10 @@ Also check the [description decision tree]({{site.baseurl}}/docs/topics/forms/de
 
 ## Examples
 
-<div markdown="block" class="callout callout-tip">
-Place descriptions in a consistent location, preferably between the label and the form field.
+<div class="callout callout-tip">
+<p>
+<strong>Tip:</strong> Place descriptions in a consistent location, preferably between the label and the form field.
+</p>
 </div>
 
 ```html
@@ -41,8 +45,10 @@ Place descriptions in a consistent location, preferably between the label and th
 />
 ```
 
-<div markdown="block" class="callout callout-tip">
-Place all descriptions, including error messages, in a consistent location, preferably between the label and the form field.
+<div class="callout callout-tip">
+<p>
+<strong>Tip:</strong> Place all descriptions, including error messages, in a consistent location, preferably between the label and the form field.
+</p>
 </div>
 
 ```html
@@ -63,8 +69,10 @@ Place all descriptions, including error messages, in a consistent location, pref
 ```
 
 
-<div markdown="block" class="callout callout-warning">
-Avoid placing the description below the form field.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> place the description below the form field.
+</p>
 </div>
 
 ```html
@@ -83,8 +91,10 @@ Avoid placing the description below the form field.
 ```
 
 
-<div markdown="block" class="callout callout-warning">
-Do not place a description above the form field and an error message below it. Be consistent in the location of descriptions.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> place a description above the form field and an error message below it. Be consistent in the location of descriptions.
+</p>
 </div>
 
 ```html
@@ -126,10 +136,9 @@ Read more on: [Gravity Forms Accessibility Guide for Content Providers](https://
 
 ### Other form plugins
 
-<div markdown="block" class="callout callout-info">
 We'd like to invite people familiar with other plugins to add instructions for those plugins.
 Please [contact us]({{site.baseurl}}/docs/about/contact/) if you want to help us with additional content.
-</div>
+
 
 ## Resources
 

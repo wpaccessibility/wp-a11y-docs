@@ -16,9 +16,8 @@ Avoid using a positive tabindex in your forms, and leave the natural tab order o
 
 ## Examples
 
-<div markdown="block" class="callout callout-warning">
-**Don't**: add a positive tabindex to a form field.
-
+<div class="callout callout-warning">
+<p><strong>Don't:</strong> add a positive tabindex to a form field.</p>
 
 ```html
 <!-- do not copy, this is not keyboard user-friendly -->
@@ -27,8 +26,9 @@ Avoid using a positive tabindex in your forms, and leave the natural tab order o
 ```
 </div>
 
-<div markdown="block" class="callout callout-tip">
-**Do**: leave to natural tab order of a web page intact.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> leave to natural tab order of a web page intact.</p>
 
 ```html
 <label for="first-name">First name</label>
