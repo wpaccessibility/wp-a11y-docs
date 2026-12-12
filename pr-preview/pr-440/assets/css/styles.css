@@ -1291,7 +1291,8 @@ pre.highlight {
   background: var(--color-informative-bg-document);
   border-left-color: var(--color-informative-border-default);
 }
-.callout-tutorial > strong {
+.callout-tutorial > strong,
+.callout-tutorial > p strong {
   color: var(--color-informative-color-s);
 }
 
@@ -1299,7 +1300,8 @@ pre.highlight {
   background: var(--color-warning-bg-document);
   border-left-color: var(--color-warning-border-default);
 }
-.callout-alert > strong {
+.callout-alert > strong,
+.callout-alert > p strong {
   color: var(--color-warning-color-subtle);
 }
 
@@ -1307,7 +1309,8 @@ pre.highlight {
   background: var(--color-positive-bg-document);
   border-left-color: var(--color-positive-border-default);
 }
-.callout-tip > strong {
+.callout-tip > strong,
+.callout-tip > p strong {
   color: var(--color-positive-color-subtle);
 }
 
@@ -1315,7 +1318,8 @@ pre.highlight {
   background: var(--color-informative-bg-default);
   border-left-color: var(--color-informative-border-default);
 }
-.callout-info > strong {
+.callout-info > strong,
+.callout-info > p strong {
   color: var(--color-informative-color-subtle);
 }
 
@@ -1323,7 +1327,8 @@ pre.highlight {
   background: var(--color-negative-bg-default);
   border-left-color: var(--color-negative-border-default);
 }
-.callout-warning > strong {
+.callout-warning > strong,
+.callout-warning > p strong {
   color: var(--color-negative-color-subtle);
 }
 
@@ -1332,7 +1337,8 @@ pre.highlight {
   border: 2px solid var(--color-negative-border-default);
   border-radius: 4px;
 }
-.callout-dont > strong {
+.callout-dont > strong,
+.callout-dont > p strong {
   color: var(--color-negative-color-subtle);
 }
 
@@ -1341,7 +1347,8 @@ pre.highlight {
   border: 2px solid var(--color-positive-border-default);
   border-radius: 4px;
 }
-.callout-do > strong {
+.callout-do > strong,
+.callout-do > p strong {
   color: var(--color-positive-color-subtle);
 }
 
