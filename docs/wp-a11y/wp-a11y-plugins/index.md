@@ -10,8 +10,10 @@ nav_order: 3
 
 There are many plugins available for WordPress that can help support accessibility. These tools work in many ways. Some are website features built in a way that's specifically designed for accessibility, others help you create accessible content, and others help ensure that other plugins are more accessible.
 
-<div markdown="block" class="callout callout-alert">
-**Alert:** Note that while many plugins in the WordPress plugin repository are overlays or widgets, none of those are listed here. The WordPress Accessibility team does not recommend the usage of [accessibility overlays](https://overlayfactsheet.com/en/).
+<div class="callout callout-alert">
+<p>
+<strong>Alert:</strong> Note that while many plugins in the WordPress plugin repository are overlays or widgets, none of those are listed here. The WordPress Accessibility team does not recommend the usage of <a href="https://overlayfactsheet.com/en/">accessibility overlays</a>.
+</p>
 </div>
 
 ## Accessible Features
@@ -55,7 +57,9 @@ The plugin:
 - has an accessible admin interface
 - has been updated within the last year
 
-<div markdown="block" class="callout callout-info">
+<div class="callout callout-info">
+<p>
 Do you want to add your plugin to this list?
-Please [contact the Documentation Team]({{site.baseurl}}/docs/about/contact/) or open an [issue on GitHub](https://github.com/wpaccessibility/wp-a11y-docs/issues) with your request.
+Please <a href="{{site.baseurl}}/docs/about/contact/">contact the Documentation Team</a> or open an <a href="https://github.com/wpaccessibility/wp-a11y-docs/issues">issue on GitHub</a> with your request.
+</p>
 </div>

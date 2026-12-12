@@ -30,8 +30,10 @@ Quoting:
 
 > The WordPress accessibility coding standards require new or updated code to meet the standards of the Web Content Accessibility Guidelines (WCAG) version 2.2 at level AA. ATAG conformance is an additional goal beyond WCAG compliance.
 
-<div markdown="block" class="callout callout-alert">
-**Alert:** WordPress is not currently conforming with ATAG 2.0, but pledges to pursue features that are accessible and which help users create accessible content in pursuit of the long-term goal of ATAG compliance.
+<div class="callout callout-alert">
+<p>
+<strong>Alert:</strong> WordPress is not currently conforming with ATAG 2.0, but pledges to pursue features that are accessible and which help users create accessible content in pursuit of the long-term goal of ATAG compliance.
+</p>
 </div>
 
 ## Other resources
