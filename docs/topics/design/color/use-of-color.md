@@ -27,28 +27,36 @@ In addition to color, use another way to add information. For example:
 
 ## Examples
 
-<div markdown="block" class="callout callout-warning">
-**Don't**: Use only color to distinguish the different items in a graph.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> use only color to distinguish the different items in a graph.
+</p>
 </div>
 
 ![graph of CMS usage with colored lines to show the data.]({{site.baseurl}}/assets/images/use-of-color-graph-only-lines.png)
 
 Source data: [Historical yearly trends in the usage statistics of content management systems](https://w3techs.com/technologies/history_overview/content_management/all/y) by W3Techs.
 
-<div markdown="block" class="callout callout-tip">
-**Do**: In addition to colors, use line shapes and/or symbols, so colorblind users can understand the data too.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> in addition to colors, use line shapes and/or symbols, so colorblind users can understand the data too.
+</p>
 </div>
 
 ![graph of CMS usage with differently shaped symbols for the data.]({{site.baseurl}}/assets/images/use-of-color-graph-lines-and-icons.png)
 
-<div markdown="block" class="callout callout-warning">
-**Don't**: Use only color to indicate a link in a paragraph of text. Visitors may miss important links.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> use only color to indicate a link in a paragraph of text. Visitors may miss important links.
+</p>
 </div>
 
 <p>Forgotten vegetables are those <a href="https://en.wikipedia.org/wiki/Neglected_and_underutilized_crop" style="color: green; text-decoration: none;">once-common crops</a> that have largely disappeared from modern diets. They were very common before, but now our food choices have changed.</p>
 
-<div markdown="block" class="callout callout-tip">
-**Do**: Underline the link a paragraph of text.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> underline the link a paragraph of text.
+</p>
 </div>
 
 <p>Forgotten vegetables are those <a href="https://en.wikipedia.org/wiki/Neglected_and_underutilized_crop" style="color: green;">once-common crops</a> that have largely disappeared from modern diets. They were very common before, but now our food choices have changed.</p>

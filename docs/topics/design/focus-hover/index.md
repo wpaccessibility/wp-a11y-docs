@@ -42,8 +42,10 @@ Another option is to skip the outline and instead change the color of the entire
 
 Make sure that the text inside the element always must have a color contrast ratio of at least 4.5:1 against its background color.
 
-<div markdown="block" class="callout callout-info">
-The topic [Visibility of the keyboard focus]({{site.baseurl}}/docs/topics/code/focus-handling/visual-focus/), in the section Frontend code of this documentation, addresses the CSS and possibilities of styling keyboard focus in more detail.
+<div class="callout callout-info">
+<p>
+The topic <a href="{{site.baseurl}}/docs/topics/code/focus-handling/visual-focus/">Visibility of the keyboard focus</a>, in the section Frontend code of this documentation, addresses the CSS and possibilities of styling keyboard focus in more detail.
+</p>
 </div>
 
 ## Resources

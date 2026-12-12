@@ -27,8 +27,10 @@ The guidelines for [WCAG 2.2 Level AA](https://www.w3.org/WAI/WCAG22/quickref/#d
 
 The actual units mentioned in the [WCAG guideline 1.4.3 Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/quickref/#contrast-minimum) are in points (pt), and 24 pixels and 19 pixels are approximate conversions. The documentation about [Understanding SC 1.4.3 Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), by the W3C, explains this calculation in detail.
 
-<div markdown="block" class="callout callout-tip">
-**Tip:** Logos and logotypes are exceptions to accessibility guidelines, including color contrast rules. If you’re designing a new logo, however, it might be a good idea to consider them, anyway.
+<div class="callout callout-tip">
+<p>
+<strong>Tip:</strong> Logos and logotypes are exceptions to accessibility guidelines, including color contrast rules. If you’re designing a new logo, however, it might be a good idea to consider them, anyway.
+</p>
 </div>
 
 Color contrast should be high enough for good readability but should not be too bright for people with sensitive eyes or cognitive problems. There are no WCAG criteria defining excessively high contrast, but very high contrast should be used selectively.
