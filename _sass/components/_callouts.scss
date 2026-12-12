@@ -20,7 +20,8 @@
   background: var(--color-informative-bg-document);
   border-left-color: var(--color-informative-border-default);
 
-  > strong {
+  > strong,
+  > p strong {
     color: var(--color-informative-color-s);
   }
 }
@@ -29,7 +30,8 @@
   background: var(--color-warning-bg-document);
   border-left-color: var(--color-warning-border-default);
 
-  > strong {
+  > strong,
+  > p strong {
     color: var(--color-warning-color-subtle);
   }
 }
@@ -38,7 +40,8 @@
   background: var(--color-positive-bg-document);
   border-left-color: var(--color-positive-border-default);
 
-  > strong {
+  > strong,
+  > p strong {
     color: var(--color-positive-color-subtle);
   }
 }
@@ -47,7 +50,8 @@
   background: var(--color-informative-bg-default);
   border-left-color: var(--color-informative-border-default);
 
-  > strong {
+  > strong,
+  > p strong {
     color: var(--color-informative-color-subtle);
   }
 }
@@ -56,7 +60,8 @@
   background: var(--color-negative-bg-default);
   border-left-color: var(--color-negative-border-default);
 
-  > strong {
+  > strong,
+  > p strong {
     color: var(--color-negative-color-subtle);
   }
 }
@@ -70,7 +75,8 @@
   border: 2px solid var(--color-negative-border-default);
   border-radius: $border-radius;
 
-  > strong {
+  > strong,
+  > p strong {
     color: var(--color-negative-color-subtle);
   }
 }
@@ -80,7 +86,8 @@
   border: 2px solid var(--color-positive-border-default);
   border-radius: $border-radius;
 
-  > strong {
+  > strong,
+  > p strong {
     color: var(--color-positive-color-subtle);
   }
 }
