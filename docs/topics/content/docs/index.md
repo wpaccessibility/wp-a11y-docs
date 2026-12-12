@@ -14,8 +14,10 @@ contributors:
 
 "Digital documents" refers to all digital documents that are not rendered as web pages. When you add a digital document as a download to your content, users must be able to access and read it.
 
-<div markdown="block" class="callout callout-info">
-**Note**: This website is primarily about web accessibility. In this page we briefly explain what is important for PDFs (Portable Document Format) and point you to resources specialized in accessibility for digital documents.
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> This website is primarily about web accessibility. In this page we briefly explain what is important for PDFs (Portable Document Format) and point you to resources specialized in accessibility for digital documents.
+</p>
 </div>
 
 All [WCAG success criteria for web content](https://www.w3.org/WAI/WCAG22/quickref/) also apply for digital documents if they are included in a website that needs to comply to WCAG. 
@@ -48,8 +50,10 @@ The list of software which is able to export a PDF is quite long. In the export 
 - [Create accessible PDFs](https://support.microsoft.com/en-us/accessibility/office-accessibility/create-accessible-pdfs) by Microsoft.
 - [Create and verify PDF accessibility (Acrobat Pro)](https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html) by Adobe for Acrobat Pro.
 
-<div markdown="block" class="callout callout-alert">
-**Note**: Google Docs doesn’t support the export of a tagged and accessible PDF natively; they will require the help of a plugin.
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> Google Docs doesn’t support the export of a tagged and accessible PDF natively; they will require the help of a plugin.
+</p>
 </div>
 
 ## Resources
