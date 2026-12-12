@@ -17,8 +17,10 @@ You may think that you’re not including any images in your project. Possibly t
 
 All of these images require accessibility considerations. The W3C offers a [useful decision tree to help you decide](https://www.w3.org/WAI/tutorials/images/decision-tree/) what kind of text you need for an image. If your image is conveying information or activating a control, it’s going to need some form of [accessible name]({{site.baseurl}}/docs/topics/code/accessible-name).
 
-<div markdown="block" class="callout callout-info">
-This page addresses the alternative text and accessible names for images in development. How to write good alt text and add them to content is addressed in the "Content and Images" section [Alternative text for images in the content]({{site.baseurl}}/docs/topics/content/alt-text/) of this documentation.
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> This page addresses the alternative text and accessible names for images in development. How to write good alt text and add them to content is addressed in the "Content and Images" section <a href="{{site.baseurl}}/docs/topics/content/alt-text/">Alternative text for images in the content</a> of this documentation.
+</p>
 </div>
 
 ## Alternative text on an img
@@ -30,8 +32,10 @@ Always add the `alt` attribute to an `img` element. The `alt` attribute can:
 
 When the alt attribute is not present, a screen reader may announce the **filename** or other information instead. Blind users will miss information that is on the image.
 
-<div markdown="block" class="callout callout-warning">
-**Don't**: Remove the `alt` attribute
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> remove the `alt` attribute
+</p>
 </div>
 
 ```html
@@ -40,8 +44,10 @@ When the alt attribute is not present, a screen reader may announce the **filena
 ```
 Will be announced in VoiceOver as "IMG_123, image".
 
-<div markdown="block" class="callout callout-tip">
-Do: Add an `alt` attribute, describing the purpose of the image.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> add an `alt` attribute, describing the purpose of the image.
+</p>
 </div>
 
 ```html
@@ -52,8 +58,10 @@ Will be announced in VoiceOver as "All T-shirts are on sale, image".
 
 ## Alternative text on an svg
 
-<div markdown="block" class="callout callout-tip">
-**Tip**: Carie Fisher published extensive research on how to [create accessible SVGs](https://www.smashingmagazine.com/author/carie-fisher/).
+<div class="callout callout-tip">
+<p>
+<strong>Tip:</strong> Carie Fisher published extensive research on how to <a href="https://www.smashingmagazine.com/author/carie-fisher/">create accessible SVGs</a>.
+</p>
 </div>
 
 For accessibility: add `role="img"` to an SVG that serves as an image. Then the element is recognized and announced as an image by screen readers.
@@ -139,8 +147,10 @@ Read the full explanation:
 - [A link on a logo in the header, what should the alt-text be?](https://www.htmhell.dev/adventcalendar/2024/1/) by Rian Rietveld on HTMhell.
 - [The accessible name of a link on a logo in the header, in Dutch](https://nldesignsystem.nl/blog/toegankelijke-naam-link-logo-header/) on NL Design System.
 
-<div markdown="block" class="callout callout-alert">
-**Please note**: There are regional differences on how to interpret the WCAG success criterion [2.4.4 Link Purpose (In Context)](https://www.w3.org/WAI/WCAG22/quickref/#link-purpose-in-context) in this case. Please consult your accessibility expert on their opinion about what the accessible name of a link to home on a logo in the header should be. 
+<div class="callout callout-alert">
+<p>
+<strong>Please note:</strong> There are regional differences on how to interpret the WCAG success criterion <a href="https://www.w3.org/WAI/WCAG22/quickref/#link-purpose-in-context">2.4.4 Link Purpose (In Context)</a> in this case. Please consult your accessibility expert on their opinion about what the accessible name of a link to home on a logo in the header should be. 
+</p>
 </div>
 
 ## Icons
@@ -153,8 +163,10 @@ For example, if you use a close button with an "X"-icon, make sure that button i
 
 ### Examples for icons
 
-<div markdown="block" class="callout callout-warning">
-**Don't** Forget giving a button, containing only a menu icon, an accessible name.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> forget giving a button, containing only a menu icon, an accessible name.
+</p>
 </div>
 
 ```html
@@ -169,8 +181,10 @@ is announced just as "Button" by a screen reader.
 ```
 
 
-<div markdown="block" class="callout callout-tip">
-**Do:** Provide an accessible name to the button.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> provide an accessible name to the button.
+</p>
 </div>
 
 Use an aria-label on the button, this will be the accessible name.

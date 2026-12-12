@@ -16,8 +16,10 @@ This overrides the natural order of visual and keyboard focus and can be confusi
 
 Do not make decisions for your users on how to read or operate a web page. Make the visible and keyboard focus predictable and sequential.
 
-<div markdown="block" class="callout callout-info">
-The only possible accessible use for the attribute `autofocus` can be by moving the focus after opening a [`<dialog>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog#additional_notes).
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> the only possible accessible use for the attribute `autofocus` can be by moving the focus after opening a <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog#additional_notes">dialog</a>
+</p>
 </div>
 
 ## How to test for autofocus
@@ -26,8 +28,10 @@ Load a web page and verify that keyboard and visible focus is not automatically 
 
 ## Examples
 
-<div markdown="block" class="callout callout-warning">
-**Don't**: add autofocus to a form field. Not everyone may want to fill out the form, maybe they want to user the main menu or read content above the form.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> add autofocus to a form field. Not everyone may want to fill out the form, maybe they want to user the main menu or read content above the form.
+</p>
 </div>
 
 ```html
@@ -36,8 +40,10 @@ Load a web page and verify that keyboard and visible focus is not automatically 
 <input id='first-name" autofocus autocomplete="given-name" >
 ```
 
-<div markdown="block" class="callout callout-tip">
-**Do**: leave the natural visual and keyboard focus order of a web page intact.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> leave the natural visual and keyboard focus order of a web page intact.
+</p>
 </div>
 
 ```html

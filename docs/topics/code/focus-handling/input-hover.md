@@ -19,8 +19,10 @@ A **context** change unexpectedly changes the layout, information, keyboard focu
 
 **Context** change is not the same as **content** change. Instantly adjusting search results, while keeping the user on the same page, is perfectly fine because it's expected.
 
-<div markdown="block" class="callout callout-info">
-**Note**: When a dialog opens unexpectedly without any user interaction, it is not a WCAG violation. For example, a popup with an advertisement or a request to sign up for a newsletter. But it's still confusing for screen reader users and annoying for everyone.
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> When a dialog opens unexpectedly without any user interaction, it is not a WCAG violation. For example, a popup with an advertisement or a request to sign up for a newsletter. But it's still confusing for screen reader users and annoying for everyone.
+</p>
 </div>
 
 ## How to test for behavior on input and on hover
@@ -40,8 +42,10 @@ Is there a form on the page?
 
 ## Examples
 
-<div markdown="block" class="callout callout-warning">
-**Don't**: Surprise your user by opening a dialog unexpectedly after hovering over or tabbing to a button.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> surprise your user by opening a dialog unexpectedly after hovering over or tabbing to a button.
+</p>
 </div>
 
 ```html
@@ -52,16 +56,20 @@ Is there a form on the page?
 </button>
 ```
 
-<div markdown="block" class="callout callout-tip">
-**Do**: Give the user the choice if they want to open a dialog.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> give the user the choice if they want to open a dialog.
+</p>
 </div>
 
 ```html
 <button onclick="toggleDialog('dialog')">On Sale!</button>
 ```
 
-<div markdown="block" class="callout callout-warning">
-**Don't**: Submit the form as soon as the user selects an option.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> submit the form as soon as the user selects an option.
+</p>
 </div>
 
 ```html
@@ -75,8 +83,10 @@ Is there a form on the page?
 </form>
 ```
 
-<div markdown="block" class="callout callout-tip">
-**Do**: Give the user control over when to submit the form by adding a submit button.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> give the user control over when to submit the form by adding a submit button.
+</p>
 </div>
 
 ```html
