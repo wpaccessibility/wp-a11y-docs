@@ -21,8 +21,11 @@ WCAG contains a complete [list of values for autocomplete](https://www.w3.org/TR
 
 When using `autocomplete`, it is important that the label always remains visible. The user needs to know whether the correct value has been entered in the related field.
 
-{: .callout .tip }
-**Tip**: The autocomplete value for City is `address-level2`.
+<div class="callout callout-tip">
+<p>
+<strong>Tip:</strong> The autocomplete value for City is `address-level2`.
+</p>
+</div>
 
 ## Code example
 
@@ -35,8 +38,11 @@ When using `autocomplete`, it is important that the label always remains visible
 />
 ```
 
-{: .callout .info }
-Note: `aria-autocomplete` has a different purpose and usage than autocomplete on form fields. [aria-autocomplete is used in web components](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-autocomplete), for example to indicate that suggestions are available for search results.
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> `aria-autocomplete` has a different purpose and usage than autocomplete on form fields. <a href="https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-autocomplete">aria-autocomplete is used in web components</a>, for example to indicate that suggestions are available for search results.
+</p>
+</div>
 
 ## Pre-fill known information where possible
 
@@ -54,9 +60,12 @@ This doesn't address 'autocomplete', but it is related: if the user is logged in
 
 Gravity Forms information about autocomplete: [Accessibility Checklist for Gravity Forms](https://docs.gravityforms.com/accessibility-checklist-for-gravity-forms/#h-advanced) and [Accessibility Guide for Developers](https://docs.gravityforms.com/accessibility-for-developers/#h-autocomplete).
 
-{: .callout .info }
-**Help wanted:** We want to invite people familiar with form plugins to help us add instructions for WordPress form plugins, including options, settings, and screenshots.
-Please [contact us]({{site.baseurl}}/docs/about/contact/) if you want to help us with this additional content.
+<div class="callout callout-info">
+<p>
+<strong>Help wanted:</strong> We want to invite people familiar with form plugins to help us add instructions for WordPress form plugins, including options, settings, and screenshots.
+Please <a href="{{site.baseurl}}/docs/about/contact/">contact us</a> if you want to help us with this additional content.
+</p>
+</div>
 
 {: .resource-h3}
 ### Other resources

@@ -4,7 +4,8 @@
 // Callouts.
 
 .callout {
-  padding: 1rem;
+  margin-bottom: 1em;
+  padding: 0.1em 1em;
   border-left: $border-radius solid var(--color-neutral-bg-subtle);
 
   &::before {
@@ -15,67 +16,78 @@
   }
 }
 
-p.example {
+.callout-tutorial {
   background: var(--color-informative-bg-document);
   border-left-color: var(--color-informative-border-default);
 
-  > strong {
+  > strong,
+  > p strong {
     color: var(--color-informative-color-s);
   }
 }
 
-p.alert {
+.callout-alert {
   background: var(--color-warning-bg-document);
   border-left-color: var(--color-warning-border-default);
 
-  > strong {
+  > strong,
+  > p strong {
     color: var(--color-warning-color-subtle);
   }
 }
 
-p.tip {
+.callout-tip {
   background: var(--color-positive-bg-document);
   border-left-color: var(--color-positive-border-default);
 
-  > strong {
+  > strong,
+  > p strong {
     color: var(--color-positive-color-subtle);
   }
 }
 
-p.info {
+.callout-info {
   background: var(--color-informative-bg-default);
   border-left-color: var(--color-informative-border-default);
 
-  > strong {
+  > strong,
+  > p strong {
     color: var(--color-informative-color-subtle);
   }
 }
 
-p.warning {
+.callout-warning {
   background: var(--color-negative-bg-default);
   border-left-color: var(--color-negative-border-default);
 
-  > strong {
+  > strong,
+  > p strong {
     color: var(--color-negative-color-subtle);
   }
 }
 
-p.dont {
+// Keep .callout-do and .callout-dont for legacy, hopefully we can add that classes to wp.org later on.
+// in the meantime we we use:
+// callout-warning for callout-dont.
+// callout-tip for callout-do.
+.callout-dont {
   background: var(--color-negative-bg-default);
   border: 2px solid var(--color-negative-border-default);
   border-radius: $border-radius;
 
-  > strong {
+  > strong,
+  > p strong {
     color: var(--color-negative-color-subtle);
   }
 }
 
-p.do {
+.callout-do {
   background: var(--color-positive-bg-default);
   border: 2px solid var(--color-positive-border-default);
   border-radius: $border-radius;
 
-  > strong {
+  > strong,
+  > p strong {
     color: var(--color-positive-color-subtle);
   }
 }

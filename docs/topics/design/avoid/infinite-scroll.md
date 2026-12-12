@@ -33,8 +33,11 @@ Pagination with page numbers removes all the issues mentioned above.
 
 If the number of items to load is not too high, “Load more items” buttons could work as well. However, that option is limited to sequential usage and doesn’t provide any methods to access previously loaded items or the very last items to load.
 
-{: .callout .info }
-**Note**: The ARIA role "feed" is intended to solve screen reader feedback and keyboard navigation issues, but it is not yet reliable enough for use, and it [doesn't solve all the (usability) issues](https://www.digitala11y.com/ok-aria-rolefeed-is-here-its-not-ready-for-prime-time/) mentioned above.
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> The ARIA role "feed" is intended to solve screen reader feedback and keyboard navigation issues, but it is not yet reliable enough for use, and it <a href="https://www.digitala11y.com/ok-aria-rolefeed-is-here-its-not-ready-for-prime-time/">doesn't solve all the (usability) issues</a> mentioned above.
+</p>
+</div>
 
 ## Infinite scroll the WordPress Media Library grid view
 

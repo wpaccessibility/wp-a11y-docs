@@ -16,20 +16,25 @@ Avoid using a positive tabindex in your forms, and leave the natural tab order o
 
 ## Examples
 
-{: .callout .dont }
-**Don't**: add a positive tabindex to a form field.
+<div class="callout callout-warning">
+<p><strong>Don't:</strong> add a positive tabindex to a form field.</p>
+
 ```html
 <!-- do not copy, this is not keyboard user-friendly -->
 <label for="first-name">First name</label>
 <input id="first-name" tabindex="1" autocomplete="given-name">
 ```
+</div>
 
-{: .callout .do }
-**Do**: leave to natural tab order of a web page intact.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> leave to natural tab order of a web page intact.</p>
+
 ```html
 <label for="first-name">First name</label>
 <input id="first-name" autocomplete="given-name">
 ```
+</div>
 
 ## Resources
 

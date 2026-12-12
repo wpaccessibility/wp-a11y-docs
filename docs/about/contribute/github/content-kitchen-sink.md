@@ -10,8 +10,10 @@ description: Options and code available for creating content in this documentati
 
 This page lists the options and code available for creating content in this documentation.
 
-{: .callout  .info }
-**Please note:** WordPress.org provides a lot of style guides for documentation: [WordPress Style Guides - highlights](https://make.wordpress.org/docs/style-guide/welcome/highlights/). We value most of all: be [kind and professional]({{site.baseurl}}/docs/about/contribute/CODE_OF_CONDUCT/) in your text and please write the text yourself or make sure the reader knows who you are citing.
+<div class="callout callout-info">
+<p><strong>Please note:</strong> WordPress.org provides a lot of style guides for documentation: <a href="https://make.wordpress.org/docs/style-guide/welcome/highlights/">WordPress Style Guides - highlights</a>. We value most of all: be <a href="{{site.baseurl}}/docs/about/contribute/CODE_OF_CONDUCT/">kind and professional</a> in your text and please write the text yourself or make sure the reader knows who you are citing.
+</p>
+</div>
 
 ## Headings
 ```markdown
@@ -30,25 +32,6 @@ This page lists the options and code available for creating content in this docu
 #### This is an H4 heading
 ##### This is an H5 heading
 ###### This is an H6 heading
-
-{: .callout  .alert }
-**Alert:** In blog posts the H1 is added by the template (see [Write or edit documentation]({{site.baseurl}}/docs/about/contribute/write/#content-structure-of-a-blogpost)).
-
-## Summary in a larger text font.
-
-Start the paragraph with an H2 named "Summary", or introduction and the callout `{: .lead }`
-
-
-```markdown
-## Summary
-
-{: .lead }
-When you put care into preventing errors and clearly indicating when something goes wrong, users are much more likely to successfully submit a form.
-```
-## Summary
-
-{: .lead  }
-When you put care into preventing errors and clearly indicating when something goes wrong, users are much more likely to successfully submit a form.
 
 ## Text
 ```markdown
@@ -79,12 +62,14 @@ For links to other pages within wpaccessibility.org, always add the prefix &#123
 
 ```markdown
 An image: ![Alt text](url)
-
 ```
 ![Library]({{site.baseurl}}/assets/images/small-image.jpg)
 
-{: .callout  .tip }
-**Tip:** For more text options with Markdown read: [Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) on GitHub.
+<div class="callout callout-tip">
+<p>
+<strong>Tip:</strong> For more text options with Markdown read: <a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">Basic writing and formatting syntax</a> on GitHub.
+</p>
+</div>
 
 ## Videos
 This site uses the accessible media player Able Player.
@@ -94,15 +79,21 @@ Add to the variables at the top of the page:
 has_video: true
 ```
 
-This loads the CSS and Javascript for the Able media player.
+This loads the CSS and JavaScript for the Able media player.
 Please read the [Able Player documentation](https://ableplayer.github.io/ableplayer/) for information on all available settings and how to add caption and subtitle tracks.
 
-Add the video itself in the page with:
+A direct link to the YouTube video also needs to be added below the video embed. Us the title of the video as link text.
+
+Add the video itself, plus the link in the page with:
 
 ```markdown
 <video data-able-player data-youtube-nocookie="true" data-youtube-id="Xj1P0Z6I2Wk" data-heading-level="0"></video>
+
+Watch the video on YouTube: [Practical Text Accessibility Tips for Content Creators](https://www.youtube.com/watch?v=Xj1P0Z6I2Wk), by Alice Orro for Wp Accessibility day 2024.
 ```
 <video data-able-player data-youtube-nocookie="true" data-youtube-id="Xj1P0Z6I2Wk" data-heading-level="0"></video>
+
+Watch the video on YouTube: [Practical Text Accessibility Tips for Content Creators](https://www.youtube.com/watch?v=Xj1P0Z6I2Wk), by Alice Orro for Wp Accessibility day 2024.
 
 You can add captions and navigable transcripts by placing `.vtt` files in the `/assets/captions/` directory and referencing them in the HTML:
 
@@ -159,8 +150,9 @@ add_filter('excerpt_length','themename_custom_excerpt_length', 99 );
 Only use the lang attribute for 4 words and more.
 
 For a part of sentence write, use a span in your Markdown text:
+
 ```markdown
-This text is in English and <span lang="nl">deze tekst is in het Nederlands</span> and now we continue in English.
+This text is in English and <span lang="nl">deze tekst is in het Nederlands</span>, and now we continue in English.
 ```
 
 In link texts:
@@ -177,84 +169,95 @@ For larger pieces of content, you can add to a `<p>`, `<div>`or even a landmark,
 
 ## Callouts
 
+Because a callout is placed inside a div (to match the callouts setup of wordpress.org), Markdown is not processed.
+Use HTML inside callouts.
+
 ```markdown
-{: .callout  .info }
-**Info:** This is an informational message and uses the “info” callout.
+<div class="callout callout-info">
+<p>
+<strong>Info:</strong> This is an informational message and uses the “info” callout.
+</p>
+</div>
 
-{: .callout  .tip }
-**Tip:** Use the “tip” callout to highlight tips.
+<div class="callout callout-tip">
+<p>
+<strong>Tip:</strong>  Use the “tip” callout to highlight tips.
+</p>
+</div>
 
-{: .callout  .alert }
-**Alert:** The “alert” callout is for alerting readers to important messages.
+<div class="callout callout-alert">
+<p>
+<strong>Alert:</strong> The “alert” callout is for alerting readers to important messages.
+</p>
+</div>
 
-{: .callout  .warning }
-**Warning:** When something is particularly precarious, use the “warning” callout.
+<div class="callout callout-info">
+<p>
+<strong>Warning:</strong> When something is particularly precarious, use the “warning” callout.
+</p>
+</div>
 
-{: .callout  .example }
-**Example:** Give an example with the "example" callout.
-The title of the callout will be "Example".
+<div class="callout callout-tutorial">
+<p>
+<strong>Example</strong> Give an example with the "tutorial" callout.
+</p>
+</div>
 
-{: .callout  .do }
-**Do:** Example of good practice.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> Example of good practice.
+</p>
+</div>
 
-{: .callout  .dont }
-**Don't:** Example of bad practice.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> Example of bad practice.
+</p>
+</div>
 
 ```
 
-{: .callout  .info }
-**Info:** This is an informational message and uses the “info” callout.
+<div class="callout callout-info">
+<p>
+<strong>Info:</strong> This is an informational message and uses the “info” callout.
+</p>
+</div>
 
-{: .callout  .tip }
-**Tip:** Use the “tip” callout to highlight tips.
+<div class="callout callout-tip">
+<p>
+<strong>Tip:</strong> Use the “tip” callout to highlight tips. Also use warning for "do" examples.
+</p>
+</div>
 
-{: .callout  .alert }
-**Alert:** The “alert” callout is for alerting readers to important messages.
+<div class="callout callout-alert">
+<p>
+<strong>Alert:</strong> The “alert” callout is for alerting readers to important messages.
+</p>
+</div>
 
-{: .callout  .warning }
-**Warning:** When something is particularly precarious, use the “warning” callout.
+<div class="callout callout-info">
+<p>
+<strong>Warning:</strong> When something is particularly precarious, use the “warning” callout. Also use warning for "don't" examples.
+</p>
+</div>
 
-{: .callout  .example }
-**Example:** Give an example with the example.
+<div class="callout callout-tutorial">
+<p>
+<strong>Example:</strong> Give an example with the example.
+</p>
+</div>
 
-{: .callout  .do }
-**Do:** Example of how to do something.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> Example of how to do something.
+</p>
+</div>
 
-{: .callout  .dont }
-**Don't:** Example of how not to do something.
-
-### Labels
-
-{: .callout  .info }
-**Please note:** These are not form labels, but text labels.
-
-
-```markdown
-{: .label .label-blue }
-Blue
-
-{: .label .label-green }
-Green
-
-{: .label .label-yellow }
-Yellow
-
-{: .label .label-red }
-Red
-
-```
-
-{: .label .label-blue }
-Blue
-
-{: .label .label-green }
-Green
-
-{: .label .label-yellow }
-Yellow
-
-{: .label .label-red }
-Red
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> Example of how not to do something.
+</p>
+</div>
 
 ### Collapsed Section
 

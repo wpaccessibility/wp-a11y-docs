@@ -21,8 +21,11 @@ For example:
 - The expiration date of your passport must be in the future.
 - Please enter your email address, so we can send you the confirmation of your appointment.
 
-{: .callout .tip }
-**Tip:** Use a period `.` at the end of the error message (or any other message). This causes the screen reader to pause briefly and makes it clearer that the error message is a separate sentence.
+<div class="callout callout-tip">
+<p>
+<strong>Tip:</strong>  Use a period `.` at the end of the error message (or any other message). This causes the screen reader to pause briefly and makes it clearer that the error message is a separate sentence.
+</p>
+</div>
 
 The GOV.UK design system provides clear (English-language) guidance on error message text: [Be clear and concise](https://design-system.service.gov.uk/components/error-message/). In the video [Help Users Recognize, Diagnose, and Recover from Errors](https://www.nngroup.com/videos/usability-heuristic-recognize-errors/), the Nielsen Norman Group gives tips on how to effectively help users fix errors.
 

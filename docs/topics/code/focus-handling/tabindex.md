@@ -32,29 +32,41 @@ According to the MDN [HTML tabindex global attribute](https://developer.mozilla.
 
 How to test with a keyboard is described with [Keyboard navigation testing]({{site.baseurl}}/docs/testing/keyboard/) in this documentation. 
 
-{: .info .callout }
-**Note**: When you create different layouts for different views, always check if the tab order stays logical and predictable in every view.
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> When you create different layouts for different views, always check if the tab order stays logical and predictable in every view.
+</p>
+</div>
 
 ## Examples
 
-{: .dont .callout }
-**Don't**: add a tabindex to an element that has already native keyboard focus.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> add a tabindex to an element that has already native keyboard focus.
+</p>
+</div>
 
 ```html
 <!-- No not copy, this is incorrect code -->
 <button tabindex="0">Click me</button>
 ```
 
-{: .dont .callout }
-**Don't**: add `tabindex="-1"` to a focusable element. Keyboard users can not access that element, only mouse users can. 
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> add `tabindex="-1"` to a focusable element. Keyboard users can not access that element, only mouse users can. 
+</p>
+</div>
 
 ```html
 <!-- No not copy, this is incorrect code -->
 <button tabindex="-1">Click me</button>
 ```
 
-{: .do  .callout }
-**Do**: depend on the native behavior of an HTML element.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> depend on the native behavior of an HTML element.
+</p>
+</div>
 
 There are exceptions to this rule, such as the floating tabindex pattern used in patterns like tab lists, like [Tabs with Manual Activation](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/examples/tabs-manual/) (example by the W3C.)
 
@@ -62,8 +74,11 @@ There are exceptions to this rule, such as the floating tabindex pattern used in
 <button>Click me</button>
 ```
 
-{: .dont .callout }
-**Don't**: decide the tab order for your user.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> decide the tab order for your user.
+</p>
+</div>
 
 ```html
 <!-- No not copy, this is user unfriendly code -->
@@ -73,9 +88,11 @@ There are exceptions to this rule, such as the floating tabindex pattern used in
     <li><a href="some-url" tabindex="1">Contact</a></li>
 </ul>
 ```
-
-{: .do .callout }
-**Do**: present the elements in the right order in the document source.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> present the elements in the right order in the document source.
+</p>
+</div>
 
 ```html
 <ul>
@@ -85,8 +102,11 @@ There are exceptions to this rule, such as the floating tabindex pattern used in
 </ul>
 ```
 
-{: .callout .dont }
-**Don't**: add a positive tabindex to a form field. Not everyone may want to fill out the form, more about this with [Avoid using a positive tabindex on a form field]({{site.baseurl}}/docs/topics/forms/tabindex/#avoid-using-a-positive-tabindex-on-a-form-field) in this documentation.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> add a positive tabindex to a form field. Not everyone may want to fill out the form, more about this with <a href="{{site.baseurl}}/docs/topics/forms/tabindex/#avoid-using-a-positive-tabindex-on-a-form-field">Avoid using a positive tabindex on a form field</a>.
+</p>
+</div>
 
 ```html
 <!-- do not copy, this is not keyboard user-friendly -->
@@ -94,8 +114,11 @@ There are exceptions to this rule, such as the floating tabindex pattern used in
 <input id="first-name" tabindex="1" autocomplete="given-name" >
 ```
 
-{: .callout .do }
-**Do**: leave the natural tab order of a web page intact.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> leave the natural tab order of a web page intact.
+</p>
+</div>
 
 ```html
 <label for="first-name">First name</label>

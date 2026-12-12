@@ -35,17 +35,21 @@ Example implicit form field:
 
 Read [MDN about label accessibility](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/label#accessibility).
 
-{: .callout .info }
-The popular [WordPress form plugin Contact Form 7](https://wordpress.org/plugins/contact-form-7/) uses implicitly associated form fields as its default template to create a form. Joe Dolson created the plugin [Contact Form 7: Accessible Defaults](https://wordpress.org/plugins/contact-form-7-accessible-defaults/) that provides an accessible template for your form.
+<div class="callout callout-tip">
+<p>
+<strong>Tip:</strong>The popular <a href="https://wordpress.org/plugins/contact-form-7/">WordPress form plugin Contact Form 7</a> uses implicitly associated form fields as its default template to create a form. Joe Dolson created the plugin <a href="https://wordpress.org/plugins/contact-form-7-accessible-defaults/">Contact Form 7: Accessible Defaults</a> that provides an accessible template for your form.
+</p>
+</div>
 
 
 ## Examples
 
-{: .callout .do }
-Place the link to the terms of delivery outside and above the label.  
-<a href="#self-1" id="self-1">The terms of delivery</a>.  
+<div class="callout callout-tip">
+<p><strong>Do:</strong> place the link to the terms of delivery outside and above the label.</p>
+<p><a href="#">The terms of delivery</a>.</p> 
 <input id="alv3" type="checkbox"/>
 <label for="alv3">I agree with the terms of delivery</label>
+</div>
 
 ```html
 <p>
@@ -57,14 +61,14 @@ Place the link to the terms of delivery outside and above the label.
 
 Note that the reading order is also meaningful: first the link to the terms and after that the checkbox to agree with them.
 
-{: .callout .dont }
-Place the link to the terms of delivery inside the label.  
-<input id="alv4" type="checkbox"/>
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> place the link to the terms of delivery inside the label. </p>
+<input id="alv4" type="checkbox"/> 
 <label for="alv4">I agree with <a href="#self-2" id="self-2">the terms of delivery</a></label>
-
+</div>
 
 ```html
-
 <!-- this is invalid code, do not use -->
 <input id="alv2" type="checkbox"/>
 <label for="alv2">I agree with the <a href="#">terms of delivery</a></label>

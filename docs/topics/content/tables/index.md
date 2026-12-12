@@ -22,8 +22,11 @@ Important to make the data understandable for users that rely on assistive techn
 - Use **table headers** to describe the columns and rows.
 - If possible, give the table a **caption** to describe the purpose of the table. If that is not possible, add a **heading** just above the table with a heading level that fits within the [heading structure]({{site.baseurl}}/docs/topics/content/headings/) of the page.
 
-{: .info .callout }
-How to create tables in frontend development is addressed in the “Frontend code” section [Tables in code]({{site.baseurl}}/docs/topics/code/tables/).
+<div class="callout callout-info">
+<p>
+How to create tables in frontend development is addressed in the “Frontend code” section <a href="{{site.baseurl}}/docs/topics/code/tables/">Tables in code</a>.
+</p>
+</div>
 
 <table>
 <caption>The cities of WordCamp Europe</caption>
@@ -59,8 +62,11 @@ Entering the table, the caption is announced, then the table headers, and then w
 
 When designing the structure of a table, keep in mind: when a complex table is hard to make accessible, it's probably also hard to understand for every reader. It's sometimes best to split up a complex table into multiple tables or use a different structure, such as unordered lists. Try to display the data as simply as possible, always keeping your reader in mind.
 
-{: .callout .warning}
-**Warning:** Using a table only for layout and not for displaying data makes the content hard to understand for screen reader users. It is actually a WCAG violation to use a table for layout only. See [WCAG 1.3.1 Info and Relationships](https://www.w3.org/WAI/WCAG22/quickref/#info-and-relationships).
+<div class="callout callout-warning">
+<p>
+<strong>Warning:</strong> Using a table only for layout and not for displaying data makes the content hard to understand for screen reader users. It is actually a WCAG violation to use a table for layout only. See <a href="https://www.w3.org/WAI/WCAG22/quickref/#info-and-relationships">WCAG 1.3.1 Info and Relationships</a>.
+</p>
+</div>
 
 ## The table block in WordPress Admin
 

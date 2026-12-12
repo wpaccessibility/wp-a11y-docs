@@ -109,9 +109,7 @@ Provide an address on your website where customers can send a letter.
 
 It’s essential to provide multiple options for people to contact you. And don’t just ask for their preferences; respect them.
 
-{: .callout  .example }
-You could ask for example:
-“Would you like us to call you back or send an email instead?”
+You could ask for example: “Would you like us to call you back or send an email instead?”
 
 Be flexible. If your current workflow doesn’t allow for that, talk about it with your team.
 

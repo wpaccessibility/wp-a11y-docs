@@ -22,8 +22,11 @@ A [legend](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/
 </fieldset>
 ```
 
-{: .callout .info }
-**Info:** Screen readers read the information in variable ways; most announce the legend text when you reach the first field in a fieldset. The legend should be short and descriptive because some screen readers will announce it on every form field within the group.
+<div class="callout callout-info">
+<p>
+<strong>Info:</strong>  Screen readers read the information in variable ways; most announce the legend text when you reach the first field in a fieldset. The legend should be short and descriptive because some screen readers will announce it on every form field within the group.
+</p>
+</div>
 
 ## Heading in a legend
 
@@ -51,8 +54,11 @@ A legend can contain a heading. Make sure that the heading level fits correctly 
 </fieldset>
 ```
 
-{: .callout .alert }
-**Alert:** The reverse is not true: a heading may not contain a `legend`, because the `legend` needs to be an immediate child of the `fieldset`.
+<div class="callout callout-alert">
+<p>
+<strong>Alert:</strong> The reverse is not true: a heading may not contain a `legend`, because the `legend` needs to be an immediate child of the `fieldset`.
+</p>
+</div>
 
 ```html
 <!-- this is invalid code, do not use -->

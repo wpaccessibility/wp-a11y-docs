@@ -26,8 +26,11 @@ A required field indicator can be:
     </figcaption>
 </figure>
 
-{: .callout .alert }
-**Note for developers**: screen readers have specific needs for discovering required fields. Read [Mark if a form field is required for screen readers]({{site.baseurl}}/docs/topics/forms/required/required-screen-readers/) about how to do this.
+<div class="callout callout-alert">
+<p>
+<strong>Note for developers</strong>: screen readers have specific needs for discovering required fields. Read <a href="{{site.baseurl}}/docs/topics/forms/required/required-screen-readers/">Mark if a form field is required for screen readers</a> about how to do this.
+</p>
+</div>
 
 ## Resources
 
@@ -47,9 +50,12 @@ By indicating required fields, you meet WCAG success criterion [3.3.2 Labels or 
 
 Gravity Forms adds the possibility to select "Required" with each form field. In the form settings you can choose the type of Required Field Indicator. The explanation of this indicator is added automatically above the form.
 
-{: .callout .info }
-**Help wanted:** We want to invite people familiar with form plugins to help us add instructions for WordPress form plugins, including options, settings, and screenshots.
-Please [contact us]({{site.baseurl}}/docs/about/contact/) if you want to help us with this additional content.
+<div class="callout callout-info">
+<p>
+<strong>Help wanted:</strong> We want to invite people familiar with form plugins to help us add instructions for WordPress form plugins, including options, settings, and screenshots.
+Please <a href="{{site.baseurl}}/docs/about/contact/">contact us</a> if you want to help us with this additional content.
+</p>
+</div>
 
 {: .resource-h3}
 ### Other resources

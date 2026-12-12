@@ -76,5 +76,13 @@ How you write your text and what reading level you aim for depends on the purpos
 
 Documentation about readability: [Readability]({{site.baseurl}}/docs/topics/content/readability/) in Standards and best Practices: Content and images.
 
-{: .callout .info}
-Note: The Web Content Accessibility Guidelines at level **AA** don't address readability. Decent readability is considered a recommendation. However, WCAG 2.2 Level **AAA** has four success criteria for readability: [3.1.3 Unusual Words](https://www.w3.org/WAI/WCAG22/quickref/#unusual-words), [3.1.4 Abbreviations](https://www.w3.org/WAI/WCAG22/quickref/#abbreviations), [3.1.5 Reading level](https://www.w3.org/WAI/WCAG22/quickref/#reading-level), [3.1.6 Pronunciation](https://www.w3.org/WAI/WCAG22/quickref/#pronunciation).
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> The Web Content Accessibility Guidelines at level <strong>AA</strong> don't address readability. Decent readability is considered a recommendation. However, WCAG 2.2 Level <strong>AAA</strong> has four success criteria for readability:
+<a href="https://www.w3.org/WAI/WCAG22/quickref/#unusual-words">3.1.3 Unusual Words</a>,
+<a href="https://www.w3.org/WAI/WCAG22/quickref/#abbreviations">3.1.4 Abbreviations</a>,
+<a href="https://www.w3.org/WAI/WCAG22/quickref/#reading-level">3.1.5 Reading level</a> and  
+<a href="https://www.w3.org/WAI/WCAG22/quickref/#pronunciation">3.1.6 Pronunciation</a>.
+</p>
+</div>
+

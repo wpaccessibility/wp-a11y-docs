@@ -14,5 +14,8 @@ In January 2026 wpaccessibility.org was officially audited and no accessibility 
 
 This website is a work in progress. Did you find an accessibility issue or have a problem using the website? Please [contact us]({{site.baseurl}}/docs/about/contact/).
 
-{: .callout  .info }
-**Please note:** this Accessibility statement is for **this website** and not for WordPress itself. If you find an accessibility issue in WordPress core, or in one of the core themes, please create a [new ticket on Make WordPress Core](https://core.trac.wordpress.org/newticket) and give it the focus “accessibility”.
+<div class="callout callout-info">
+<p>
+<strong>Please note:</strong> This Accessibility statement is for <strong>this website</strong> and not for WordPress itself. If you find an accessibility issue in WordPress core, or in one of the core themes, please create a <a href="https://core.trac.wordpress.org/newticket">new ticket on Make WordPress Core</a> and give it the focus “accessibility”.
+</p>
+</div>

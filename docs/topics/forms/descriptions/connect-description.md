@@ -30,8 +30,11 @@ The HTML basics:
         autocomplete="name" />
 ```
 
-{: .callout .alert }
-**Alert:** IDs used must be unique on each page; otherwise, the wrong description may be announced with a form field.
+<div class="callout callout-alert">
+<p>
+<strong>Alert:</strong> IDs used must be unique on each page; otherwise, the wrong description may be announced with a form field.
+</p>
+</div>
 
 It's possible to add multiple descriptions to one form field. You can combine the text of the description and an error message by separating the IDs with a space. The order of the IDs given in the `aria-describedby` attribute is the order in which they are announced.
 
@@ -45,13 +48,19 @@ It's possible to add multiple descriptions to one form field. You can combine th
         autocomplete="name" />
 ```
 
-{: {: .callout .info }
-For the documentation about descriptions in fieldsets read [Description with a fieldset]({{site.baseurl}}/docs/topics/forms/fieldsets/fieldset-descriptions/).
+<div class="callout callout-info">
+<p>
+For the documentation about descriptions in fieldsets read <a href="{{site.baseurl}}/docs/topics/forms/fieldsets/fieldset-descriptions/">Description with a fieldset</a>.
+</p>
+</div>
 
 ## Examples
 
-{: .callout .dont }
-No connection between a form field and its description.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> No connection between a form field and its description.
+</p>
+</div>
 
 ```html
 <!-- do not copy, this is incorrect -->
@@ -67,8 +76,11 @@ No connection between a form field and its description.
 />
 ```
 
-{: .callout .do }
-Connection between a form field and its description.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> Connection between a form field and its description.
+</p>
+</div>
 
 ```html
 <label for="new-password">New password</label>

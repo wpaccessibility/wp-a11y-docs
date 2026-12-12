@@ -19,8 +19,11 @@ A **context** change unexpectedly changes the layout, information, keyboard focu
 
 **Context** change is not the same as **content** change. Instantly adjusting search results, while keeping the user on the same page, is perfectly fine because it's expected.
 
-{: .info .callout}
-**Note**: When a dialog opens unexpectedly without any user interaction, it is not a WCAG violation. For example, a popup with an advertisement or a request to sign up for a newsletter. But it's still confusing for screen reader users and annoying for everyone.
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> When a dialog opens unexpectedly without any user interaction, it is not a WCAG violation. For example, a popup with an advertisement or a request to sign up for a newsletter. But it's still confusing for screen reader users and annoying for everyone.
+</p>
+</div>
 
 ## How to test for behavior on input and on hover
 
@@ -39,8 +42,11 @@ Is there a form on the page?
 
 ## Examples
 
-{: .callout .dont }
-**Don't**: Surprise your user by opening a dialog unexpectedly after hovering over or tabbing to a button.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> surprise your user by opening a dialog unexpectedly after hovering over or tabbing to a button.
+</p>
+</div>
 
 ```html
 <button 
@@ -50,15 +56,21 @@ Is there a form on the page?
 </button>
 ```
 
-{: .callout .do }
-**Do**: Give the user the choice if they want to open a dialog.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> give the user the choice if they want to open a dialog.
+</p>
+</div>
 
 ```html
 <button onclick="toggleDialog('dialog')">On Sale!</button>
 ```
 
-{: .callout .dont }
-**Don't**: Submit the form as soon as the user selects an option.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> submit the form as soon as the user selects an option.
+</p>
+</div>
 
 ```html
 <form>
@@ -71,8 +83,11 @@ Is there a form on the page?
 </form>
 ```
 
-{: .callout .do }
-**Do**: Give the user control over when to submit the form by adding a submit button.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> give the user control over when to submit the form by adding a submit button.
+</p>
+</div>
 
 ```html
 <form>

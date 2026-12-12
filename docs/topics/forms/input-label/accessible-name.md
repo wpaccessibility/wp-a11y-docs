@@ -27,8 +27,11 @@ The HTML basics:
 - Give the form field an ID.
 - Give the label the `for` attribute, with the value being the ID of the corresponding form field.
 
-{: .tip }
-The IDs used must be unique for the page; otherwise, the wrong input fields may be announced or get focus. A quick test to see if the connection is working: click the label and see if the field receives focus.
+<div class="callout callout-tip">
+<p>
+<strong>Tip:</strong> The IDs used must be unique for the page; otherwise, the wrong input fields may be announced or get focus. A quick test to see if the connection is working: click the label and see if the field receives focus.
+</p>
+</div>
 
 ### Basic example with input type="text"
 
@@ -106,13 +109,19 @@ If you have to, here are the basics:
 <button>Go</button>
 ```
 
-{: .callout .alert }
-Visual text or equivalent, like a search icon, should always be visible, so sighted users don't have to guess what they need to fill out.
+<div class="callout callout-info">
+<p>
+<strong>Beware:</strong> Visual text or equivalent, like a search icon, should always be visible, so sighted users don't have to guess what they need to fill out.
+</p>
+</div>
 
 If you must hide a label or control from vision, use the CSS class [.screen-reader-text]({{site.baseurl}}/docs/topics/code/screen-reader-text/) or equivalent.
 
-{: .callout .dont }
-Don't use the CSS `display: none`, `visibility: hidden` or the HTML attribute `hidden` on a label, as that also removes the element, and its accessible name, from the accessibility tree.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong>  use the CSS `display: none`, `visibility: hidden` or the HTML attribute `hidden` on a label, as that also removes the element, and its accessible name, from the accessibility tree.
+</p>
+</div>
 
 ```html
 <!-- this in incorrect code, the visual text Go is not describing what you need to fill out -->
@@ -128,11 +137,13 @@ Don't use the CSS `display: none`, `visibility: hidden` or the HTML attribute `h
 <button>Search</button>
 ```
 
-{: .callout .do }
-Always add a visible hint about how to fill out the form field.  
+<div class="callout callout-tip">
+<p>
+<strong>Tip:</strong> Always add a visible hint about how to fill out the form field.</p>  
 <label for="search-text" class="screen-reader-text">Search this website</label>
 <input type="text" name="s" id="search-text">
 <button>Search</button>
+</div>
 
 ```html
 <label for="search-text" class="screen-reader-text">Search this website</label>
@@ -171,9 +182,12 @@ Giving a form control an accessible name is necessary to meet the WCAG success c
 
 Gravity Forms accessibility documentation: [Labels and Placeholders](https://docs.gravityforms.com/accessibility-for-developers/#h-labels-and-placeholders).
 
-{: .callout .info }
-**Help wanted:** We want to invite people familiar with form plugins to help us add instructions for WordPress form plugins, including options, settings, and screenshots.
-Please [contact us]({{site.baseurl}}/docs/about/contact/) if you want to help us with this additional content.
+<div class="callout callout-info">
+<p>
+<strong>Help wanted:</strong> We want to invite people familiar with form plugins to help us add instructions for WordPress form plugins, including options, settings, and screenshots.
+Please <a href="{{site.baseurl}}/docs/about/contact/">contact us</a> if you want to help us with this additional content.
+</p>
+</div>
 
 {: .resource-h3}
 ### Other resources

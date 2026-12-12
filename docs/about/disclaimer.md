@@ -12,8 +12,11 @@ This documentation is intended to help the WordPress community understand and im
 
 When relevant in the documentation, we add links to the official WCAG documentation pointing to the related guidelines and success criteria.
 
-{: .info .callout }
-**Please note**: This documentation is not a substitute for the official WCAG guidelines published by the Web Accessibility Initiative (WAI) by the World Wide Web Consortium (W3C), nor is it intended for legal analysis, reference, or formal compliance audits or reports.
+<div class="callout callout-info">
+<p>
+<strong>Please note:</strong> This documentation is not a substitute for the official WCAG guidelines published by the Web Accessibility Initiative (WAI) by the World Wide Web Consortium (W3C), nor is it intended for legal analysis, reference, or formal compliance audits or reports.
+</p>
+</div>
 
 If you are conducting an accessibility review, an accessibility audit, or researching legal requirements, please refer directly to the [official WCAG documentation](https://www.w3.org/WAI/standards-guidelines/wcag/) by the W3C.
 

@@ -43,8 +43,11 @@ In HTML, simplified
 
 ## Examples
 
-{: .callout .do }
-**Do:** Connect a description to the form field, using aria-describedby.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> connect a description to the form field, using aria-describedby.
+</p>
+</div>
 
 ```html
 <label for="new-password">New password</label>

@@ -19,8 +19,11 @@ Well-coded tables are important for screen reader users, so they can read, navig
 This short video lets you listen to a screen reader announcing the information in a simple but well-structured table:
 <video data-able-player data-youtube-nocookie="true" data-youtube-id="HRubrn1T3xU" data-heading-level="0"></video>
 
-{: .info .callout }
-How to add tables in WordPress content is addressed in the “Content and Images” section [Tables in the content]({{site.baseurl}}/docs/topics/content/tables/).
+<div class="callout callout-info">
+<p>
+How to add tables in WordPress content is addressed in the “Content and Images” section <a href="{{site.baseurl}}/docs/topics/content/tables/">Tables in the content</a>.
+</p>
+</div>
 
 ## The basics
 
@@ -33,8 +36,11 @@ The `<caption>` describes the purpose of the table. It is read out by screen rea
 
 If a caption is not possible, add a heading just above the table with a heading level that fits within the [heading structure]({{site.baseurl}}/docs/topics/content/headings/) of the page.
 
-{: .callout .alert }
-**Beware**: Using `<summary>` in a table is deprecated in HTML5 and should no longer be used.
+<div class="callout callout-alert">
+<p>
+<strong>Beware:</strong> Using `summary` in a table is deprecated in HTML5 and should no longer be used.
+</p>
+</div>
 
 ### Use table headers
 
@@ -42,13 +48,19 @@ Use table headers to describe the columns and rows.  Header cells must be marked
 
 The W3C published an excellent tutorial for more complex tables on [how to write tables](https://www.w3.org/WAI/tutorials/tables/) at WAI/tutorials.
 
-{: .callout .info }
-**Note**: The rule of thumb is "the simpler, the better." If your table is going to be very complex, consider splitting it up into more tables or find a different way to organize your data. It will probably also be easier to read for all users.
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> The rule of thumb is "the simpler, the better." If your table is going to be very complex, consider splitting it up into more tables or find a different way to organize your data. It will probably also be easier to read for all users.
+</p>
+</div>
 
 ## Examples
 
-{: .callout .dont }
-**Don't**: use a table purely for layout.  Using a table only for layout and not for displaying data makes the content hard to understand for screen reader user, because unrelated information about the table structure is also announced. 
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> use a table purely for layout. Using a table only for layout and not for displaying data makes the content hard to understand for screen reader user, because unrelated information about the table structure is also announced. 
+</p>
+</div>
 
 ```html
 // Incorrect: don’t use a table for layout only, for example, in forms.
@@ -61,8 +73,11 @@ The W3C published an excellent tutorial for more complex tables on [how to write
 </table>
 ```
 
-{: .callout .dont }
-**Don't**: use DIVs and CSS only to show tabular information. This way the HTML doesn't give any semantic information to screen reader users about how the data is structured. This relates to the WCAG success criterion [1.3.1 Info and Relationships](https://www.w3.org/WAI/WCAG22/quickref/#info-and-relationships) for more info.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> use DIVs and CSS only to show tabular information. This way the HTML doesn't give any semantic information to screen reader users about how the data is structured. This relates to the WCAG success criterion <a href="https://www.w3.org/WAI/WCAG22/quickref/#info-and-relationships">1.3.1 Info and Relationships</a>.
+</p>
+</div>
 
 ```html
 // Incorrect: don’t use meaningless divs to display meaningful data.
@@ -83,8 +98,11 @@ The W3C published an excellent tutorial for more complex tables on [how to write
 </div>
 ```
 
-{: .callout .do }
-**Do**: use an HTML table with table headers and table calls to show tabular information. With a caption to give the table its accessible name.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> use an HTML table with table headers and table calls to show tabular information. With a caption to give the table its accessible name.
+</p>
+</div>
 
 ```html
 // A data table in its most basic form.
@@ -109,8 +127,11 @@ The W3C published an excellent tutorial for more complex tables on [how to write
 
 Yes, you can use the ARIA attribute `role="presentation"` or `role="none"` to tell a screen reader user that this is not a data table and let it read out like it is text. [ARIA: presentation role](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles/presentation_role) on MDN gives more information.
 
-{: .info .callout }
-**Note**: removing the semantics from an HTML table can be done, but [don’t use ARIA to fix broken HTML](https://www.w3.org/TR/using-aria/#rule1). It’s a hack this way, not best practice. Use CSS instead for content layout. Adding the presentation role can be useful as a quick fix for legacy code, but not for new work.
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> removing the semantics from an HTML table can be done, but <a href="https://www.w3.org/TR/using-aria/#rule1">don’t use ARIA to fix broken HTML</a>. It’s a hack this way, not best practice. Use CSS instead for content layout. Adding the presentation role can be useful as a quick fix for legacy code, but not for new work.
+</p>
+</div>
 
 ## The Table block in WordPress
 

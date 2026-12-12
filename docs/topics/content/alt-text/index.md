@@ -14,8 +14,11 @@ contributors:
 
 The alternative text or “alt text” is used to provide an alternative to an image for users who can’t see it. Screen readers will announce that alternative text, so visitors that can not see the image will also know what it shows and won’t miss information. How do you add good alt text in your WordPress content?
 
-{: .info .callout }
-How to implement and name images in development is addressed in the "Frontend code" section [Images]({{site.baseurl}}/docs/topics/code/images/) of this documentation.
+<div class="callout callout-info">
+<p>
+How to implement and name images in development is addressed in the "Frontend code" section <a href="{{site.baseurl}}/docs/topics/code/images/">Images</a> of this documentation.
+</p>
+</div>
 
 ## The alternative text describes the purpose of an image
 
@@ -66,31 +69,47 @@ Alt text also is useful for [Answer Engine Optimisation](https://dubbot.com/dubb
 
 When announcing an image, the screen reader announces the alt text and the fact that it is an image. 
 
-{: .dont .callout}
-**Don't**: Add the words "Image of", `Image of a nest of kittens.`.   
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> add the words "Image of", `Image of a nest of kittens.`.   
 Screen readers already add the information that it's an image.
+</p>
+</div>
 
-{: .do .callout}
-**Do:** Be brief and to the point.  
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> be brief and to the point.  
 Add the alt text `A nest of kittens.`.
+</p>
+</div>
 
 ### Explain the essence of an image
 
 Think about what you want to tell with an image and capture that in the alt text.
 
-{: .dont .callout}
-**Don't**: Describe everything that's on the image, like the alt text:  
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> describe everything that's on the image, like the alt text:  
 "A photo of Jane, she is wearing her vintage dress by Dior, in her garden in full bloom, the sun is shining, she is smiling into the camera while holding a cup of coffee.".
+</p>
+</div>
 
 In a fashion blog, the relevant information might be "wearing a vintage dress by Dior", on a gardening page the background garden might be most important, describe what's important in the image.
 
-{: .do .callout}
+<div class="callout callout-info">
+<p>
 Be to the point, like the alt text for a portrait:  
-"Jane, smiling into the camera.".  
+"Jane, smiling into the camera.". 
+</p>
+<p>
 The alt text for a photo of Jane, showing off her dress:   
 "Jane, in vintage Dior.".    
+</p>
+<p>
 The alt text for a photo of Jane in her garden:    
-"Jane, in her garden in full bloom.".  
+"Jane, in her garden in full bloom.".
+</p>
+</div>
 
 ## Resources
 

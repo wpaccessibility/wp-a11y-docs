@@ -24,8 +24,11 @@ In most legislation, the same basis for compliance is used: WCAG, the Web Conten
 
 For example, if you sell to customers in the U.S., you need to look at the Americans with Disabilities Act. For the European Union, the European Accessibility Act applies. Both ultimately refer to WCAG as the technical standard for accessibility. Other than meeting those standards, you may have other obligations as well, like accessibility statements and self-reporting of known barriers.
 
-{: .callout .info }
-**Note**: if you are building a WordPress plugin or theme, your software may be used in any jurisdiction. Your WordPress Admin dashboard interfaces as well as public-facing outputs should conform to WCAG. Your customers may need your application to meet their local accessibility standards in to legally use it.
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> if you are building a WordPress plugin or theme, your software may be used in any jurisdiction. Your WordPress Admin dashboard interfaces as well as public-facing outputs should conform to WCAG. Your customers may need your application to meet their local accessibility standards in to legally use it.
+</p>
+</div>
 
 ## The Americans with Disabilities Act
 
@@ -71,8 +74,11 @@ Learn more [about Web Accessibility Directive](https://digital-strategy.ec.europ
 
 In Europe, a standard that is relevant for WAD as well as the EAA is EN 301 549. “EN” stands for European Norm, and it contains accessibility requirements for ICT products and services. For almost all requirements that apply to websites and apps, EN 301 549 references WCAG 2. EN 301 549 also contains requirements beyond websites and apps, such as closed software, real-time communication devices and stationary hardware . 
 
-{: .callout .alert}
-**Fair warning**: meeting all the success criteria for WCAG 2.1 or 2.2 will not ensure presumption of conformity with WAD or EAA, since EN 301 549 has extra requirements. So it's an important document to keep an eye on.
+<div class="callout callout-alert">
+<p>
+<strong>Fair warning:</strong> meeting all the success criteria for WCAG 2.1 or 2.2 will not ensure presumption of conformity with WAD or EAA, since EN 301 549 has extra requirements. So it's an important document to keep an eye on.
+</p>
+</div>
 
 Find the most [recent version of EN 301 549 (pdf)](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf)
 
