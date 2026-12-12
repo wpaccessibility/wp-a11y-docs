@@ -20,6 +20,8 @@ Listed are checklists that explain how to **manually check** for each WCAG succe
 
 To officially document the results of your checks, use the [WCAG-EM reporting tool](https://www.w3.org/WAI/eval/report-tool/) for the Website WCAG Evaluation Methodology by the W3C.
 
-<div markdown="block" class="callout callout-info">
-**Note**: If you only want to test for the `accessibility-ready` requirements, please read [Set up testing for the WordPress themes accessibility-ready program]({{site.baseurl}}/docs/accessibility-ready/testing-themes/). These requirements don't cover all the WCAG success criteria.
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> If you only want to test for the `accessibility-ready` requirements, please read <a href="{{site.baseurl}}/docs/accessibility-ready/testing-themes/">Set up testing for the WordPress themes accessibility-ready program</a>. These requirements don't cover all the WCAG success criteria.
+</p>
 </div>

@@ -10,8 +10,10 @@ nav_order: 5
 
 Testing for valid, semantic HTML is essential for the accessibility of your work. On this page we list some essential requirements and best resources. It gives you the minimum tests you need to do during development, preferably before you ever commit your work.
 
-<div markdown="block" class="callout callout-info">
-**Note**: test web accessibility against the generated DOM and not only on the codebase itself.
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> test web accessibility against the generated DOM and not only on the codebase itself.
+</p>
 </div>
 
 While you develop, always test the following items:
@@ -27,8 +29,10 @@ For WordPress, we aim to meet [WCAG accessibility guidelines](https://www.w3.org
 
 In the section [Accessibility standards and best practice]({{site.baseurl}}/docs/topics/code/) you’ll find documentation and resources.
 
-<div markdown="block" class="callout callout-alert">
-**Note**: automated testing is not perfect. Automated testing doesn't catch all accessibility issues and can give false positives. Additional manual testing is always required.
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> automated testing is not perfect. Automated testing doesn't catch all accessibility issues and can give false positives. Additional manual testing is always required.
+</p>
 </div>
 
 ## The main topics to check

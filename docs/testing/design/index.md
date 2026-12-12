@@ -73,7 +73,7 @@ Related documentation:
 
 ## Readability
 
-Please note: these are recommendations and not WCAG 2.2 AA requirements:
+Please note: These are recommendations and not WCAG 2.2 AA requirements:
 
 - Break text into hierarchical headings (H1, H2, H3).
 - Avoid all uppercase for headings or paragraphs of text.
@@ -88,8 +88,14 @@ Related documentation:
 - [Heading structure in theme development]({{site.baseurl}}/docs/topics/code/heading-structure/) in Standards and best Practices: Frontend code.
 - [Readability]({{site.baseurl}}/docs/topics/content/readability/), in Standard and best practice: Content and images.
 
-<div markdown="block" class="callout callout-info">
-Note: The Web Content Accessibility Guidelines at level **AA** don't address readability. Decent readability is considered a recommendation. However, WCAG 2.2 Level **AAA** has four success criteria for readability: [3.1.3 Unusual Words](https://www.w3.org/WAI/WCAG22/quickref/#unusual-words), [3.1.4 Abbreviations](https://www.w3.org/WAI/WCAG22/quickref/#abbreviations), [3.1.5 Reading level](https://www.w3.org/WAI/WCAG22/quickref/#reading-level), [3.1.6 Pronunciation](https://www.w3.org/WAI/WCAG22/quickref/#pronunciation).
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> The Web Content Accessibility Guidelines at level <strong>AA</strong> don't address readability. Decent readability is considered a recommendation. However, WCAG 2.2 Level <strong>AAA</strong> has four success criteria for readability: 
+<a href="https://www.w3.org/WAI/WCAG22/quickref/#unusual-words">3.1.3 Unusual Words</a>, 
+<a href="https://www.w3.org/WAI/WCAG22/quickref/#abbreviations">3.1.4 Abbreviations</a>, 
+<a href="https://www.w3.org/WAI/WCAG22/quickref/#reading-level">3.1.5 Reading level</a> and  
+<a href="https://www.w3.org/WAI/WCAG22/quickref/#pronunciation">3.1.6 Pronunciation</a>.
+</p>
 </div>
 
 ## Proximity
