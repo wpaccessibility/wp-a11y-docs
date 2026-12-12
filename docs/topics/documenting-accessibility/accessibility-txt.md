@@ -15,8 +15,10 @@ An `accessibility.txt` file is a file that can be included in plugins and themes
 
 When completed thoroughly, this file helps website owners make informed decisions when choosing plugins and themes. The file is most helpful when it clearly describes accessibility audit status, testing methodology, and included accessibility features. It also provides information on reporting accessibility issues, making it easier to ensure websites remain compliant with accessibility standards over time, and developers can be notified of issues as they are identified.
 
-<div markdown="block" class="callout callout-alert">
-As of **June 30th, 2026**, Accessibility Ready themes must include an `accessibility.txt` file that adheres to the WordPress theme accessibility readme standard described below.
+<div class="callout callout-info">
+<p>
+<strong>Please note:</strong>As of <strong>June 30th, 2026</strong>, Accessibility Ready themes must include an `accessibility.txt` file that adheres to the WordPress theme accessibility readme standard described below.
+</p>
 </div>
 
 ## Required Format
@@ -65,12 +67,16 @@ This section provides a short summary of your approach to accessibility during t
 
 Examples:
 
-<div markdown="block" class="callout callout-tutorial">
-“This theme was designed and developed with accessibility best practices in mind, following WCAG 2.2 guidelines.”
+<div class="callout callout-tutorial">
+<p>
+<strong>Example:</strong> “This theme was designed and developed with accessibility best practices in mind, following WCAG 2.2 guidelines.”
+</p>
 </div>
 
-<div markdown="block" class="callout callout-tutorial">
-“We are committed to making our plugins usable by as many people as possible, including those using assistive technologies.”
+<div class="callout callout-tutorial">
+<p>
+<strong>Example:</strong>“We are committed to making our plugins usable by as many people as possible, including those using assistive technologies.”
+</p>
 </div>
 
 ### Quick Information
@@ -116,42 +122,50 @@ This section names the CSS class used in your theme or plugin to visually hide c
 
 You may use any naming convention for your class, but must visually hide content with the [required CSS for a screen reader text class.]({{site.baseurl}}/docs/topics/code/screen-reader-text/)
 
-<div markdown="block" class="callout callout-tutorial">
-**Example:**
+<div class="callout callout-tutorial">
+<p>
+<strong>Example:</strong>
 `.screen-reader-text`
+</p>
 </div>
 
 ### Accessibility Features
 
 A list or description of accessibility enhancements built into the theme or plugin above and beyond [theme accessibility-ready requirements]({{site.baseurl}}/docs/accessibility-ready/theme-guidelines/). This section can be omitted if no features exist.
 
-<div markdown="block" class="callout callout-tutorial">
-**Example:**
+<div class="callout callout-tutorial">
+<p>
+<strong>Example:</strong>
 "In addition to meeting accessibility-ready requirements, the theme provides stylesheets for light mode, dark mode, and high contrast mode. These styles will be enabled automatically based on operating system color mode preferences, but in the theme settings, there is an option to turn on a front-end toggle allowing users to switch between color modes."
+</p>
 </div>
 
 ### Accessibility Help Contact
 
 This section tells users how to get help if they experience accessibility issues with your theme or plugin.
 
-<div markdown="block" class="callout callout-tutorial">
-**Examples:**
+<div class="callout callout-tutorial">
+<p>
+<strong>Examples:</strong>
 
-"If you need accessibility help, email us at [support@example.com](mailto:support@example.com)."
+"If you need accessibility help, email us at <a href="mailto:support@example.com">support@example.com</a>."
 
-"Accessibility support information: [https://example.com/support](https://example.com/support)"
+"Accessibility support information: <a href="#dummy-link">https://example.com/support</a>"
+</p>
 </div>
 
 ### Where to Report Issues
 
 This section provides a designated channel for users to report accessibility bugs or concerns.
 
-<div markdown="block" class="callout callout-tutorial">
-**Examples:**
+<div class="callout callout-tutorial">
+<p>
+<strong>Examples:</strong>
 
-[https://wordpress.org/support/theme/theme-slug-here/](https://wordpress.org/support/theme/theme-slug-here/)
+<a href="#dummy-link">https://wordpress.org/support/theme/theme-slug-here/</a>
 
 "Please report accessibility issues on our GitHub repository, https://github.com/URL."
+</p>
 </div>
 
 ## Markdown
