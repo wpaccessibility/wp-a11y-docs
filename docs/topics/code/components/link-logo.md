@@ -13,8 +13,10 @@ contributors:
 
 How do you give a link on a logo in the header a good accessible name? There are two options for adding the accessible name: via the alt attribute of the logo-image or via an aria-label on the link. Which option you choose depends on the framework, CMS, or design system you're using your preference or theme.
 
-{: .callout .info }
-**Note**: This topic was originally published on the HTMLHell Advent Calendar as: [A link on a logo in the header, what should the alt-text be?](https://www.htmhell.dev/adventcalendar/2024/1/) and here updated and rewritten for WordPress specifically.
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> This topic was originally published on the HTMLHell Advent Calendar as: <a href="#dummy-lhttps://www.htmhell.dev/adventcalendar/2024/1/">A link on a logo in the header, what should the alt-text be?</a> and here updated and rewritten for WordPress specifically.</p>
+</div>
 
 It's a common pattern to use a logo in the header as a link to the homepage. But what should the accessible name of the link be? "My WordPress plugin", "Homepage," or "Logo of my WordPress plugin"? Does it even matter?
 
@@ -27,7 +29,6 @@ The problem with linking a logo is that it serves two purposes:
 
 So explain that this is a logo and where the link leads, for example, "Site name logo, to the homepage".
 
-{: .callout .info }
 **Note**: Always start the accessible name with the visible information, so that the link is easier to select for people who use speech recognition software.
 
 ## Option 1: The accessible name in the alt attribute of an image
@@ -100,7 +101,6 @@ How do screen readers read this?
 
 ## Discussion
 
-{: .callout .alert}
 **Disclaimer**: This article is only about assigning the accessible name. Implementing it on a website involves more, such as displaying the focus style, the exact location, and assigning aria-current="page" or removing the link on the front page.
 
 ### Do I need the word "logo"? 
