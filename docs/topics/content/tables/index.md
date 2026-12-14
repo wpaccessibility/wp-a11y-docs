@@ -56,6 +56,7 @@ How to create tables in frontend development is addressed in the “Frontend cod
 Entering the table, the caption is announced, then the table headers, and then with each cell the header is repeated with the cell data. In the table above "The cities of WordCamp Europe" is the caption. "Year", "City", and "Country" are the table headers.
 
 <video data-able-player data-youtube-nocookie="true" data-youtube-id="HRubrn1T3xU" data-heading-level="0"></video>
+[Watch the video "A table announced in VoiceOver" on YouTube](https://www.youtube.com/watch?v=HRubrn1T3xU).
 
 When designing the structure of a table, keep in mind: when a complex table is hard to make accessible, it's probably also hard to understand for every reader. It's sometimes best to split up a complex table into multiple tables or use a different structure, such as unordered lists. Try to display the data as simply as possible, always keeping your reader in mind.
 
