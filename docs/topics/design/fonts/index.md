@@ -63,18 +63,20 @@ Always give the user the opportunity to scale the display themselves. So, never 
 
 <div class="callout callout-warning">
 <p><strong>Don't:</strong> prevent users to alter the text size in a webpage.</p>
+</div>
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
 ```
-</div>
+
 
 <div class="callout callout-tip">
 <p>
 <strong>Do:</strong> give users control of how they view text a webpage.</p>
+</div>
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ```
-</div>
+
 
 ## Adjustable text style properties
 
