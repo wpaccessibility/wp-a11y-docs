@@ -63,8 +63,11 @@ If you want to make a duplicate link only clickable by a mouse, there is a quick
 </a>
 ```
 
-{: .callout .dont }
-**Don't** wrap the entire contents of a card inside a link. This is not helpful for screen readers. The whole content of the card is announced, making the link incomprehensible and way too long.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> wrap the entire contents of a card inside a link. This is not helpful for screen readers. The whole content of the card is announced, making the link incomprehensible and way too long.
+</p>
+</div>
 
 The link text of the code construction below will be: 
 > "Quick wins to improve the accessibility of your website
@@ -87,8 +90,11 @@ Instead of just:
 </a>
 ```
 
-{: .callout .do}
-**Do**: Use one link to the page per card.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> Use one link to the page per card.
+</p>
+</div>
 
 Adding a link inside a heading is open to debate. But this way the page title will also show up in the screen reader's headings list, so that’s probably not a bad thing. As we are all used to the heading being a link, it has become a WordPress convention. Removing the “continue reading” link could be an option to clean up the link clutter.
 
@@ -117,8 +123,10 @@ Adding a link inside a heading is open to debate. But this way the page title wi
 
 ```
 
-{: .callout .info }
-**Please note**: Linking metadata like categories, dates, and authors in a card also adds to the link clutter. You can link those items on the page itself, but please avoid doing so in cards for screen reader and keyboard usability.
+<div class="callout callout-info">
+<p>
+<strong>Please note:</strong> Linking metadata like categories, dates, and authors in a card also adds to the link clutter. You can link those items on the page itself, but please avoid doing so in cards, for screen reader and keyboard usability.</p>
+</div>
 
 #### Accessible clickable card
 
