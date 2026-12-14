@@ -52,7 +52,6 @@ The `id="wp--skip-link--target"` to move the keyboard focus is added to `<main>`
 <main id="wp--skip-link--target" class="[...]">
 ```
 
-{: .callout .alert }
 **Please note**: there needs to be a `<main>` landmark in your theme, otherwise this function doesn't work. Read the discussion about this on the GitHub issue [Themes: Document the auto addition of skip links on Block Themes](https://github.com/WordPress/Documentation-Issue-Tracker/issues/1677) by Matias Benedetto on the WordPress Documentation-Issue-Tracker.
 
 The CSS is added by [wp_enqueue_block_template_skip_link()](https://developer.wordpress.org/reference/functions/wp_enqueue_block_template_skip_link/).
@@ -97,8 +96,6 @@ Read more about the [.screen-reader-text class]({{site.baseurl}}/docs/topics/cod
 ### Skip link in classic themes
 
 For implementing a skip link in classic themes, please read the guide by Carolina Nymark: [How to add and test skip links](https://make.wordpress.org/themes/2019/07/14/how-to-add-and-test-skip-links/).
-
-
 
 ## Resources
 
