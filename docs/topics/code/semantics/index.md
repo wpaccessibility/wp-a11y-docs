@@ -19,8 +19,10 @@ The browser stores this information in the DOM (Document Object Model]) and in t
 
 The topic [Accessible name]({{site.baseurl}}/docs/topics/code/accessible-name/) describes the accessibility tree in more detail.
 
-{: .callout .info }
-**Note**: Don't look down on HTML. It's the API that interacts with your browser. All the code you write, like JavaScript, React, PHP, CSS, and whatever language or framework you use, is ultimately transformed into the DOM and the accessibility tree. And what's in there must make sense.
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> Don't look down on HTML. It's the API that interacts with your browser. All the code you write, like JavaScript, React, PHP, CSS, and whatever language or framework you use, is ultimately transformed into the DOM and the accessibility tree. And what's in there must make sense.</p>
+</div>
 
 ## The DOM, the Document Object Model
 
@@ -65,8 +67,11 @@ Not all semantic elements are directly interpreted by assistive technology. `<st
 
 ### Incorrect use of HTML
 
-{: .callout .dont }
-**Don't** use a `<div>` or an `<a>` for an interactive element like a `<button>`. A `<div>` doesn’t get keyboard focus and gives no information about its role, state or value. A link Use `<a>` only for a change of location, not to invoke an action.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong>  use a div or an a (link) for an interactive element like a button. A div doesn’t get keyboard focus and gives no information about its role, state or value. Use a link only for a change of location, not to invoke an action.
+</p>
+</div>
 
 ```html
 <!-- Do not copy,this is incorrect code -->
@@ -75,8 +80,11 @@ Not all semantic elements are directly interpreted by assistive technology. `<st
 <a class="menu-toggle" href="#">Menu</a>
 ```
 
-{: .callout .do }
-Use the proper HTML element, in this case a button, for an interactive element. It will add the right role, state and value.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> Use the proper HTML element, in this case a button, for an interactive element. It will add the right role, state and value.
+</p>
+</div>
 
 ```html
 <button class="menu-toggle">menu</button>
@@ -133,5 +141,3 @@ About the use of semantic HTML:
 - [Can I use](https://caniuse.com/), by Alexis Deveria.
 - [Can I include](https://caninclude.onrender.com/), by CyberLight.
 - [A Web Developer’s Guide to Buttons vs Links](https://www.a11y-collective.com/blog/button-vs-link/), by The ALLY Collective.
-
-
