@@ -6,6 +6,7 @@ description: Learn what is important for an accessible modal dialog.
 nav_order: 5
 contributors: 
   - Rian Rietveld
+  - Hidde de Vries
   - Joe Dolson
 ---
 
