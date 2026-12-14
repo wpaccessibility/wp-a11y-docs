@@ -91,7 +91,6 @@ In this example a table with data is displayed. The user can select a category, 
 
 With `wp.a11y.speak()` we can announce that the table has been updated with new data.
 
-{: .callout .alert}
 **Note**: `wp.a11y.speak()` is only available after "DOM ready", so be sure not to call it earlier!
 
 ### In functions.php
