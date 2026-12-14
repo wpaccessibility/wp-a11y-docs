@@ -1,28 +1,31 @@
 ---
-title: The dialog modal
+title: Dialogs
 layout: default
 parent: Components
-description: Learn what is important for an accessible dialog modal.
+description: Learn what is important for an accessible modal dialog.
 nav_order: 5
 contributors: 
   - Rian Rietveld
   - Joe Dolson
 ---
 
-# The dialog modal
+# Dialogs
 
 A dialog is a window that separates content from the main content of a page. It can ask questions or require user input. 
 
-When the dialog is active and opened, only the content inside the dialog should be available for interaction. Visually, it’s usually overlaid on top of the main content.
+When the modal dialog is active and opened, only the content inside the dialog should be available for interaction. Visually, it’s usually overlaid on top of the main content.
 
-{: .callout .info }
-**Please note**: This page will not give you a full guide on how to create an accessible dialog modal, there is a lot to tell. But it gives you a brief overview of the requirements and points you to the relevant documentation and specifications.
+<div class="callout callout-info">
+<p>
+<strong>Please note:</strong> This page will not give you a full guide on how to create an accessible dialog modal, there is a lot to tell. But it gives you a brief overview of the requirements and points you to the relevant documentation and specifications.
+</p>
+</div>
 
-![Form inside dialog modal]({{site.baseurl}}/assets/images/modal-dialog.png)
+![Form inside dialog]({{site.baseurl}}/assets/images/modal-dialog.png)
 
-## Behavior of an accessible dialog modal
+## Behavior of an accessible dialog
 
-Provide keyboard interaction and restricting focus within the modal helps keyboard users to navigate the content inside the dialog modal and only navigate back to the main content when they’re ready.
+Provide keyboard interaction and restricting focus within the modal helps keyboard users to navigate the content inside the modal dialog and only navigate back to the main content when they’re ready.
 
 - When a dialog opens, the keyboard focus moves to an element inside the dialog.
 - When the user tabs, the keyboard focus moves to the next tabbable element inside the dialog. If the keyboard focus is on the last tabbable element inside the dialog, it moves to the first tabbable element inside the dialog.
@@ -34,17 +37,20 @@ Use of appropriate WAI-ARIA roles, states, and properties markup for dialog help
 A screen reader user should know they are opening a modal and what the purpose of the modal is. Also, the close button icon should have a proper [accessible name]({{site.baseurl}}/docs/topics/code/images/alt-text/).
 
 At the moment there are two ways to set up a dialog modal: using the [ARIA role dialog](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/Using_the_dialog_role), or using the [HTML dialog element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog), both with supporting ARIA. 
+The native `<dialog>` element (using `.showModal()`) is the only way to get a true modal that uses the browsers' top layer and takes care of making the rest of the page inert.
+Using `<dialog>` with `.show()` creates a non-modal dialog.
 
-{: .callout .alert }
 **Note:** the HTML5 element `<dialog>` is not supported by Internet Explorer. 
 
-Detailed information about using ARIA for dialog modals can be found in the [WAI-ARIAI-ARIA authoring practices for modals](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/) and in the [dialog role WAI-ARIA specifications](https://w3c.github.io/aria/#dialog) by the W3C.
+Detailed information about using ARIA for dialogs can be found in the [Dialog (Modal) Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/) in the ARIA Authoring Practices Guide and in the [dialog role WAI-ARIA specifications](https://www.w3.org/TR/wai-aria-1.3/) by the W3C.
 
-## Dialog modal in WordPress
+Some dialogs shouldn't use a dialog role. Read  [Potential roles for your popover](https://hidde.blog/popover-semantics/#heading-3) by Hidde de Vries on roles for popovers.
+
+## Dialogs in WordPress
 
 The page [Modal in the block editor reference guide](https://developer.wordpress.org/block-editor/reference-guides/components/modal/) provides you with good practice information for modals and how to implement it with the React component `Modal`.
 
-There are many blocks and plugins for dialog modals for WordPress. Please check the accessibility before you use them on your website. 
+There are many blocks and plugins for dialogs for WordPress. Please check the accessibility before you use them on your website. 
 
 ## Resources
 
