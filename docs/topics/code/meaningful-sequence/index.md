@@ -69,9 +69,9 @@ More about accessible tables in:
 - [Place the label above the form field]({{site.baseurl}}/docs/topics/forms/input-label/label-location/) in  Web forms, Input and label.
 - [Place descriptions between label and form field]({{site.baseurl}}/docs/topics/forms/descriptions/location-description/) in Web forms, Input and description.
 - [Tables in the content]({{site.baseurl}}/docs/topics/content/tables/) in Content and images.
-- [Tables in front-end development]({{site.baseurl}}/docs/topics/code/tables/) in  Frontend code.
+- [Tables in front-end development]({{site.baseurl}}/docs/topics/code/tables/) in Frontend code.
 
 ### Other resources
 
 - [Ordering flex items](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Ordering_items), by MDN.
-- [SC 1.3.2 - What does "Meaningful Sequence" mean?](), by Julia Tol for Proper Access.
+- [SC 1.3.2 - What does "Meaningful Sequence" mean?](https://www.properaccess.nl/en/blog/wcag-1-3-2-meaningful-sequence/), by Julia Tol for Proper Access.
