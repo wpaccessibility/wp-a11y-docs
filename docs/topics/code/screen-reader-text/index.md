@@ -70,7 +70,6 @@ If you’re using the class ‘.screen-reader-text’ on any other focusable ele
 - `word-wrap: normal;` to avoid screen readers reading the text letter for letter, as the text is placed in a 1-pixel wide space. Many screen reader and browser combinations announce broken words as they would appear visually.
 - `clip` is deprecated and is being removed from WordPress core as of WordPress 6.8, `clip-path` now has support for this usage for modern browsers (source: [Can I use](https://caniuse.com/?search=clip-path)).
 
-{: .callout .alert }
 **Beware**: `display: none;` and `visibility: hidden;` hide text from screen, but also for a screen reader, so they can’t be used to give extra information to screen reader users.
 
 ## Practical examples
@@ -109,16 +108,22 @@ A heading to make the heading structure meaningful and understandable. This also
 
 If you include screen-reader-text as a part of a longer string in your WordPress theme, make sure the construction is translatable as a whole string (see [Internationalization in the Theme Handbook](https://developer.wordpress.org/themes/classic-themes/functionality/internationalization/)). The word order may vary in different languages.
 
-{: .callout .dont }
-**Don't** force the word order as it may vary in different languages.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> force the word order as it may vary in different languages.
+</p>
+</div>
 
 ```php
 <!-- don't copy, this is incorrect -->
 echo __( 'Continue reading', 'textdomain' ) . ' ' . get_the_title() . '';
 ```
 
-{: .callout .do }
-**Do** make the word order flexible, translators can now change the word order.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> make the word order flexible, translators can now change the word order.
+</p>
+</div>
 
 ```php
 printf(
