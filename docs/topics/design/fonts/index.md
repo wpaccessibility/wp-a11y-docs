@@ -23,9 +23,11 @@ And do so without losing content or functionality. This means that after resizin
 
 For readability, it's important to provide fonts in sizes and shapes that are easy to read. WCAG 2 doesn't provide guidelines for font size or shape, but it's best practice to offer fonts that are easy to read.
 
-{: .callout .info }
-**Note**: Text should also have a good color contrast to be readable. The topic [Color contrast of text against its background]({{site.baseurl}}/docs/topics/design/color/color-contrast-text/) addresses this.
-
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> Text should also have a good color contrast to be readable. The topic <a href="{{site.baseurl}}/docs/topics/design/color/color-contrast-text/">Color contrast of text against its background</a> addresses this.
+</p>
+</div>
 ## Resize text and reflow
 
 The difference between resize and reflow: resize affects only the text itself; reflow zooms the entire view of a web page. 
@@ -59,17 +61,20 @@ But there are exceptions. according to [Understanding SC 1.4.10 Reflow](https://
 
 Always give the user the opportunity to scale the display themselves. So, never set the viewport to `user-scalable=no;`. This setting prevents the user from using the browser’s zoom on mobile devices. Many mobile devices will ignore this meta setting due to its impact on accessibility.
 
-{: .callout .dont }
-**Don't**: Prevent users to alter the text size in a webpage.
+<div class="callout callout-warning">
+<p><strong>Don't:</strong> prevent users to alter the text size in a webpage.</p>
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
 ```
+</div>
 
-{: .callout .do }
-**Do**: Give users control of how they view text a webpage.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> give users control of how they view text a webpage.</p>
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ```
+</div>
 
 ## Adjustable text style properties
 
@@ -98,8 +103,11 @@ p {
 
 The common way to test this is to view the webpage using the [text spacing bookmarklet](https://codepen.io/stevef/full/YLMqbo) by Steven Faulkner. 
 
-{: .callout .info :}
-**Please note**: The website **doesn't** need to offer settings to customize this in a toolbar. The settings only need to be supported in HTML/CSS when the user sets them.
+<div class="callout callout-warning">
+<p>
+<strong>Please note:</strong> The website **doesn't** need to offer settings to customize this in a toolbar. The settings only need to be supported in HTML/CSS when the user sets them.
+</p>
+</div>
 
 How to test text spacing in detail is described in [Support for reflow, resize, and text spacing changes]({{site.baseurl}}/docs/accessibility-ready/theme-guidelines/reflow-resize/) in the Theme guidelines for the WordPress accessibility-ready program.
 
