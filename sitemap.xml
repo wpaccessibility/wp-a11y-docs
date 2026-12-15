@@ -121,10 +121,6 @@
 <lastmod>2026-02-05T07:56:14+00:00</lastmod>
 </url>
 <url>
-<loc>https://wpaccessibility.org//docs/about/disclaimer/</loc>
-<lastmod>2026-10-01T12:49:25+00:00</lastmod>
-</url>
-<url>
 <loc>https://wpaccessibility.org//docs/start/training/discussion/</loc>
 <lastmod>2026-03-17T08:42:11+00:00</lastmod>
 </url>
@@ -419,6 +415,10 @@
 <url>
 <loc>https://wpaccessibility.org//docs/wp-a11y/</loc>
 <lastmod>2026-05-25T06:47:43+00:00</lastmod>
+</url>
+<url>
+<loc>https://wpaccessibility.org//docs/disclaimer/</loc>
+<lastmod>2026-12-15T07:14:26+00:00</lastmod>
 </url>
 <url>
 <loc>https://wpaccessibility.org//docs/testing/content/</loc>
