@@ -17,7 +17,7 @@ When completed thoroughly, this file helps website owners make informed decision
 
 <div class="callout callout-info">
 <p>
-<strong>Please note:</strong>As of <strong>June 30th, 2026</strong>, Accessibility Ready themes must include an `accessibility.txt` file that adheres to the WordPress theme accessibility readme standard described below.
+<strong>Please note:</strong>As of <strong>June 30th, 2026</strong>, Accessibility Ready themes must include an <code>accessibility.txt</code> file that adheres to the WordPress theme accessibility readme standard described below.
 </p>
 </div>
 
@@ -75,7 +75,7 @@ Examples:
 
 <div class="callout callout-tutorial">
 <p>
-<strong>Example:</strong>“We are committed to making our plugins usable by as many people as possible, including those using assistive technologies.”
+<strong>Example:</strong> “We are committed to making our plugins usable by as many people as possible, including those using assistive technologies.”
 </p>
 </div>
 
@@ -124,8 +124,7 @@ You may use any naming convention for your class, but must visually hide content
 
 <div class="callout callout-tutorial">
 <p>
-<strong>Example:</strong>
-`.screen-reader-text`
+<strong>Example:</strong> <code>.screen-reader-text</code>.
 </p>
 </div>
 
@@ -147,9 +146,9 @@ This section tells users how to get help if they experience accessibility issues
 <div class="callout callout-tutorial">
 <p>
 <strong>Examples:</strong>
-
 "If you need accessibility help, email us at <a href="mailto:support@example.com">support@example.com</a>."
-
+</p>
+<p>
 "Accessibility support information: <a href="#dummy-link">https://example.com/support</a>"
 </p>
 </div>
@@ -161,9 +160,9 @@ This section provides a designated channel for users to report accessibility bug
 <div class="callout callout-tutorial">
 <p>
 <strong>Examples:</strong>
-
 <a href="#dummy-link">https://wordpress.org/support/theme/theme-slug-here/</a>
-
+</p>
+<p>
 "Please report accessibility issues on our GitHub repository, https://github.com/URL."
 </p>
 </div>

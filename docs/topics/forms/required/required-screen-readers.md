@@ -53,7 +53,7 @@ If you decide to use `required`, also use `novalidate` on the form element to pr
 
 <div class="callout callout-info">
 <p>
-<strong>Note:</strong> The use of `aria-invalid` is addressed in <a href="{{site.baseurl}}/docs/topics/forms/feedback/screen-reader-feedback/">Provide feedback to screen reader users on form errors</a>. 
+<strong>Note:</strong> The use of <code>aria-invalid</code> is addressed in <a href="{{site.baseurl}}/docs/topics/forms/feedback/screen-reader-feedback/">Provide feedback to screen reader users on form errors</a>. 
 </p>
 </div>
 

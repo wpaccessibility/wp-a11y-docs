@@ -22,6 +22,6 @@ To officially document the results of your checks, use the [WCAG-EM reporting to
 
 <div class="callout callout-info">
 <p>
-<strong>Note:</strong> If you only want to test for the `accessibility-ready` requirements, please read <a href="{{site.baseurl}}/docs/accessibility-ready/testing-themes/">Set up testing for the WordPress themes accessibility-ready program</a>. These requirements don't cover all the WCAG success criteria.
+<strong>Note:</strong> If you only want to test for the accessibility-ready requirements, please read <a href="{{site.baseurl}}/docs/accessibility-ready/testing-themes/">Set up testing for the WordPress themes accessibility-ready program</a>. These requirements don't cover all the WCAG success criteria.
 </p>
 </div>

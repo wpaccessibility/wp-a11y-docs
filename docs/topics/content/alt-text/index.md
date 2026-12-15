@@ -71,7 +71,7 @@ When announcing an image, the screen reader announces the alt text and the fact 
 
 <div class="callout callout-warning">
 <p>
-<strong>Don't:</strong> add the words "Image of", `Image of a nest of kittens.`.   
+<strong>Don't:</strong> add the words "Image of", <code>Image of a nest of kittens.</code>.   
 Screen readers already add the information that it's an image.
 </p>
 </div>
@@ -79,7 +79,7 @@ Screen readers already add the information that it's an image.
 <div class="callout callout-tip">
 <p>
 <strong>Do:</strong> be brief and to the point.  
-Add the alt text `A nest of kittens.`.
+Add the alt text <code>A nest of kittens.</code>.
 </p>
 </div>
 

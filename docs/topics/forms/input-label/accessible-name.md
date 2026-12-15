@@ -109,7 +109,7 @@ If you have to, here are the basics:
 <button>Go</button>
 ```
 
-<div class="callout callout-info">
+<div class="callout callout-warning">
 <p>
 <strong>Beware:</strong> Visual text or equivalent, like a search icon, should always be visible, so sighted users don't have to guess what they need to fill out.
 </p>
@@ -119,7 +119,7 @@ If you must hide a label or control from vision, use the CSS class [.screen-read
 
 <div class="callout callout-warning">
 <p>
-<strong>Don't:</strong>  use the CSS `display: none`, `visibility: hidden` or the HTML attribute `hidden` on a label, as that also removes the element, and its accessible name, from the accessibility tree.
+<strong>Don't:</strong>  use the CSS <code>display: none</code>, <code>visibility: hidden</code> or the HTML attribute <code>hidden</code> on a label, as that also removes the element, and its accessible name, from the accessibility tree.
 </p>
 </div>
 

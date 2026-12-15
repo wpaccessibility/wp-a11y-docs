@@ -38,7 +38,7 @@ If a caption is not possible, add a heading just above the table with a heading 
 
 <div class="callout callout-alert">
 <p>
-<strong>Beware:</strong> Using `summary` in a table is deprecated in HTML5 and should no longer be used.
+<strong>Beware:</strong> Using <code>summary</code> in a table is deprecated in HTML5 and should no longer be used.
 </p>
 </div>
 
@@ -75,7 +75,7 @@ The W3C published an excellent tutorial for more complex tables on [how to write
 
 <div class="callout callout-warning">
 <p>
-<strong>Don't:</strong> use DIVs and CSS only to show tabular information. This way the HTML doesn't give any semantic information to screen reader users about how the data is structured. This relates to the WCAG success criterion <a href="https://www.w3.org/WAI/WCAG22/quickref/#info-and-relationships">1.3.1 Info and Relationships</a>.
+<strong>Don't:</strong> use <code>div</code>s and CSS only to show tabular information. This way the HTML doesn't give any semantic information to screen reader users about how the data is structured. This relates to the WCAG success criterion <a href="https://www.w3.org/WAI/WCAG22/quickref/#info-and-relationships">1.3.1 Info and Relationships</a>.
 </p>
 </div>
 

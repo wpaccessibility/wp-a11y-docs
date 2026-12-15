@@ -18,7 +18,7 @@ We keep track of the work on the documentation in the project board [WP A11y doc
 
 <div class="callout callout-tip">
 <p>
-<strong>Tip:</strong>  Please write the content yourself and use AI (artificial intelligence) only to translate or to check the quality of your English.
+<strong>Tip:</strong> Please write the content yourself and use AI (artificial intelligence) only to translate or to check the quality of your English.
 </p>
 </div>
 

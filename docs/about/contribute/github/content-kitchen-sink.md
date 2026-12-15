@@ -191,7 +191,7 @@ Use HTML inside callouts.
 </p>
 </div>
 
-<div class="callout callout-info">
+<div class="callout callout-warning">
 <p>
 <strong>Warning:</strong> When something is particularly precarious, use the “warning” callout.
 </p>
@@ -235,7 +235,7 @@ Use HTML inside callouts.
 </p>
 </div>
 
-<div class="callout callout-info">
+<div class="callout callout-warning">
 <p>
 <strong>Warning:</strong> When something is particularly precarious, use the “warning” callout. Also use warning for "don't" examples.
 </p>

@@ -23,8 +23,8 @@ Abdulqudus Abubakre gives an excellent, detailed writeup of the accessible name 
 
 <div class="callout callout-info">
 <p>
-<strong>Please note:</strong> An `aria-label` attribute on a link or a button overrides all textual content within.   
-For example, the accessible name of the button `<button aria-label="Close">Open</button>` is "Close".
+<strong>Please note:</strong> An <code>aria-label</code> attribute on a link or a button overrides all textual content within.   
+For example, the accessible name of the button <code>&lt;button aria-label="Close">Open&lt;/button></code> is "Close".
 </p>
 </div>
 
@@ -65,7 +65,7 @@ The accessibility tree of Chrome shows the following relevant information: the a
 
 <div class="callout callout-info">
 <p>
-<strong>Info:</strong> In this example the accessible name is taken from "Contents". The other options are not specified. An accessible name can be overwritten. Here the different steps for defining an accessible name are shown and sorted in order of the computation. A value for the `aria-label` will overwrite the Contents value.
+<strong>Info:</strong> In this example the accessible name is taken from "Contents". The other options are not specified. An accessible name can be overwritten. Here the different steps for defining an accessible name are shown and sorted in order of the computation. A value for the <code>aria-label</code> will overwrite the Contents value.
 </p>
 </div>
 

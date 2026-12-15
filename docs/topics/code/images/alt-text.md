@@ -34,7 +34,7 @@ When the alt attribute is not present, a screen reader may announce the **filena
 
 <div class="callout callout-warning">
 <p>
-<strong>Don't:</strong> remove the `alt` attribute
+<strong>Don't:</strong> remove the <code>alt</code> attribute.
 </p>
 </div>
 
@@ -46,7 +46,7 @@ Will be announced in VoiceOver as "IMG_123, image".
 
 <div class="callout callout-tip">
 <p>
-<strong>Do:</strong> add an `alt` attribute, describing the purpose of the image.
+<strong>Do:</strong> add an <code>alt</code>, describing the purpose of the image.
 </p>
 </div>
 
@@ -54,7 +54,6 @@ Will be announced in VoiceOver as "IMG_123, image".
 <img src="IMG_123.jpg" alt="All T-shirts are on sale">
 ```
 Will be announced in VoiceOver as "All T-shirts are on sale, image".
-
 
 ## Alternative text on an svg
 

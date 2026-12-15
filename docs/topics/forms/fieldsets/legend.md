@@ -56,7 +56,7 @@ A legend can contain a heading. Make sure that the heading level fits correctly 
 
 <div class="callout callout-alert">
 <p>
-<strong>Alert:</strong> The reverse is not true: a heading may not contain a `legend`, because the `legend` needs to be an immediate child of the `fieldset`.
+<strong>Alert:</strong> The reverse is not true: a heading may not contain a <code>legend</code>, because the <code>legend</code> needs to be an immediate child of the <code>fieldset</code>.
 </p>
 </div>
 

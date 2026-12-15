@@ -53,7 +53,7 @@ How to test with a keyboard is described with [Keyboard navigation testing]({{si
 
 <div class="callout callout-warning">
 <p>
-<strong>Don't:</strong> add `tabindex="-1"` to a focusable element. Keyboard users can not access that element, only mouse users can. 
+<strong>Don't:</strong> add <code>tabindex="-1"</code> to a focusable element. Keyboard users can not access that element, only mouse users can. 
 </p>
 </div>
 

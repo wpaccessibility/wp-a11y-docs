@@ -33,7 +33,7 @@ For theme developers testing your own themes locally, the same data set is avail
 
 <div class="callout callout-info">
 <p>
-<strong>Notice:</strong> We are aware of some missing focus indicators and other accessibility issues with InstaWP's launcher. These issues will be reported to them for remediation. If you are unable to create a test site due to accessibility issues, tag Amber Hinds and Joe Dolson (`@alh0319 @joedolson`) in #accessibility in Make WordPress Slack, and one of them will create a site for you.
+<strong>Notice:</strong> We are aware of some missing focus indicators and other accessibility issues with InstaWP's launcher. These issues will be reported to them for remediation. If you are unable to create a test site due to accessibility issues, tag Amber Hinds and Joe Dolson (@alh0319 @joedolson) in #accessibility in Make WordPress Slack, and one of them will create a site for you.
 </p>
 </div>
 

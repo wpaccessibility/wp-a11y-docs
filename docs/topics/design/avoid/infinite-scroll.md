@@ -35,7 +35,7 @@ If the number of items to load is not too high, “Load more items” buttons co
 
 <div class="callout callout-info">
 <p>
-<strong>Note:</strong> The ARIA role "feed" is intended to solve screen reader feedback and keyboard navigation issues, but it is not yet reliable enough for use, and it <a href="https://www.digitala11y.com/ok-aria-rolefeed-is-here-its-not-ready-for-prime-time/">doesn't solve all the (usability) issues</a> mentioned above.
+<strong>Note:</strong> The ARIA role <code>feed</code> is intended to solve screen reader feedback and keyboard navigation issues, but it is not yet reliable enough for use, and it <a href="https://www.digitala11y.com/ok-aria-rolefeed-is-here-its-not-ready-for-prime-time/">doesn't solve all the (usability) issues</a> mentioned above.
 </p>
 </div>
 

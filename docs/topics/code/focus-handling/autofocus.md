@@ -18,7 +18,7 @@ Do not make decisions for your users on how to read or operate a web page. Make 
 
 <div class="callout callout-info">
 <p>
-<strong>Note:</strong> the only possible accessible use for the attribute `autofocus` can be by moving the focus after opening a <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog#additional_notes">dialog</a>
+<strong>Note:</strong> the only possible accessible use for the attribute <code>autofocus</code> can be by moving the focus after opening a <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog#additional_notes">dialog</a>.
 </p>
 </div>
 
@@ -30,7 +30,7 @@ Load a web page and verify that keyboard and visible focus is not automatically 
 
 <div class="callout callout-warning">
 <p>
-<strong>Don't:</strong> add autofocus to a form field. Not everyone may want to fill out the form, maybe they want to user the main menu or read content above the form.
+<strong>Don't:</strong> add <code>autofocus</code> to a form field. Not everyone may want to fill out the form, maybe they want to user the main menu or read content above the form.
 </p>
 </div>
 

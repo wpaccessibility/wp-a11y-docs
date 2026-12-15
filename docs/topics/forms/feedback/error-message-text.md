@@ -23,7 +23,7 @@ For example:
 
 <div class="callout callout-tip">
 <p>
-<strong>Tip:</strong>  Use a period `.` at the end of the error message (or any other message). This causes the screen reader to pause briefly and makes it clearer that the error message is a separate sentence.
+<strong>Tip:</strong>  Use a period <code>.</code> at the end of the error message (or any other message). This causes the screen reader to pause briefly and makes it clearer that the error message is a separate sentence.
 </p>
 </div>
 

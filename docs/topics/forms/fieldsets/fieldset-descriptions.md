@@ -45,7 +45,7 @@ In HTML, simplified
 
 <div class="callout callout-tip">
 <p>
-<strong>Do:</strong> connect a description to the form field, using aria-describedby.
+<strong>Do:</strong> connect a description to the form field, using <code>aria-describedby</code>.
 </p>
 </div>
 

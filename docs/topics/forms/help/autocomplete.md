@@ -23,7 +23,7 @@ When using `autocomplete`, it is important that the label always remains visible
 
 <div class="callout callout-tip">
 <p>
-<strong>Tip:</strong> The autocomplete value for City is `address-level2`.
+<strong>Tip:</strong> The autocomplete value for City is <code>address-level2</code>.
 </p>
 </div>
 
@@ -40,7 +40,7 @@ When using `autocomplete`, it is important that the label always remains visible
 
 <div class="callout callout-info">
 <p>
-<strong>Note:</strong> `aria-autocomplete` has a different purpose and usage than autocomplete on form fields. <a href="https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-autocomplete">aria-autocomplete is used in web components</a>, for example to indicate that suggestions are available for search results.
+<strong>Note:</strong> <code>aria-autocomplete</code> has a different purpose and usage than autocomplete on form fields. <a href="https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-autocomplete">aria-autocomplete is used in web components</a>, for example to indicate that suggestions are available for search results.
 </p>
 </div>
 
