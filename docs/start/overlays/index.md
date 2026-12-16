@@ -14,8 +14,11 @@ That's a technical definition of an overlay, which doesn't address the effective
 
 However, an overlay can also create new problems. 
 
-{: .callout  .alert }
-**Alert:** Note that while many of the accessibility plugins in the WordPress plugin repository are overlays or toolbar widgets, these are not recommended in this documentation. The WordPress Accessibility team does not recommend the usage of [accessibility overlays](https://overlayfactsheet.com/en/).
+<div class="callout callout-alert">
+<p>
+<strong>Alert:</strong> Note that while many of the accessibility plugins in the WordPress plugin repository are overlays or toolbar widgets, these are not recommended in this documentation. The WordPress Accessibility Team does not recommend the usage of <a href="https://overlayfactsheet.com/en/">accessibility overlays</a>.
+</p>
+</div>
 
 ## What are legitimate uses of accessibility overlays?
 
