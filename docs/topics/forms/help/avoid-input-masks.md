@@ -75,6 +75,7 @@ In the article [Accessible input masking](https://giovanicamara.com/blog/accessi
 
 Indicating input patterns in a placeholder or in the value attribute can be very unclear for screen reader users. A series of underscores is not very informative. Watch and listen to Giovani Camara’s demo on YouTube using VoiceOver.
 <video data-able-player data-youtube-nocookie="true" data-youtube-id="7WWQXGgRDLc" data-heading-level="0"></video>
+[Watch the video "Accessible input masking video" on YouTube](https://www.youtube.com/watch?v=7WWQXGgRDLc).
 
 If exact input is required, for example for a date of birth, provide an option that everyone can easily complete. 
  In addition, a [good description]({{site.baseurl}}/docs/topics/forms/help/valid-values/) and [clear error messages]({{site.baseurl}}/docs/topics/forms/feedback/error-message-text/) are important. Help the user and do not make them puzzle over how exactly to fill in a field or what went wrong again.

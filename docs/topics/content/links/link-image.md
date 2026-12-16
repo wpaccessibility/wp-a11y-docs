@@ -24,15 +24,21 @@ So the proper way to use an image as a link is to describe the link destination 
 
 It is not helpful to use the word ‘link’ or 'this link goes to' in your alt text; that will already be announced by the screen reader.
 
-{: .callout .dont }
-**Don't**: omit alt text for an image that is used as link.    
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> omit alt text for an image that is used as link.    
+</p>
+</div>
 
 <a href="{{site.baseurl}}"><img src="{{site.baseurl}}/assets/images/logo-wa11ypuu.png" alt=""></a>
 
 The screen reader VoiceOver announces this as: "**Link, link image**". So there is no information about where the link leads.
 
-{: .callout .do }
-**Do**: use the alt text as link text.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> use the alt text as link text.
+</p>
+</div>
 
 With alt text:      
 <a href="{{site.baseurl}}"><img src="{{site.baseurl}}/assets/images/logo-wa11ypuu.png" alt="WP Accessibility Knowledge Base"></a>  
