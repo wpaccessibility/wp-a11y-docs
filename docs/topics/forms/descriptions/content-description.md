@@ -16,8 +16,9 @@ Screen readers don't convey this information correctly or even skip it entirely 
 ## Demo of a description with a list, announced with VoiceOver in Safari
 
 <video data-able-player data-youtube-nocookie="true" data-youtube-id="6brKmJfDtNQ" data-heading-level="0"></video>
+[Watch the video "Demo of a description with a list announced with VoiceOver in Safari" on YouTube](https://www.youtube.com/watch?v=6brKmJfDtNQ).
 
-In this [demo video](https://www.youtube.com/watch?v=6brKmJfDtNQ), VoiceOver in Safari 18.6 skips the bulleted list from the description when a form field receives keyboard focus. NVDA 2024.4.1 in Firefox does the same. The codepen with the HTML/CSS of this demo: [Demo rich text in a description](https://codepen.io/rianrietveld/pen/emJedVR).
+In this demo video, VoiceOver in Safari 18.6 skips the bulleted list from the description when a form field receives keyboard focus. NVDA 2024.4.1 in Firefox does the same. The codepen with the HTML/CSS of this demo: [Demo rich text in a description](https://codepen.io/rianrietveld/pen/emJedVR).
 
 What are the options for adding information and explanations to a form and its input fields? Follow the [description decision tree]({{site.baseurl}}/docs/topics/forms/descriptions/).
 
