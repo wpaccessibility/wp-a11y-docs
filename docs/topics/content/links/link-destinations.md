@@ -12,8 +12,11 @@ contributors:
 
 # Link destinations
 
-{: .tip .callout }
-**Rule of thumb**: Always tell a visitor what to expect when selecting a link.
+<div class="callout callout-tip">
+<p>
+<strong>Rule of thumb:</strong> always tell a visitor what to expect when selecting a link.
+</p>
+</div>
 
 ## Open a link in a new window or tab?
 
@@ -27,19 +30,24 @@ This can be prevented by not checking “open link in a new target” on links, 
 
 If you absolutely need to open a link in a new window, you need to tell your visitor in the link text.
 
-{: .callout .example }
-For example:     
+<div class="callout callout-tutorial">
+<p>
+<strong>Example:</strong>
 I love cats, so I watch <a href="#self-1" id="self-1">cat videos (opens in a new tab)</a> on YouTube.
-
+</p>
+</div>
 
 ## Link to a document
 
 If the link opens a document, add the format of the document in the link text.
 
-{: .callout .example }
-For example:    
+<div class="callout callout-tutorial">
+<p>
+<strong>Example:</strong>    
 You can <a href="#self-2" id="self-2">download the manual as PDF</a>.    
 Please <a href="#self-3" id="self-3">download our terms (PDF, 3Mb)</a>.
+</p>
+</div>
 
 ## Resources
 

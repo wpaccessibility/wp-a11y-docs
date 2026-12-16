@@ -35,8 +35,11 @@ Provide an outline or border with:
 - a color contrast ratio of at least 3:1 against adjacent colors;
 - a color contrast ratio of at least 3:1 between the same pixels in the focused and unfocused states.
 
-{: .info .callout }
-The topic [Styling hover and focus]({{site.baseurl}}/docs/topics/design/focus-hover/), in the section Design and user experience of this documentation, also addresses the design guidelines of keyboard focus and mouse hover.
+<div class="callout callout-info">
+<p>
+The topic <a href="{{site.baseurl}}/docs/topics/design/focus-hover/">Styling hover and focus</a>, in the section Design and user experience of this documentation, also addresses the design guidelines of keyboard focus and mouse hover.
+</p>
+</div>
 
 ## CSS :focus-visible
 
@@ -57,8 +60,11 @@ How to test with a keyboard is described with [Keyboard navigation testing]({{si
 
 ## Examples
 
-{: .dont .callout }
-**Don't**: remove the outline without adding custom styling.
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> remove the outline without adding custom styling.
+</p>
+</div>
 
 ```css
 button {
@@ -66,8 +72,11 @@ button {
 }
 ```
 
-{: .do .callout }
-**Do**: add custom styling when you remove the default outline.
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> add custom styling when you remove the default outline.
+</p>
+</div>
 
 ```css
 button {
