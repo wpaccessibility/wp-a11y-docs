@@ -18,6 +18,7 @@ Well-coded tables are important for screen reader users, so they can read, navig
 
 This short video lets you listen to a screen reader announcing the information in a simple but well-structured table:
 <video data-able-player data-youtube-nocookie="true" data-youtube-id="HRubrn1T3xU" data-heading-level="0"></video>
+[Watch the video "A table announced in VoiceOver" on YouTube](https://www.youtube.com/watch?v=HRubrn1T3xU).
 
 <div class="callout callout-info">
 <p>

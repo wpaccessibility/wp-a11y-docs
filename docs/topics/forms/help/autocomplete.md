@@ -3,7 +3,6 @@ title: Autocomplete
 layout: default
 parent: Provide help
 nav_order: 3
-has_video: true
 description: The HTML autocomplete attribute tells the browser what type of value is expected when filling out a form field.
 ---
 
