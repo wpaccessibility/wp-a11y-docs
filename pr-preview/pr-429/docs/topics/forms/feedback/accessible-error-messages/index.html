@@ -478,9 +478,9 @@
 
           <a href="/pr-preview/pr-429/docs/about/accessibility-statement/" class="nav-list-link">Accessibility statement</a></li><li class="nav-list-item">
 
-          <a href="/pr-preview/pr-429/docs/about/cookies/" class="nav-list-link">Cookie Statement</a></li><li class="nav-list-item">
+          <a href="/pr-preview/pr-429/docs/about/cookies/" class="nav-list-link">Cookie Statement</a></li></ul></li><li class="nav-list-item">
 
-          <a href="/pr-preview/pr-429/docs/about/disclaimer/" class="nav-list-link">Disclaimer</a></li></ul></li></ul>
+          <a href="/pr-preview/pr-429/docs/disclaimer/" class="nav-list-link">Disclaimer</a></li></ul>
     
 
 </nav>
@@ -602,13 +602,19 @@
 
 <p>Be clear about why you need sensitive personal information, such as an identification number, race, religion or medical data. Check your local legislation to see if you are allowed to request such private information in an open online form.</p>
 
-<p class="callout info">In the Netherlands there are strict rules about <a href="https://www.rijksoverheid.nl/onderwerpen/privacy-en-persoonsgegevens/vraag-en-antwoord/welke-organisaties-mogen-mijn-burgerservicenummer-bsn-gebruiken#:~:text=Alle%20overheidsorganisaties%20mogen%20gebruik%20maken%20van%20uw%20burgerservicenummer%20(BSN)">when to ask for a citizen service number</a>. Canada has similar rules governing <a href="https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/">how you can request Personally Identifying Information (PII)</a>.</p>
+<div class="callout callout-info">
+<p><strong>Note:</strong> In the Netherlands there are strict privacy rules about <a href="https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/privacy-en-persoonsgegevens/welke-organisaties-mogen-mijn-burgerservicenummer-bsn-gebruiken" hreflang="nl">when to ask for a citizen service number</a>. Canada has similar rules governing <a href="https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/">how you can request Personally Identifying Information (PII)</a>.</p>
+</div>
 
 <h3 id="how-will-i-ask-for-this-information">How will I ask for this information?</h3>
 
-<p>The input mechanism you use to ask for information has a profound impact on your users. Should you design new custom input fields or use recognizable, familiar patterns? Please don’t reinvent the web for something as essential as form fields. As Heydon Pickering explains in his talk <a href="https://www.youtube.com/watch?v=ediHVy0869c">Get Your Priorities Straight</a>: “Real people aren’t looking to be delighted. People want to get the task done and get on with their lives”.</p>
+<p>The input mechanism you use to ask for information has a profound impact on your users. Should you design new custom input fields or use recognizable, familiar patterns? Please don’t reinvent the web for something as essential as form fields. As Heydon Pickering explains in his talk <a href="https://www.youtube.com/watch?v=ediHVy0869c">Get Your Priorities Straight</a>: Real people aren’t looking to be delighted. People want to get the task done and get on with their lives.</p>
 
-<p class="callout example">For example: users recognize radio buttons as circles and checkboxes as squares. They know from experience they can choose one option from the radio buttons and multiple options from the checkboxes. Also, the <a href="https://webaim.org/techniques/keyboard/#testing">keyboard interaction</a> for radio buttons and checkboxes differs from each other.</p>
+<div class="callout callout-tutorial">
+<p>
+<strong>For example:</strong> users recognize radio buttons as circles and checkboxes as squares. They know from experience they can choose one option from the radio buttons and multiple options from the checkboxes. Also, the <a href="https://webaim.org/techniques/keyboard/#testing">keyboard interaction</a> for radio buttons and checkboxes differs from each other.
+</p>
+</div>
 
 <p>Some field types are better avoided due to poor usability, such as multi-selects. Using date pickers? Check the experience for keyboard or screen reader users.</p>
 
@@ -619,7 +625,11 @@
 
 <p>Don’t force the user to enter information (like an email address) more than once, or expect them to remember entries entered on previous screens, like in a multistep form.</p>
 
-<p class="callout info">This success criterion was added in <a href="https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html">WCAG 2.2: 3.3.7 Redundant Entry</a>.</p>
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> This success criterion was added in <a href="https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html">WCAG 2.2: 3.3.7 Redundant Entry</a>.
+</p>
+</div>
 
 <h3 id="what-information-can-i-provide-in-advance-to-help-the-user">What information can I provide in advance to help the user?</h3>
 
@@ -654,7 +664,11 @@
 
 <p>But, keep the way you indicate required/non-required fields consistent with all forms in your site.</p>
 
-<p class="callout example">For example: “Please complete all fields. If a field is not required, it will be labeled “(Optional)”.</p>
+<div class="callout callout-tutorial">
+<p>
+<strong>For example:</strong> Please complete all fields. If a field is not required, it will be labeled "(Optional)".
+</p>
+</div>
 
 <p>Whatever you choose, be consistent within the form and across all forms on your website. Inform users above the form how field requirements are indicated.</p>
 
@@ -666,7 +680,11 @@
 
 <p>That leaves two options: check after leaving a field, or after submission. These can be combined. For certain fields, like dates that must be in the future, immediate checking is helpful. But checking after submission is always necessary.</p>
 
-<p class="callout warning">HTML5 form validation is not accessible at this moment (in 2025). The W3C summarizes the options in <a href="https://www.w3.org/WAI/tutorials/forms/validation/">Validating Input </a>. “If your web browser supports HTML5, it will not allow you to submit the form without entering text into the input field. Instead, it will display a message that is generated by the web browser itself”.  Write custom error messages and provide server side generated error messages. The W3C explains the options in <a href="https://www.w3.org/WAI/tutorials/forms/validation/">Validating Input </a>.</p>
+<div class="callout callout-warning">
+<p><strong>Beware:</strong> HTML5 form validation is not accessible at this moment (in 2025). The W3C summarizes the options in <a href="https://www.w3.org/WAI/tutorials/forms/validation/">Validating Input</a>: "If your web browser supports HTML5, it will not allow you to submit the form without entering text into the input field. Instead, it will display a message that is generated by the web browser itself".</p>
+
+<p>Write custom error messages and provide server side generated error messages.</p>
+</div>
 
 <h3 id="how-do-i-indicate-that-an-answer-is-incomplete-or-filled-out-incorrectly">How do I indicate that an answer is incomplete or filled out incorrectly?</h3>
 
@@ -683,9 +701,14 @@
 
 <p>Messages like “This field is required” or “Invalid value” don’t offer much help. Write clear error messages that explain what’s missing or needs changing.</p>
 
-<p class="callout example">“Enter your first name”<br />
-“Your chosen password is too short. It must be at least 12 characters long.”<br />
-“The expiration date must be in the future.”</p>
+<div class="callout callout-tutorial">
+<p>
+<strong>Examples:</strong>
+“Enter your first name”  
+“Your chosen password is too short. It must be at least 12 characters long.”  
+“The expiration date must be in the future.”
+</p>
+</div>
 
 <p>This is far more helpful than a generic message.</p>
 
@@ -695,8 +718,12 @@
 
 <p>Give users clear confirmation that their form has been submitted and what will happen next. You can also include this message in a confirmation email.</p>
 
-<p class="callout example">A confirmation text could be:<br />
-Thank you for your registration for our workshop “Knitting socks”. A confirmation email has been sent to user@example.com with the time and location of the workshop. If you haven’t received an email? <a href="#self-1" id="self-1">Please contact us</a>.</p>
+<div class="callout callout-tutorial">
+<p>
+<strong>Example:</strong> A confirmation text could be:  
+Thank you for your registration for our workshop "Knitting socks". A confirmation email has been sent to user@example.com with the time and location of the workshop. If you haven't received an email? <a href="#self-1" id="self-1">Please contact us</a>.
+</p>
+</div>
 
 <h3 id="how-can-i-offer-help-if-a-user-gets-stuck">How can I offer help if a user gets stuck?</h3>
 
@@ -706,8 +733,12 @@ Thank you for your registration for our workshop “Knitting socks”. A confirm
 
 <p>Always offer multiple ways to get in touch on your contact page — not everyone can make a phone call.</p>
 
-<p class="callout example">A help text could be:<br />
-Do you need help filling out this form or do you have questions? <a href="#self-2" id="self-2">Please contact us</a>.</p>
+<div class="callout callout-tutorial">
+<p>
+<strong>Example:</strong> A help text could be:  
+Do you need help filling out this form or do you have questions? <a href="#self-2" id="self-2">Please contact us</a>.
+</p>
+</div>
 
 <h2 id="conclusion">Conclusion</h2>
 
@@ -732,7 +763,7 @@ Do you need help filling out this form or do you have questions? <a href="#self-
         
 
         
-        <li><span>Last updated:</span>  September 28, 2026</li>
+        <li><span>Last updated:</span>  December 15, 2026</li>
         
 
         
@@ -880,7 +911,7 @@ Do you need help filling out this form or do you have questions? <a href="#self-
 
       </div>
 
-      <p class="text-small"><strong>Disclaimer</strong>: This documentation is intended to help the WordPress community understand and implement accessible practices. It is not a replacement for the official Web Content Accessibility Guidelines. Please read the <a href="/pr-preview/pr-429/docs/about/disclaimer/"> full disclaimer</a>.</p>
+      <p class="text-small"><strong>Disclaimer</strong>: This documentation is intended to help the WordPress community understand and implement accessible practices. It is not a replacement for the official Web Content Accessibility Guidelines. Please read the <a href="/pr-preview/pr-429/docs/disclaimer/"> full disclaimer</a>.</p>
 
       <p>
         <span aria-hidden="true">&uarr;</span>
