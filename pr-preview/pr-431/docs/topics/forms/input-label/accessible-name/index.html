@@ -478,9 +478,9 @@
 
           <a href="/pr-preview/pr-431/docs/about/accessibility-statement/" class="nav-list-link">Accessibility statement</a></li><li class="nav-list-item">
 
-          <a href="/pr-preview/pr-431/docs/about/cookies/" class="nav-list-link">Cookie Statement</a></li><li class="nav-list-item">
+          <a href="/pr-preview/pr-431/docs/about/cookies/" class="nav-list-link">Cookie Statement</a></li></ul></li><li class="nav-list-item">
 
-          <a href="/pr-preview/pr-431/docs/about/disclaimer/" class="nav-list-link">Disclaimer</a></li></ul></li></ul>
+          <a href="/pr-preview/pr-431/docs/disclaimer/" class="nav-list-link">Disclaimer</a></li></ul>
     
 
 </nav>
@@ -598,7 +598,11 @@ The label text then becomes the form field’s <a href="/pr-preview/pr-431/docs/
   <li>Give the label the <code class="language-plaintext highlighter-rouge">for</code> attribute, with the value being the ID of the corresponding form field.</li>
 </ul>
 
-<p class="tip">The IDs used must be unique for the page; otherwise, the wrong input fields may be announced or get focus. A quick test to see if the connection is working: click the label and see if the field receives focus.</p>
+<div class="callout callout-tip">
+<p>
+<strong>Tip:</strong> The IDs used must be unique for the page; otherwise, the wrong input fields may be announced or get focus. A quick test to see if the connection is working: click the label and see if the field receives focus.
+</p>
+</div>
 
 <h3 id="basic-example-with-input-typetext">Basic example with input type=”text”</h3>
 
@@ -671,11 +675,19 @@ The label text then becomes the form field’s <a href="/pr-preview/pr-431/docs/
 <span class="nt">&lt;button&gt;</span>Go<span class="nt">&lt;/button&gt;</span>
 </code></pre></div></div>
 
-<p class="callout alert">Visual text or equivalent, like a search icon, should always be visible, so sighted users don’t have to guess what they need to fill out.</p>
+<div class="callout callout-warning">
+<p>
+<strong>Beware:</strong> Visual text or equivalent, like a search icon, should always be visible, so sighted users don't have to guess what they need to fill out.
+</p>
+</div>
 
 <p>If you must hide a label or control from vision, use the CSS class <a href="/pr-preview/pr-431/docs/topics/code/screen-reader-text/">.screen-reader-text</a> or equivalent.</p>
 
-<p class="callout dont">Don’t use the CSS <code class="language-plaintext highlighter-rouge">display: none</code>, <code class="language-plaintext highlighter-rouge">visibility: hidden</code> or the HTML attribute <code class="language-plaintext highlighter-rouge">hidden</code> on a label, as that also removes the element, and its accessible name, from the accessibility tree.</p>
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong>  use the CSS <code>display: none</code>, <code>visibility: hidden</code> or the HTML attribute <code>hidden</code> on a label, as that also removes the element, and its accessible name, from the accessibility tree.
+</p>
+</div>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">&lt;!-- this in incorrect code, the visual text Go is not describing what you need to fill out --&gt;</span>
 <span class="nt">&lt;label</span> <span class="na">for=</span><span class="s">"search-text"</span> <span class="na">class=</span><span class="s">"screen-reader-text"</span><span class="nt">&gt;</span>Search this website<span class="nt">&lt;/label&gt;</span>
@@ -689,10 +701,13 @@ The label text then becomes the form field’s <a href="/pr-preview/pr-431/docs/
 <span class="nt">&lt;button&gt;</span>Search<span class="nt">&lt;/button&gt;</span>
 </code></pre></div></div>
 
-<p class="callout do">Always add a visible hint about how to fill out the form field.<br />
+<div class="callout callout-tip">
+<p>
+<strong>Tip:</strong> Always add a visible hint about how to fill out the form field.</p>  
 <label for="search-text" class="screen-reader-text">Search this website</label>
 <input type="text" name="s" id="search-text" />
-<button>Search</button></p>
+<button>Search</button>
+</div>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;label</span> <span class="na">for=</span><span class="s">"search-text"</span> <span class="na">class=</span><span class="s">"screen-reader-text"</span><span class="nt">&gt;</span>Search this website<span class="nt">&lt;/label&gt;</span>
 <span class="nt">&lt;input</span> <span class="na">type=</span><span class="s">"text"</span> <span class="na">name=</span><span class="s">"s"</span> <span class="na">id=</span><span class="s">"search-text"</span><span class="nt">&gt;</span>
@@ -733,8 +748,12 @@ The label text then becomes the form field’s <a href="/pr-preview/pr-431/docs/
 
 <p>Gravity Forms accessibility documentation: <a href="https://docs.gravityforms.com/accessibility-for-developers/#h-labels-and-placeholders">Labels and Placeholders</a>.</p>
 
-<p class="callout info"><strong>Help wanted:</strong> We want to invite people familiar with form plugins to help us add instructions for WordPress form plugins, including options, settings, and screenshots.
-Please <a href="/pr-preview/pr-431/docs/about/contact/">contact us</a> if you want to help us with this additional content.</p>
+<div class="callout callout-info">
+<p>
+<strong>Help wanted:</strong> We want to invite people familiar with form plugins to help us add instructions for WordPress form plugins, including options, settings, and screenshots.
+Please <a href="/pr-preview/pr-431/docs/about/contact/">contact us</a> if you want to help us with this additional content.
+</p>
+</div>
 
 <h3 class="resource-h3" id="other-resources">Other resources</h3>
 
@@ -757,7 +776,7 @@ Please <a href="/pr-preview/pr-431/docs/about/contact/">contact us</a> if you wa
         
 
         
-        <li><span>Last updated:</span>  September 30, 2026</li>
+        <li><span>Last updated:</span>  December 15, 2026</li>
         
 
         
@@ -869,7 +888,7 @@ Please <a href="/pr-preview/pr-431/docs/about/contact/">contact us</a> if you wa
 
       </div>
 
-      <p class="text-small"><strong>Disclaimer</strong>: This documentation is intended to help the WordPress community understand and implement accessible practices. It is not a replacement for the official Web Content Accessibility Guidelines. Please read the <a href="/pr-preview/pr-431/docs/about/disclaimer/"> full disclaimer</a>.</p>
+      <p class="text-small"><strong>Disclaimer</strong>: This documentation is intended to help the WordPress community understand and implement accessible practices. It is not a replacement for the official Web Content Accessibility Guidelines. Please read the <a href="/pr-preview/pr-431/docs/disclaimer/"> full disclaimer</a>.</p>
 
       <p>
         <span aria-hidden="true">&uarr;</span>

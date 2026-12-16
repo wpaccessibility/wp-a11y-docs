@@ -1276,7 +1276,8 @@ pre.highlight {
 }
 
 .callout {
-  padding: 1rem;
+  margin-bottom: 1em;
+  padding: 0.1em 1em;
   border-left: 4px solid var(--color-neutral-bg-subtle);
 }
 .callout::before {
@@ -1286,61 +1287,68 @@ pre.highlight {
   padding-bottom: 0.5rem;
 }
 
-p.example {
+.callout-tutorial {
   background: var(--color-informative-bg-document);
   border-left-color: var(--color-informative-border-default);
 }
-p.example > strong {
+.callout-tutorial > strong,
+.callout-tutorial > p strong {
   color: var(--color-informative-color-s);
 }
 
-p.alert {
+.callout-alert {
   background: var(--color-warning-bg-document);
   border-left-color: var(--color-warning-border-default);
 }
-p.alert > strong {
+.callout-alert > strong,
+.callout-alert > p strong {
   color: var(--color-warning-color-subtle);
 }
 
-p.tip {
+.callout-tip {
   background: var(--color-positive-bg-document);
   border-left-color: var(--color-positive-border-default);
 }
-p.tip > strong {
+.callout-tip > strong,
+.callout-tip > p strong {
   color: var(--color-positive-color-subtle);
 }
 
-p.info {
+.callout-info {
   background: var(--color-informative-bg-default);
   border-left-color: var(--color-informative-border-default);
 }
-p.info > strong {
+.callout-info > strong,
+.callout-info > p strong {
   color: var(--color-informative-color-subtle);
 }
 
-p.warning {
+.callout-warning {
   background: var(--color-negative-bg-default);
   border-left-color: var(--color-negative-border-default);
 }
-p.warning > strong {
+.callout-warning > strong,
+.callout-warning > p strong {
   color: var(--color-negative-color-subtle);
 }
 
-p.dont {
+.callout-dont {
   background: var(--color-negative-bg-default);
   border: 2px solid var(--color-negative-border-default);
   border-radius: 4px;
 }
-p.dont > strong {
+.callout-dont > strong,
+.callout-dont > p strong {
   color: var(--color-negative-color-subtle);
 }
 
-p.do {
+.callout-do {
   background: var(--color-positive-bg-default);
   border: 2px solid var(--color-positive-border-default);
   border-radius: 4px;
 }
-p.do > strong {
+.callout-do > strong,
+.callout-do > p strong {
   color: var(--color-positive-color-subtle);
 }
 

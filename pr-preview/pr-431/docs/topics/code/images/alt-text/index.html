@@ -478,9 +478,9 @@
 
           <a href="/pr-preview/pr-431/docs/about/accessibility-statement/" class="nav-list-link">Accessibility statement</a></li><li class="nav-list-item">
 
-          <a href="/pr-preview/pr-431/docs/about/cookies/" class="nav-list-link">Cookie Statement</a></li><li class="nav-list-item">
+          <a href="/pr-preview/pr-431/docs/about/cookies/" class="nav-list-link">Cookie Statement</a></li></ul></li><li class="nav-list-item">
 
-          <a href="/pr-preview/pr-431/docs/about/disclaimer/" class="nav-list-link">Disclaimer</a></li></ul></li></ul>
+          <a href="/pr-preview/pr-431/docs/disclaimer/" class="nav-list-link">Disclaimer</a></li></ul>
     
 
 </nav>
@@ -582,7 +582,11 @@
 
 <p>All of these images require accessibility considerations. The W3C offers a <a href="https://www.w3.org/WAI/tutorials/images/decision-tree/">useful decision tree to help you decide</a> what kind of text you need for an image. If your image is conveying information or activating a control, it’s going to need some form of <a href="/pr-preview/pr-431/docs/topics/code/accessible-name">accessible name</a>.</p>
 
-<p class="info callout">This page addresses the alternative text and accessible names for images in development. How to write good alt text and add them to content is addressed in the “Content and Images” section <a href="/pr-preview/pr-431/docs/topics/content/alt-text/">Alternative text for images in the content</a> of this documentation.</p>
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> This page addresses the alternative text and accessible names for images in development. How to write good alt text and add them to content is addressed in the "Content and Images" section <a href="/pr-preview/pr-431/docs/topics/content/alt-text/">Alternative text for images in the content</a> of this documentation.
+</p>
+</div>
 
 <h2 id="alternative-text-on-an-img">Alternative text on an img</h2>
 
@@ -595,14 +599,22 @@
 
 <p>When the alt attribute is not present, a screen reader may announce the <strong>filename</strong> or other information instead. Blind users will miss information that is on the image.</p>
 
-<p class="dont callout"><strong>Don’t</strong>: Remove the <code class="language-plaintext highlighter-rouge">alt</code> attribute</p>
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> remove the <code>alt</code> attribute.
+</p>
+</div>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">&lt;!-- Do not copy,this is incorrect code --&gt;</span>
 <span class="nt">&lt;img</span> <span class="na">src=</span><span class="s">"IMG_123.jpg"</span><span class="nt">&gt;</span>
 </code></pre></div></div>
 <p>Will be announced in VoiceOver as “IMG_123, image”.</p>
 
-<p class="do callout">Do: Add an <code class="language-plaintext highlighter-rouge">alt</code> attribute, describing the purpose of the image.</p>
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> add an <code>alt</code>, describing the purpose of the image.
+</p>
+</div>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;img</span> <span class="na">src=</span><span class="s">"IMG_123.jpg"</span> <span class="na">alt=</span><span class="s">"All T-shirts are on sale"</span><span class="nt">&gt;</span>
 </code></pre></div></div>
@@ -610,7 +622,11 @@
 
 <h2 id="alternative-text-on-an-svg">Alternative text on an svg</h2>
 
-<p class="tip callout"><strong>Tip</strong>: Carie Fisher published extensive research on how to <a href="https://www.smashingmagazine.com/author/carie-fisher/">create accessible SVGs</a>.</p>
+<div class="callout callout-tip">
+<p>
+<strong>Tip:</strong> Carie Fisher published extensive research on how to <a href="https://www.smashingmagazine.com/author/carie-fisher/">create accessible SVGs</a>.
+</p>
+</div>
 
 <p>For accessibility: add <code class="language-plaintext highlighter-rouge">role="img"</code> to an SVG that serves as an image. Then the element is recognized and announced as an image by screen readers.</p>
 
@@ -692,7 +708,11 @@
   <li><a href="https://nldesignsystem.nl/blog/toegankelijke-naam-link-logo-header/">The accessible name of a link on a logo in the header, in Dutch</a> on NL Design System.</li>
 </ul>
 
-<p class="alert callout"><strong>Please note</strong>: There are regional differences on how to interpret the WCAG success criterion <a href="https://www.w3.org/WAI/WCAG22/quickref/#link-purpose-in-context">2.4.4 Link Purpose (In Context)</a> in this case. Please consult your accessibility expert on their opinion about what the accessible name of a link to home on a logo in the header should be.</p>
+<div class="callout callout-alert">
+<p>
+<strong>Please note:</strong> There are regional differences on how to interpret the WCAG success criterion <a href="https://www.w3.org/WAI/WCAG22/quickref/#link-purpose-in-context">2.4.4 Link Purpose (In Context)</a> in this case. Please consult your accessibility expert on their opinion about what the accessible name of a link to home on a logo in the header should be. 
+</p>
+</div>
 
 <h2 id="icons">Icons</h2>
 
@@ -703,7 +723,11 @@ This is particularly crucial if you’re using images to represent controls, lik
 
 <h3 id="examples-for-icons">Examples for icons</h3>
 
-<p class="dont callout"><strong>Don’t</strong> Forget giving a button, containing only a menu icon, an accessible name.</p>
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> forget giving a button, containing only a menu icon, an accessible name.
+</p>
+</div>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">&lt;!-- 
 Do not copy,this is incorrect code.
@@ -715,7 +739,11 @@ is announced just as "Button" by a screen reader.
 <span class="nt">&lt;/button&gt;</span>
 </code></pre></div></div>
 
-<p class="do callout"><strong>Do:</strong> Provide an accessible name to the button.</p>
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> provide an accessible name to the button.
+</p>
+</div>
 
 <p>Use an aria-label on the button, this will be the accessible name.</p>
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">&lt;!-- This button is announced as "menu" by a screen reader. --&gt;</span>
@@ -786,7 +814,7 @@ is announced just as "Button" by a screen reader.
         
 
         
-        <li><span>Last updated:</span>  October 22, 2026</li>
+        <li><span>Last updated:</span>  December 16, 2026</li>
         
 
         
@@ -890,7 +918,7 @@ is announced just as "Button" by a screen reader.
 
       </div>
 
-      <p class="text-small"><strong>Disclaimer</strong>: This documentation is intended to help the WordPress community understand and implement accessible practices. It is not a replacement for the official Web Content Accessibility Guidelines. Please read the <a href="/pr-preview/pr-431/docs/about/disclaimer/"> full disclaimer</a>.</p>
+      <p class="text-small"><strong>Disclaimer</strong>: This documentation is intended to help the WordPress community understand and implement accessible practices. It is not a replacement for the official Web Content Accessibility Guidelines. Please read the <a href="/pr-preview/pr-431/docs/disclaimer/"> full disclaimer</a>.</p>
 
       <p>
         <span aria-hidden="true">&uarr;</span>
