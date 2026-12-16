@@ -32,8 +32,11 @@ Chances are that the user is busy with another task on the page and misses the m
 
 The disappearing message cannot be read again; the information is lost after a few seconds.
 
-{: .callout .example}
-**Example**: the 'publish' button in WordPress is in the upper right corner, but triggers a toast notification in the lower left corner. This distance increases the likelihood that users will miss the notification.
+<div class="callout callout-tutorial">
+<p>
+<strong>Example:</strong> the 'publish' button in WordPress is in the upper right corner, but triggers a toast notification in the lower left corner. This distance increases the likelihood that users will miss the notification.
+</p>
+</div>
 
 **Delaying** the disappearance of the message on hover or focus can help, but the user must know this is possible, and a keyboard user may not have enough time to tab to the toast before it disappears.
 
@@ -41,8 +44,11 @@ If a user is **zoomed in** the messages may fall outside the viewport or be over
 
 Another concern is that **screen reader users** won't receive the message at all if it isn't announced using, for example, `aria-live="polite"` or `role="status"`.
 
-{: .callout .info}
-Adrian Roselli wrote an extensive article [Defining ‘Toast’ Messages](https://adrianroselli.com/2020/01/defining-toast-messages.html) about its accessibility issues.
+<div class="callout callout-tip">
+<p>
+<strong>Tip:</strong> Adrian Roselli wrote an extensive article <a href="https://adrianroselli.com/2020/01/defining-toast-messages.html">Defining ‘Toast’ Messages</a> about its accessibility issues.
+</p>
+</div>
 
 These are not only accessibility concerns but also usability issues.
 
@@ -104,7 +110,7 @@ function wpa11y_do_admin_notice() {
 For Gutenberg:
 - [Notice](https://github.com/WordPress/gutenberg/tree/trunk/packages/components/src/notice), to communicate prominent messages to the user.
 - [Snackbar](https://github.com/WordPress/gutenberg/tree/trunk/packages/components/src/snackbar), to communicate low-priority, non-interruptive messages to the user. 
-  **Note**: set `explicitDismiss` to `true`.
+**Note**: set `explicitDismiss` to `true`.
 
 ### Examples in WordPress of dynamic messages
 
