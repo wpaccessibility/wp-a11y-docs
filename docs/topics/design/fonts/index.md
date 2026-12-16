@@ -68,7 +68,6 @@ Always give the user the opportunity to scale the display themselves. So, never 
 <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
 ```
 
-
 <div class="callout callout-tip">
 <p>
 <strong>Do:</strong> give users control of how they view text a webpage.</p>
@@ -76,7 +75,6 @@ Always give the user the opportunity to scale the display themselves. So, never 
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ```
-
 
 ## Adjustable text style properties
 
@@ -107,7 +105,7 @@ The common way to test this is to view the webpage using the [text spacing bookm
 
 <div class="callout callout-warning">
 <p>
-<strong>Please note:</strong> The website **doesn't** need to offer settings to customize this in a toolbar. The settings only need to be supported in HTML/CSS when the user sets them.
+<strong>Please note:</strong> The website <strong>doesn't</strong> need to offer settings to customize this in a toolbar. The settings only need to be supported in HTML/CSS when the user sets them.
 </p>
 </div>
 
