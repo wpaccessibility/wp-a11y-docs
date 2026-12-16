@@ -480,9 +480,9 @@
 
           <a href="/pr-preview/pr-424/docs/about/accessibility-statement/" class="nav-list-link">Accessibility statement</a></li><li class="nav-list-item">
 
-          <a href="/pr-preview/pr-424/docs/about/cookies/" class="nav-list-link">Cookie Statement</a></li><li class="nav-list-item">
+          <a href="/pr-preview/pr-424/docs/about/cookies/" class="nav-list-link">Cookie Statement</a></li></ul></li><li class="nav-list-item">
 
-          <a href="/pr-preview/pr-424/docs/about/disclaimer/" class="nav-list-link">Disclaimer</a></li></ul></li></ul>
+          <a href="/pr-preview/pr-424/docs/disclaimer/" class="nav-list-link">Disclaimer</a></li></ul>
     
 
 </nav>
@@ -608,30 +608,50 @@
 
 <p>How to test with a keyboard is described with <a href="/pr-preview/pr-424/docs/testing/keyboard/">Keyboard navigation testing</a> in this documentation.</p>
 
-<p class="info callout"><strong>Note</strong>: When you create different layouts for different views, always check if the tab order stays logical and predictable in every view.</p>
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> When you create different layouts for different views, always check if the tab order stays logical and predictable in every view.
+</p>
+</div>
 
 <h2 id="examples">Examples</h2>
 
-<p class="dont callout"><strong>Don’t</strong>: add a tabindex to an element that has already native keyboard focus.</p>
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> add a tabindex to an element that has already native keyboard focus.
+</p>
+</div>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">&lt;!-- No not copy, this is incorrect code --&gt;</span>
 <span class="nt">&lt;button</span> <span class="na">tabindex=</span><span class="s">"0"</span><span class="nt">&gt;</span>Click me<span class="nt">&lt;/button&gt;</span>
 </code></pre></div></div>
 
-<p class="dont callout"><strong>Don’t</strong>: add <code class="language-plaintext highlighter-rouge">tabindex="-1"</code> to a focusable element. Keyboard users can not access that element, only mouse users can.</p>
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> add <code>tabindex="-1"</code> to a focusable element. Keyboard users can not access that element, only mouse users can. 
+</p>
+</div>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">&lt;!-- No not copy, this is incorrect code --&gt;</span>
 <span class="nt">&lt;button</span> <span class="na">tabindex=</span><span class="s">"-1"</span><span class="nt">&gt;</span>Click me<span class="nt">&lt;/button&gt;</span>
 </code></pre></div></div>
 
-<p class="do callout"><strong>Do</strong>: depend on the native behavior of an HTML element.</p>
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> depend on the native behavior of an HTML element.
+</p>
+</div>
 
 <p>There are exceptions to this rule, such as the floating tabindex pattern used in patterns like tab lists, like <a href="https://www.w3.org/WAI/ARIA/apg/patterns/tabs/examples/tabs-manual/">Tabs with Manual Activation</a> (example by the W3C.)</p>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;button&gt;</span>Click me<span class="nt">&lt;/button&gt;</span>
 </code></pre></div></div>
 
-<p class="dont callout"><strong>Don’t</strong>: decide the tab order for your user.</p>
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> decide the tab order for your user.
+</p>
+</div>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">&lt;!-- No not copy, this is user unfriendly code --&gt;</span>
 <span class="nt">&lt;ul&gt;</span>
@@ -640,8 +660,11 @@
     <span class="nt">&lt;li&gt;&lt;a</span> <span class="na">href=</span><span class="s">"some-url"</span> <span class="na">tabindex=</span><span class="s">"1"</span><span class="nt">&gt;</span>Contact<span class="nt">&lt;/a&gt;&lt;/li&gt;</span>
 <span class="nt">&lt;/ul&gt;</span>
 </code></pre></div></div>
-
-<p class="do callout"><strong>Do</strong>: present the elements in the right order in the document source.</p>
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> present the elements in the right order in the document source.
+</p>
+</div>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;ul&gt;</span>
     <span class="nt">&lt;li&gt;&lt;a</span> <span class="na">href=</span><span class="s">"some-url"</span><span class="nt">&gt;</span>Contact<span class="nt">&lt;/a&gt;&lt;/li&gt;</span>
@@ -650,14 +673,22 @@
 <span class="nt">&lt;/ul&gt;</span>
 </code></pre></div></div>
 
-<p class="callout dont"><strong>Don’t</strong>: add a positive tabindex to a form field. Not everyone may want to fill out the form, more about this with <a href="/pr-preview/pr-424/docs/topics/forms/tabindex/#avoid-using-a-positive-tabindex-on-a-form-field">Avoid using a positive tabindex on a form field</a> in this documentation.</p>
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> add a positive tabindex to a form field. Not everyone may want to fill out the form, more about this with <a href="/pr-preview/pr-424/docs/topics/forms/tabindex/#avoid-using-a-positive-tabindex-on-a-form-field">Avoid using a positive tabindex on a form field</a>.
+</p>
+</div>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">&lt;!-- do not copy, this is not keyboard user-friendly --&gt;</span>
 <span class="nt">&lt;label</span> <span class="na">for=</span><span class="s">"first-name"</span><span class="nt">&gt;</span>First name<span class="nt">&lt;/label&gt;</span>
 <span class="nt">&lt;input</span> <span class="na">id=</span><span class="s">"first-name"</span> <span class="na">tabindex=</span><span class="s">"1"</span> <span class="na">autocomplete=</span><span class="s">"given-name"</span> <span class="nt">&gt;</span>
 </code></pre></div></div>
 
-<p class="callout do"><strong>Do</strong>: leave the natural tab order of a web page intact.</p>
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> leave the natural tab order of a web page intact.
+</p>
+</div>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;label</span> <span class="na">for=</span><span class="s">"first-name"</span><span class="nt">&gt;</span>First name<span class="nt">&lt;/label&gt;</span>
 <span class="nt">&lt;input</span> <span class="na">id=</span><span class="s">"first-name"</span> <span class="na">autocomplete=</span><span class="s">"given-name"</span><span class="nt">&gt;</span>
@@ -703,7 +734,7 @@
         
 
         
-        <li><span>Last updated:</span>  August 04, 2026</li>
+        <li><span>Last updated:</span>  December 15, 2026</li>
         
 
         
@@ -842,7 +873,7 @@
 
       </div>
 
-      <p class="text-small"><strong>Disclaimer</strong>: This documentation is intended to help the WordPress community understand and implement accessible practices. It is not a replacement for the official Web Content Accessibility Guidelines. Please read the <a href="/pr-preview/pr-424/docs/about/disclaimer/"> full disclaimer</a>.</p>
+      <p class="text-small"><strong>Disclaimer</strong>: This documentation is intended to help the WordPress community understand and implement accessible practices. It is not a replacement for the official Web Content Accessibility Guidelines. Please read the <a href="/pr-preview/pr-424/docs/disclaimer/"> full disclaimer</a>.</p>
 
       <p>
         <span aria-hidden="true">&uarr;</span>
