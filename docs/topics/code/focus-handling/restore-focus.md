@@ -14,8 +14,11 @@ One common mistake with keyboard focus handling is that the focus is lost after 
 
 If the original control is no longer available (like when a dialog deletes a resource), put yourself in the place of a user and find the best alternative spot. Try to set focus near the original point of focus, so the user doesn't have to tab all the way from the top of the page to where they were before.
 
-{: .info .callout }
-For [`<dialog>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog) the correct focus management is handled automatically when you invoke the JavaScript method [`showModal()`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLDialogElement/showModal).
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> For <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog">the HTML element dialog</a> the correct focus management is handled automatically when you invoke the JavaScript method <a href="https://developer.mozilla.org/en-US/docs/Web/API/HTMLDialogElement/showModal">showModal</a>.
+</p>
+</div>
 
 ## How to test for a predictable keyboard focus
 
