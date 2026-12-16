@@ -576,16 +576,25 @@
 
 <h2 id="examples">Examples</h2>
 
-<p class="callout dont"><strong>Don’t</strong>: add a positive tabindex to a form field.</p>
-<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">&lt;!-- do not copy, this is not keyboard user-friendly --&gt;</span>
-<span class="nt">&lt;label</span> <span class="na">for=</span><span class="s">"first-name"</span><span class="nt">&gt;</span>First name<span class="nt">&lt;/label&gt;</span>
-<span class="nt">&lt;input</span> <span class="na">id=</span><span class="s">"first-name"</span> <span class="na">tabindex=</span><span class="s">"1"</span> <span class="na">autocomplete=</span><span class="s">"given-name"</span><span class="nt">&gt;</span>
-</code></pre></div></div>
+<div class="callout callout-warning">
+<p><strong>Don't:</strong> add a positive tabindex to a form field.</p>
 
-<p class="callout do"><strong>Do</strong>: leave to natural tab order of a web page intact.</p>
-<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;label</span> <span class="na">for=</span><span class="s">"first-name"</span><span class="nt">&gt;</span>First name<span class="nt">&lt;/label&gt;</span>
-<span class="nt">&lt;input</span> <span class="na">id=</span><span class="s">"first-name"</span> <span class="na">autocomplete=</span><span class="s">"given-name"</span><span class="nt">&gt;</span>
-</code></pre></div></div>
+```html
+<!-- do not copy, this is not keyboard user-friendly -->
+<label for="first-name">First name</label>
+<input id="first-name" tabindex="1" autocomplete="given-name" />
+```
+</div>
+
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> leave to natural tab order of a web page intact.</p>
+
+```html
+<label for="first-name">First name</label>
+<input id="first-name" autocomplete="given-name" />
+```
+</div>
 
 <h2 id="resources">Resources</h2>
 
@@ -614,7 +623,7 @@
         
 
         
-        <li><span>Last updated:</span>  August 04, 2026</li>
+        <li><span>Last updated:</span>  December 12, 2026</li>
         
 
         

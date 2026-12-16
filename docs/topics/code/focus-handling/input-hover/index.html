@@ -591,7 +591,11 @@
 
 <p><strong>Context</strong> change is not the same as <strong>content</strong> change. Instantly adjusting search results, while keeping the user on the same page, is perfectly fine because it’s expected.</p>
 
-<p class="info callout"><strong>Note</strong>: When a dialog opens unexpectedly without any user interaction, it is not a WCAG violation. For example, a popup with an advertisement or a request to sign up for a newsletter. But it’s still confusing for screen reader users and annoying for everyone.</p>
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> When a dialog opens unexpectedly without any user interaction, it is not a WCAG violation. For example, a popup with an advertisement or a request to sign up for a newsletter. But it's still confusing for screen reader users and annoying for everyone.
+</p>
+</div>
 
 <h2 id="how-to-test-for-behavior-on-input-and-on-hover">How to test for behavior on input and on hover</h2>
 
@@ -614,7 +618,11 @@
 
 <h2 id="examples">Examples</h2>
 
-<p class="callout dont"><strong>Don’t</strong>: Surprise your user by opening a dialog unexpectedly after hovering over or tabbing to a button.</p>
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> surprise your user by opening a dialog unexpectedly after hovering over or tabbing to a button.
+</p>
+</div>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;button</span> 
         <span class="na">onfocus=</span><span class="s">"toggleDialog('dialog')"</span> 
@@ -623,12 +631,20 @@
 <span class="nt">&lt;/button&gt;</span>
 </code></pre></div></div>
 
-<p class="callout do"><strong>Do</strong>: Give the user the choice if they want to open a dialog.</p>
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> give the user the choice if they want to open a dialog.
+</p>
+</div>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;button</span> <span class="na">onclick=</span><span class="s">"toggleDialog('dialog')"</span><span class="nt">&gt;</span>On Sale!<span class="nt">&lt;/button&gt;</span>
 </code></pre></div></div>
 
-<p class="callout dont"><strong>Don’t</strong>: Submit the form as soon as the user selects an option.</p>
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> submit the form as soon as the user selects an option.
+</p>
+</div>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;form&gt;</span>
     <span class="nt">&lt;label</span> <span class="na">for=</span><span class="s">"number"</span><span class="nt">&gt;</span>Choose a number<span class="nt">&lt;/label&gt;</span>
@@ -640,7 +656,11 @@
 <span class="nt">&lt;/form&gt;</span>
 </code></pre></div></div>
 
-<p class="callout do"><strong>Do</strong>: Give the user control over when to submit the form by adding a submit button.</p>
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> give the user control over when to submit the form by adding a submit button.
+</p>
+</div>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;form&gt;</span>
     <span class="nt">&lt;label</span> <span class="na">for=</span><span class="s">"number"</span><span class="nt">&gt;</span>Choose a number<span class="nt">&lt;/label&gt;</span>
@@ -685,7 +705,7 @@
         
 
         
-        <li><span>Last updated:</span>  September 30, 2026</li>
+        <li><span>Last updated:</span>  December 12, 2026</li>
         
 
         
