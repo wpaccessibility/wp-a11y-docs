@@ -37,8 +37,11 @@ Verification methods:
 
 The screen readers [ChromeVox for Chromebook](https://support.google.com/chromebook/answer/7031755?hl=en) and [Orca](https://orca.gnome.org/) for GNOME don’t perform well enough as a screen reader, at this moment, to give representative test information.
 
-{: .info .callout }
-**Note**: Although this page is about web content, a quick note for PDF tests: results can differ between screen readers in combination with PDF readers. For example, the NVDA/Acrobat combination announces more information than Preview/VoiceOver. Investigate this before you test PDFs with a screen reader.
+<div class="callout callout-info">
+<p>
+<strong>Note:</strong> Although this page is about web content, a quick note for PDF tests: results can differ between screen readers in combination with PDF readers. For example, the NVDA/Acrobat combination announces more information than Preview/VoiceOver. Investigate this before you test PDFs with a screen reader.
+</p>
+</div>
 
 ## Resources
 
