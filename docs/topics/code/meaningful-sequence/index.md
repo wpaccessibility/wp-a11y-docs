@@ -29,6 +29,7 @@ For example:
 In a list of events, the category and date appear above the heading. Visually, a border or container around the event details makes it visually clear which elements belong together. The screen reader user, however, misses the correct category and date for that event when they start reading from the heading. This is demonstrated using the VoiceOver screen reader in the video below.
 
 <video data-able-player data-youtube-nocookie="true" data-youtube-id="Hn2GHgRLzjE" data-heading-level="0"></video>
+[Watch the video "The meaningful sequence of information explained" on YouTube](https://www.youtube.com/watch?v=Hn2GHgRLzjE).
 
 ### Table data
 
