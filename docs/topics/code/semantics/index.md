@@ -15,7 +15,9 @@ Accessibility isn't dark magic. Most of it comes down to using semantic HTML, ch
 
 The proper HTML element informs a browser about its functionality, keyboard handling, value and state. 
 
-The browser stores this information in the DOM (Document Object Model]) and in the accessibility tree. Assistive technologies read the accessibility tree to inform users about the meaning and function of that element.
+The browser stores this information in the DOM (Document Object Model) and generates the accessibility tree from that information. Assistive technologies use the accessibility tree to inform users about the meaning and function of that element.
+
+The accessibility tree is a subset of the DOM stripped of layout-only characteristics. It exposes the user interface to operating system accessibility APIs and assistive technology.
 
 The topic [Accessible name]({{site.baseurl}}/docs/topics/code/accessible-name/) describes the accessibility tree in more detail.
 
@@ -32,11 +34,12 @@ In short:
 
 - When your browser loads HTML, it parses it and creates a tree structure of nodes with their name, states and values.
 - This tree is the DOM, a live, programmable view of the page.
-- JavaScript and ARIA can interact with the DOM to read, modify, add, or remove or announce content dynamically.
+- JavaScript interacts with the DOM to modify, add, or remove content.
+- ARIA influences how the DOM is adapted into the accessibility tree and informs the browser what parts of the page may need to be monitored.
 
-If the DOM is built with meaningful HTML, browsers and other technology can figure out how to use and understand the website.
+If the DOM is built with semantic HTML, appropriate roles and states, and meaningful accessible names, browsers and other technology can figure out how to use and understand the website.
 
-This includes browsers, screen readers, voice recognition software, Apple Watch, and a nearly infinite variety of other tools. Search engines also benefit from semantic HTML, so they can better understand the content.
+This includes browsers, screen readers, voice recognition software, Apple Watch, and a nearly infinite variety of other tools. Search engines and AI agents also benefit from semantic HTML, so they can better understand the content.
 
 If you inspect a page using your browser's inspector, you can see the rendered DOM. 
 
@@ -48,18 +51,18 @@ The DOM in the browser inspector
 Most HTML elements have specific meanings:
 
 - Landmarks like `<header>`, `<nav>`, `<main>`, `<aside>` and `<footer>` give structure to a page.
-- Headings (`<h1>` up to `<h6>`), paragraphs (`<p>`), images (`<img>`), lists (`<ul>` and `<ol>`), and quotes (`<blockquote>`) tell the interpreter what this content is for.
+- Headings (`<h1>` up to `<h6>`), paragraphs (`<p>`), images (`<img>`), and quotes (`<blockquote>`) tell the interpreter what this content is for.
 - Buttons (`<button>`) and links(`<a href="link">`) add interactions on a page.
-- Use tables (`<table>`) for tabular date.
+- Use lists (`<ul>` and `<ol>`) to group and order content and tables (`<table>`) for tabular data.
 
 In the section [Frontend code](/docs/topics/code/) you can find information about how to use these HTML elements in an accessible way. 
 
 Work in layers:
 - Semantic HTML is the base.
 - Then add the interaction with JavaScript.
-- Then add styling by using CSS if the native look of an element is not to your liking.
+- Then add styling by using CSS.
 
-Some elements, such as `span` and `div`, are specifically defined as having no semantics. They are valuable for creating layout.
+Some elements, such as `span` and `div`, are specifically defined as having no semantic meaning. These generic containers are valuable for creating layout.
 
 Not all semantic elements are directly interpreted by assistive technology. `<strong>` and `<em>` are considered semantic, but don’t have any direct impact on how screen readers behave using default settings. However, many elements can optionally be interpreted by screen readers, and are still well worth using.
 
@@ -69,7 +72,7 @@ Not all semantic elements are directly interpreted by assistive technology. `<st
 
 <div class="callout callout-warning">
 <p>
-<strong>Don't:</strong>  use a div or an a (link) for an interactive element like a button. A div doesn’t get keyboard focus and gives no information about its role, state or value. Use a link only for a change of location, not to invoke an action.
+<strong>Don't:</strong>  use a <code>div</code> or an <code>a</code> (link) for an interactive element like a button. A <code>div</code> doesn’t get keyboard focus and gives no information about its role, state or value. Use a link only for a change of location, not to invoke an action.
 </p>
 </div>
 
@@ -82,7 +85,7 @@ Not all semantic elements are directly interpreted by assistive technology. `<st
 
 <div class="callout callout-tip">
 <p>
-<strong>Do:</strong> Use the proper HTML element, in this case a button, for an interactive element. It will add the right role, state and value.
+<strong>Do:</strong> Use the proper HTML element, in this case a button, for an interactive element. It will add the right role and value.
 </p>
 </div>
 
@@ -97,7 +100,7 @@ Not all semantic elements are directly interpreted by assistive technology. `<st
 Want to check if your HTML is valid? There are multiple open-source tools that can help:
 
 - [Validators and tools](https://www.w3.org/developers/tools/), by the W3C.
-- Axe DevTools browser extensions for [Chrome](https://chromewebstore.google.com/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd), [Firefox](https://addons.mozilla.org/en-US/firefox/addon/axe-devtools/?utm_campaign=axe&utm_content=axe), and [Edge](https://microsoftedge.microsoft.com/addons/detail/axe-devtools-web-access/kcenlimkmjjkdfcaleembgmldmnnlfkn?utm_campaign=axe&utm_content=axe), by Deque Systems Inc.
+- Axe DevTools browser extensions for [Chrome](https://chromewebstore.google.com/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd), [Firefox](https://addons.mozilla.org/en-US/firefox/addon/axe-devtools/), and [Edge](https://microsoftedge.microsoft.com/addons/detail/axe-devtools-web-access/kcenlimkmjjkdfcaleembgmldmnnlfkn), by Deque Systems Inc.
 - Axe-core API for [Web Testing](https://github.com/dequelabs/axe-core) and [Windows Testing](https://github.com/microsoft/axe-windows), by Deque Systems Inc.
 
 You can find a comprehensive list of how to do automated and frontend tests in the section [Test for accessibility]({{site.baseurl}}/docs/testing/) in this documentation.
