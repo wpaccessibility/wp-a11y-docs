@@ -2,7 +2,7 @@
 title: Fonts
 layout: default
 parent: Design & user experience
-description: Visitors should be able to read and also adjust the text appearance without the use of assistive technology. Read what is important to offer readable and resizable fonts.
+description: Visitors should be able to read and also adjust the text appearance without the use of assistive technology. Learn what is important to offer readable and resizable fonts.
 nav_order: 2
 contributors:
   - Joe Dolson
@@ -11,26 +11,26 @@ contributors:
 
 # Readable and adjustable fonts
 
-Sighted visitors should be able to see, read, and understand the content on a webpage or view with ease. Additionally, they should be able to adjust the text appearance without the use of assistive technology.
+Sighted visitors should be able to see, read, and understand the content with ease. Additionally, they should be able to adjust the text appearance without the use of assistive technology.
 
-For accessibility, it's important that a user should be able to: 
+For accessibility, it's important that a user is able to: 
 
 - **resize** only the text up to 200%, or
-- **zoom** in the whole view up to 400%, or 
-- change the **text style properties** like line height and spacing.
+- **zoom** the whole view up to 400%, or 
+- change **text style properties** like line height and spacing.
 
-And do so without losing content or functionality. This means that after resizing, zooming, or changing the text style properties, no text or focusable elements overlap or become unreachable by mouse or keyboard. This is further explained in the text below.
+Users should be able to perform these tasks without losing content or functionality. This means that after resizing, zooming, or changing the text style properties, no text or focusable elements overlap or become unreachable by mouse or keyboard. 
 
-For readability, it's important to provide fonts in sizes and shapes that are easy to read. WCAG 2 doesn't provide guidelines for font size or shape, but it's best practice to offer fonts that are easy to read.
+For readability, it's important to provide [fonts in sizes and shapes](#font-size-and-shape) that are easy to read. WCAG 2 doesn't provide guidelines for font size or shape, but it's best practice to offer fonts that are easy to read.
 
 <div class="callout callout-info">
 <p>
-<strong>Note:</strong> Text should also have a good color contrast to be readable. The topic <a href="{{site.baseurl}}/docs/topics/design/color/color-contrast-text/">Color contrast of text against its background</a> addresses this.
+<strong>Note:</strong> Text also needs good color contrast to be readable. The topic <a href="{{site.baseurl}}/docs/topics/design/color/color-contrast-text/">Color contrast of text against its background</a> addresses this.
 </p>
 </div>
 ## Resize text and reflow
 
-The difference between resize and reflow: resize affects only the text itself; reflow zooms the entire view of a web page. 
+The difference between **resize** and **reflow** is that resize affects only the text itself while reflow zooms the entire view of a web page. 
 
 Both can be executed by pressing `Ctrl +` (Windows) or `Cmd +` (Mac). How you zoom depends on the browser settings. How to test for resize and zoom in detail is described in [Support for reflow, resize, and text spacing changes]({{site.baseurl}}/docs/accessibility-ready/theme-guidelines/reflow-resize/) in the Theme guidelines for the WordPress accessibility-ready program.
 
@@ -38,16 +38,17 @@ Both can be executed by pressing `Ctrl +` (Windows) or `Cmd +` (Mac). How you zo
 
 The [WCAG guideline 1.4.4 for resizing text](https://www.w3.org/WAI/WCAG22/quickref/#resize-text) is summarized as follows: users must be able to double the font size without loss of content or functionality.
 
-Exceptions are captions and images of text, although it's still a fail if the text in the image gets cut off. 
+Exceptions are captions and subtitles in videos and images of text (text displayed as image and not as a font). Although both still fail for WCAG guideline 1.4.4 if the text gets cut off and becomes hidden from sight when the user resizes the text. 
 
 The quickest way to test this is to use the Firefox browser and, in the toolbar, select View > Zoom > Check **Text only**. Then use `Ctrl +` (Windows) or `Cmd +` (Mac) to zoom in up to 200%.
 
 ### Reflow
 
 The [WCAG guideline 1.4.10 for reflow](https://www.w3.org/WAI/WCAG22/quickref/#reflow) is summarized as follows: users must be able to zoom in up to 400% to enlarge the whole view without loss of content or functionality and without requiring scrolling in two dimensions.
-This is the most common way to enlarge text. Use `Ctrl +` (Windows) or `Cmd +` (Mac) to zoom in up to 400% to enlarge the whole view. Note: 400% is a lot.
 
-Mostly, responsive websites handle this well, but check that no functionality is lost, hidden, or overlapped by other elements. Don't assume these views only appear on mobile; users who are visually impaired may zoom in on a large screen.
+This is the most common way to enlarge text. Use `Ctrl +` (Windows) or `Cmd +` (Mac) to zoom in up to 400% to enlarge the whole view.
+
+Mostly, responsive websites handle this well, but check that no functionality is lost, hidden, or overlapped by other elements. Don't assume these views only appear on mobile; users who are visually impaired may zoom in on a large screen. If you have a different design for desktop and responsive views, make sure no information gets hidden and everything available on desktop is also available in the responsive views.
 
 ### Multidimensional scrolling
 
@@ -119,11 +120,14 @@ One takeaway for choosing a good font: make sure there is a visual difference be
 - 0 (zero) and O (capital o),
 - 1 (one), l, L (capital l) and I (capital i).
 
+Also check that punctuation has enough weight and clearance for visibility.
+
 The topic [Readability]({{site.baseurl}}/docs/topics/content/readability/) in the Content and images section addresses best practices for Text style and layout. For example:
 
 - Use **uppercase** carefully. Uppercase obscures the shape of the word and can make it harder to understand. Screen readers will announce some short words as abbreviations.
 - Use **italic** and **bold** text carefully, as it interrupts the reading flow. If the information is important, think about making it stand alone.
 - Use enough **line-height** and a large enough **font-size**. A font size of at least 16 pixels works well for body copy.
+- Avoid **underlined text** that is not a link.
 
 ### Relative units vs. absolute units
 
