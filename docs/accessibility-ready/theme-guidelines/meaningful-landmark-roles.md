@@ -34,7 +34,7 @@ There are additional optional landmark regions, such as the `region` role, which
 
 ## Testing
 
-**Tools:** Browser extensions ([Chrome Landmarks](https://chromewebstore.google.com/detail/landmark-navigation-via-k/ddpokpbjopmeeiiolheejjpkonlkklgp), [Firefox Landmarks](https://addons.mozilla.org/en-US/firefox/addon/landmarks/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search)); Bookmarklet ([Accessibility Bookmarklets)](https://accessibility-bookmarklets.org/install.html);  (optional) text editor (free examples include [Visual Studio Code](https://code.visualstudio.com/) (VS Code) or [Sublime Text](https://www.sublimetext.com/)).
+**Tools:** Browser extensions ([Chrome Landmarks](https://chromewebstore.google.com/detail/landmark-navigation-via-k/ddpokpbjopmeeiiolheejjpkonlkklgp), [Firefox Landmarks](https://addons.mozilla.org/en-US/firefox/addon/landmarks/)); Bookmarklet ([Accessibility Bookmarklets)](https://accessibility-bookmarklets.org/install.html);  (optional) text editor (free examples include [Visual Studio Code](https://code.visualstudio.com/) (VS Code) or [Sublime Text](https://www.sublimetext.com/)).
 
 1. Using one of the suggested testing tools, expose all of the landmarks on the page.  
 2. Verify that all content on the page is wrapped inside at least one landmark region.  
