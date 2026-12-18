@@ -2,7 +2,7 @@
 title: Meaningful sequence
 layout: default
 parent: Frontend code
-description: A screen reader user hears page content in the HTML order, which should correspond to what a sighted visitor sees on screen. Ensure everyone understands which information belongs to which section regardless of how they use the page.
+description: A screen reader user hears page content in the DOM order, which should correspond to what a sighted visitor sees on screen. Ensure everyone understands which information belongs to which section regardless of how they use the page.
 nav_order: 5
 has_video: true
 date_created: October 09, 2026
@@ -13,11 +13,11 @@ contributors:
 
 ## Meaningful reading sequence
 
-Screen reader yours read information on a webpage from top to bottom. It is therefore essential that the information is also coded in this same reading order.
+Screen reader users read information on a webpage from top to bottom. It is therefore essential that the HTML is also coded in the desired reading order.
 
 Additionally, screen reader users can pull up a list of headings and select one to begin reading from that point on the page. This allows them to quickly jump to the information they want to read. However, if there is information above a heading that relates to it, the screen reader user will miss that content.
 
-CSS can visually move elements without changing the HTML order using flexbox. The reading order may differ from the visual order, but the meaning must stay the same. A screen reader follows HTML order, not visual order. If the order has meaning, adjust the HTML instead of using CSS order.
+CSS can visually move elements without changing the HTML order using flexbox. The reading order may differ from the visual order, but the meaning must stay the same. A screen reader follows HTML order, not visual order. If the visual order changes the meaning, adjust the HTML instead of using CSS order.
 
 ## Use cases
 
@@ -31,11 +31,11 @@ In a list of events, the category and date appear above the heading. Visually, a
 <video data-able-player data-youtube-nocookie="true" data-youtube-id="Hn2GHgRLzjE" data-heading-level="0"></video>
 [Watch the video "The meaningful sequence of information explained" on YouTube](https://www.youtube.com/watch?v=Hn2GHgRLzjE).
 
-### Table data
+### Tabular data in a table
 
-A table links data together: a day to an opening time, a name to a role. A properly structured HTML table using `<table>` with table rows `<tr>`, header cells `<th>`, and data cells `<td>`, preserves that relationship. A table rebuilt with `<div>` elements and CSS can cause a screen reader to read all the days first, followed by all the times.
+A table links data together: a column header links a job role to a salary for each member of a staff; a row header links a member of staff to each column of data about that person. A properly structured HTML table using `<table>` with table rows `<tr>`, header cells `<th>`, and data cells `<td>`, preserves that relationship. A table rebuilt with `<div>` elements and CSS can cause a screen reader to read all the days first, followed by all the times.
 
-More about accessible tables in:
+Learn more about accessible tables in:
 - [Tables in the content]({{site.baseurl}}/docs/topics/content/tables/) in Content and images.
 - [Tables in front-end development]({{site.baseurl}}/docs/topics/code/tables/) in Frontend code.
 
@@ -43,7 +43,7 @@ More about accessible tables in:
 
 ### For everyone
 
-* Read the page from top to bottom without looking at the layout. Is the information order logical? Do you understand which text belongs to which section?
+* Read the page from top to bottom without looking at design elements. Is the information order logical? Do you understand which text belongs to which section?
 * Pay attention to pages with multiple columns, cards, or lists. Would the information still make sense if everything were stacked vertically?
 * Open an accordion, tab panel, or dialog window. Is new content shown in a logical place?
 * Shrink your browser window or rotate your phone. Does the content order change? Is it still understandable?
@@ -52,7 +52,7 @@ More about accessible tables in:
 
 * Disable CSS. In Firefox: choose View > Page Style > No Style from the menu. Check whether content stands in a understandable order.
 * View the Accessibility Tree in DevTools. Verify the order matches the visual order.
-* Search your CSS for `order`, `flex-direction: row-reverse`, `flex-direction: column-reverse`, and `grid-row`/`grid-column` that change visual order. Verify the HTML order stays logical.
+* Search your CSS for `order`, `flex-direction: row-reverse`, `flex-direction: column-reverse`, and `grid-row`/`grid-column` that change visual order. Verify that the re-ordered content doesn't change meaning.
 * Linearize tables with the Web Developer extension (Miscellaneous tab > Linearize Page). Verify the information still holds.
 * Test dynamic content with a screen reader. Open an accordion, tab, or dialog window and verify content reads in the correct order. Read [Screen reader testing]({{site.baseurl}}/docs/testing/screen-readers/) how to set up testing with a screen reader
 * Test across different responsive views and zoom to 400%. Verify reading order remains intact.
