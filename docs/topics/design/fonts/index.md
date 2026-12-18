@@ -52,26 +52,27 @@ Mostly, responsive websites handle this well, but check that no functionality is
 
 ### Multidimensional scrolling
 
-Enlarging the font size or view can result in a horizontal scroll bar. Then the user has 2 scrollbars to handle, which can be hard to navigate or understand. Avoid multidimensional scrolling. 
+Enlarging the font size or view can result in a horizontal scroll bar, in addition to the more common vertical scrollbar. Then the user has 2 scrollbars to handle, which can be hard to navigate or understand. In almost all cases, you should avoid multidimensional scrolling.
 
-But there are exceptions. according to [Understanding SC 1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html) by the W3C: 
+There are exceptions. According to [Understanding SC 1.4.10 Reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html) by the W3C:
 
 > Examples of content which requires two-dimensional layout are images required for understanding (such as maps and diagrams), video, games, presentations, data tables (not individual cells), and interfaces where it is necessary to keep toolbars in view while manipulating content. It is acceptable to provide two-dimensional scrolling for such parts of the content.
 
 ### Viewport
 
-Always give the user the opportunity to scale the display themselves. So, never set the viewport to `user-scalable=no;`. This setting prevents the user from using the browser’s zoom on mobile devices. Many mobile devices will ignore this meta setting due to its impact on accessibility.
+Always give the user the opportunity to scale their display. Never set the `viewport` to `user-scalable=no;`. This setting prevents the user from using the browser’s zoom on mobile devices. Many modern mobile devices will ignore this meta setting due to its impact on accessibility.
 
 <div class="callout callout-warning">
-<p><strong>Don't:</strong> prevent users to alter the text size in a webpage.</p>
+<p><strong>Don't:</strong> prevent users from altering the text size on a webpage.</p>
 </div>
+
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
 ```
 
 <div class="callout callout-tip">
 <p>
-<strong>Do:</strong> give users control of how they view text a webpage.</p>
+<strong>Do:</strong> give users control of how they view text on a webpage.</p>
 </div>
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -79,7 +80,7 @@ Always give the user the opportunity to scale the display themselves. So, never 
 
 ## Adjustable text style properties
 
-Users may have their own settings and preferences for how text appears. These settings must be supported. No content or functionality may be lost. Some people need text with a different appearance. This includes people with visual impairments and people with dyslexia.
+Users may have their own settings and preferences for how text appears. These settings must be supported. No content or functionality may be lost. Some people need text to have a specific appearance. This can include people with visual impairments and people with dyslexia.
 
 The following settings must be supported:
 
@@ -106,7 +107,7 @@ The common way to test this is to view the webpage using the [text spacing bookm
 
 <div class="callout callout-warning">
 <p>
-<strong>Please note:</strong> The website <strong>doesn't</strong> need to offer settings to customize this in a toolbar. The settings only need to be supported in HTML/CSS when the user sets them.
+<strong>Please note:</strong> The website <strong>doesn't</strong> need to offer settings to customize these values in for example a toolbar. However, the website must not lose content or functionality when a user sets them.
 </p>
 </div>
 
@@ -114,9 +115,9 @@ How to test text spacing in detail is described in [Support for reflow, resize, 
 
 ## Font size and shape
 
-WCAG 2 doesn't provide guidelines for font size or shape, but it's best practice to offer font that is easy to read. 
+WCAG 2 doesn't provide guidelines for font size or shape, but it's best practice to use a font that is easy to read.
 
-One takeaway for choosing a good font: make sure there is a visual difference between:
+One major check when choosing a good font is to make sure there is a visual difference between:
 - 0 (zero) and O (capital o),
 - 1 (one), l, L (capital l) and I (capital i).
 
