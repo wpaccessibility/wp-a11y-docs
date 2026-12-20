@@ -14,7 +14,7 @@
 
 
 
-<title>Post Excerpts, WP Accessibility Knowledge Base</title>
+<title>Excerpts, cards, and teasers, WP Accessibility Knowledge Base</title>
 
 
   <link rel="stylesheet" href="/assets/css/styles.css">
@@ -24,10 +24,14 @@
   <script src="/assets/js/wp-a11y-docs.js"></script>
 
   
+  <link rel="stylesheet" href="/assets/css/ableplayer.min.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.slim.min.js" integrity="sha256-kmHvs0B+OpCW5GVHUNjv9rOmY0IvSIRcf7zGUDTDQM8=" crossorigin="anonymous"></script>
+  <script src="/assets/js/ableplayer.min.js"></script>
+  
 
 </head>
 
-<body id="top" class="page-post-excerpts">
+<body id="top" class="page-excerpts-cards-and-teasers">
   <a class="skip-to-main" href="#main-content">Skip menu</a>
   <svg xmlns="http://www.w3.org/2000/svg" class="d-none" aria-hidden="true">
   <symbol id="svg-link" viewBox="0 0 24 24">
@@ -310,7 +314,7 @@
 
           <a href="/docs/topics/code/components/skip-links/" class="nav-list-link">Skip links</a></li><li class="nav-list-item">
 
-          <a href="/docs/topics/code/components/excerpt/" class="nav-list-link">Post Excerpts</a></li><li class="nav-list-item">
+          <a href="/docs/topics/code/components/excerpt/" class="nav-list-link">Excerpts, cards, and teasers</a></li><li class="nav-list-item">
 
           <a href="/docs/topics/code/components/dialog/" class="nav-list-link">The dialog modal</a></li></ul></li></ul></li><li class="nav-list-item">
 
@@ -569,7 +573,7 @@
     <ol class="breadcrumb-nav-list">
         <li class="breadcrumb-nav-list-item"><a href="/">Home</a></li>
                 <li class='breadcrumb-nav-list-item'><a href='/docs/topics/'>Standards and best practice</a></li>
-                            <li class='breadcrumb-nav-list-item'><a href='/docs/topics/code/'>Frontend code</a></li>                            <li class='breadcrumb-nav-list-item'><a href='/docs/topics/code/components/'>Components</a></li>            <li class="breadcrumb-nav-list-item" aria-current="page">Post Excerpts</li>
+                            <li class='breadcrumb-nav-list-item'><a href='/docs/topics/code/'>Frontend code</a></li>                            <li class='breadcrumb-nav-list-item'><a href='/docs/topics/code/components/'>Components</a></li>            <li class="breadcrumb-nav-list-item" aria-current="page">Excerpts, cards, and teasers</li>
     </ol>
 </nav>
 
@@ -578,137 +582,218 @@
 
         <main>
 
-          <h1 id="post-excerpts">Post Excerpts</h1>
+          <h1 id="excerpts-cards-and-teasers">Excerpts, cards, and teasers</h1>
 
-<div class="callout callout-alert">
-<p>
-<strong>Alert:</strong> This content will be updated with more modern ways to address accessibility in post excerpts.
-</p>
-</div>
-
-<h2 id="excerpt-block">Excerpt block</h2>
-
-<p>In an archive template it is common to have a list of posts with the following elements for each post:</p>
+<p>It is a common practice on websites to include a component that refers to another post or page in a block with:</p>
 
 <ul>
-  <li>the post title</li>
-  <li>a thumbnail</li>
-  <li>the excerpt</li>
-  <li>a read more link</li>
+  <li>The page- or post-title.</li>
+  <li>An image, like a thumbnail or a featured image.</li>
+  <li>A short summary of the content (excerpt) or a teaser text.</li>
+  <li>A link to the page or post.</li>
 </ul>
 
-<h2 id="issues">Issues</h2>
+<p>This component has different names and purposes, but all share a common structure. They can be used to list posts of a specific category, the latest news items, as a teaser to another page, or to navigate to important content.</p>
 
-<p>There are a few things to watch out for to make this usable for everyone.</p>
+<p>For convenience, in this topic we will refer to them as a “card” pointing to a “page”.</p>
+
+<p><img src="/assets/images/cards-wp-org-homepage.png" alt="3 cards on the homepage of wordpress.org." /></p>
+
+<h2 id="cards-and-accessibility">Cards and accessibility</h2>
+
+<p>There are a few things to keep in mind to make a card usable by everyone. They are further explained in examples later in this topic.</p>
 
 <ul>
-  <li>avoid multiple / duplicate links to the same location (see examples below)</li>
-  <li>avoid meaningless link texts (see examples below)</li>
-  <li>make sure that the thumbnail has an appropriate link text</li>
-  <li>avoid block level links</li>
+  <li><strong>Link text</strong>: make sure the link texts are meaningful, but do not wrap the whole card inside a link.</li>
+  <li><strong>Link target</strong>: use only one link to the page, avoiding duplicate links to the same target within the card.</li>
+  <li><strong>Image link</strong>: If the image is a link, make sure the link still has an appropriate link text.</li>
+  <li><strong>Image alternative text</strong>: If the image isn’t a link, make sure it has an appropriate alt text or is indicated as decorative.</li>
+  <li><strong>Headings</strong>: if you use headings in a card, make sure the heading level fits the heading structure of the page.</li>
+  <li><strong>Order of the items</strong>: make sure the order of the items makes sense if you read the card from the top down.</li>
 </ul>
 
-<p>A screen reader user can call a list of links to quickly navigate a site. <a href="/docs/topics/content/links/link-text/">Duplicate and meaningless links</a> are annoying and time-consuming.</p>
+<h3 id="meaningful-link-texts">Meaningful link texts</h3>
 
-<h3 id="duplicate-links">Duplicate links</h3>
+<p>Link texts like “Read more…” or “Continue reading…” are meaningless, especially in a link list for screen reader users. Read more about what? It’s best to give context to links. If you use a “read more” link, include the page title so screen reader users understand what’s being linked to. You can optionally hide this using the CSS class <a href="/docs/topics/code/screen-reader-text">.screen-reader-text</a>.</p>
 
-<p>How many links per block will go to the same location? Is the post title, the thumbnail and the read more all linked to the same destination? That will cause a great deal of link clutter on your page.  If you have, for example, 3 links to the same destination, consider removing 2 from the link list by adding the attribute <code class="language-plaintext highlighter-rouge">aria-hidden="true"</code>. Then the link is removed from the screen readers link list.</p>
+<p>For example:</p>
 
-<p>But adding <code class="language-plaintext highlighter-rouge">aria-hidden="true"</code> alone might be confusing because you can tab into it, but it doesn’t announce anything for the screen reader users.</p>
+<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;a</span> <span class="na">href=</span><span class="s">"your-url"</span><span class="nt">&gt;</span>Continue reading
+<span class="nt">&lt;span</span> <span class="na">class=</span><span class="s">"screen-reader-text"</span><span class="nt">&gt;</span>Your page title<span class="nt">&lt;/span&gt;</span>
+<span class="nt">&lt;/a&gt;</span>
+</code></pre></div></div>
 
-<p>So: take the link also out of the tab order by using <code class="language-plaintext highlighter-rouge">tabindex="-1"</code>:</p>
+<h3 id="use-only-one-meaningful-link-to-the-page">Use only one meaningful link to the page</h3>
+
+<p>Create a usable card for screen reader and keyboard users by offering only one relevant link per card.</p>
+
+<p>How many links per card will go to the same location? Do the page title, the image, and the “Continue reading” all link to the same destination? That will cause a great deal of link clutter on your page. Screen reader users can call a list of links to navigate a webpage, and having three links to the same page for every card really adds up. Keyboard users will have three tab stops per card instead of one. <a href="/docs/topics/content/links/link-text/">Duplicate and meaningless links</a> are annoying, time-consuming, and not user-friendly.</p>
+
+<p>If you want to make a duplicate link only clickable by a mouse, there is a quick and dirty workaround. Add both <code class="language-plaintext highlighter-rouge">aria-hidden="true"</code> and <code class="language-plaintext highlighter-rouge">tabindex="-1"</code> to the links you want to hide from the screen reader and keyboard users. Although removing a visible link from the tab order could be confusing for keyboard users. Make sure one link to the page stays available for keyboard and screen reader.</p>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;a</span> <span class="na">href=</span><span class="s">"your-url"</span> <span class="na">aria-hidden=</span><span class="s">"true"</span> <span class="na">tabindex=</span><span class="s">"-1"</span><span class="nt">&gt;</span>
         link text
 <span class="nt">&lt;/a&gt;</span>
 </code></pre></div></div>
 
-<h3 id="meaningless-link-text">Meaningless link text</h3>
+<div class="callout callout-warning">
+<p>
+<strong>Don't:</strong> wrap the entire contents of a card inside a link. This is not helpful for screen readers. The whole content of the card is announced, making the link incomprehensible and way too long.
+</p>
+</div>
 
-<p>Link texts like “Read more…” or “Continue reading…” are meaningless, especially in a link list for screen reader users. Read more about what? It’s best to give context to links. Include the post title for your “read more” links so screen readers understand what’s being linked to, and optionally hide this by using the CSS class <a href="/docs/topics/code/screen-reader-text">.screen-reader-text</a>.</p>
+<p>The link text of the code construction below will be:</p>
+<blockquote>
+  <p>“Quick wins to improve the accessibility of your website Example of a paragraph of text with poor color contrast.
+What to do first when you want to make your site more accessible? Start with the low-hanging fruit like sufficient color contrast of text against its background. Last updated: October 22, 2026.”</p>
+</blockquote>
 
-<p>For example:</p>
+<p>Instead of just:</p>
 
-<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;a</span> <span class="na">href=</span><span class="s">"your-url"</span><span class="nt">&gt;</span>Continue reading
-<span class="nt">&lt;span</span> <span class="na">class=</span><span class="s">"screen-reader-text"</span><span class="nt">&gt;</span> Your post title<span class="nt">&lt;/span&gt;</span>
-<span class="nt">&lt;/a&gt;</span>
+<blockquote>
+  <p>“Quick wins to improve the accessibility of your website”.</p>
+</blockquote>
+
+<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">&lt;!-- Don't copy, this is an inaccessible construction --&gt;</span>
+
+<span class="nt">&lt;article</span> <span class="na">class=</span><span class="s">"your-card"</span><span class="nt">&gt;</span>
+    <span class="nt">&lt;a</span> <span class="na">href=</span><span class="s">"https://wpaccessibility.org/docs/start/quick-wins/"</span><span class="nt">&gt;</span>     
+        <span class="nt">&lt;h2&gt;</span>
+            Quick wins to improve the accessibility of your website
+        <span class="nt">&lt;/h2&gt;</span>
+        <span class="nt">&lt;img</span> <span class="na">src=</span><span class="s">"img-url"</span> <span class="na">alt=</span><span class="s">"Example of a paragraph of text with poor color contrast."</span><span class="nt">&gt;</span>
+        <span class="nt">&lt;p&gt;</span>What to do first when you want to make your site more accessible? Start with the low-hanging fruit like sufficient color contrast of text against its background.<span class="nt">&lt;/p&gt;</span>
+        <span class="nt">&lt;p&gt;</span>Last updated: October 22, 2026.<span class="nt">&lt;/p&gt;</span>
+    <span class="nt">&lt;/a&gt;</span>
+<span class="nt">&lt;/article&gt;</span>
+
 </code></pre></div></div>
 
-<p>Notice the blank space inside the <code class="language-plaintext highlighter-rouge">.screen-reader-text</code>? This separates the words so the text is read out as “continue reading your” instead of “continue readingyour”.</p>
+<div class="callout callout-tip">
+<p>
+<strong>Do:</strong> Use one link to the page per card.
+</p>
+</div>
 
-<h3 id="the-alt-text-of-the-thumbnail">The alt text of the thumbnail</h3>
+<p>Adding a link inside a heading is open to debate. But this way the page title will also show up in the screen reader’s headings list, so that’s probably not a bad thing. As we are all used to the heading being a link, it has become a WordPress convention. Removing the “continue reading” link could be an option to clean up the link clutter.</p>
 
-<p>If the thumbnail is placed inside a link, the <a href="/docs/topics/content/links/link-image/">alt attribute serves as the link text</a>. So it’s important that the alt text is not empty and contains the post title of the post it’s linking to.</p>
+<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">&lt;!-- Use the heading also as link --&gt;</span>
+    <span class="nt">&lt;article</span> <span class="na">class=</span><span class="s">"your-card"</span><span class="nt">&gt;</span>
+        <span class="nt">&lt;h2&gt;</span>
+            <span class="nt">&lt;a</span> <span class="na">href=</span><span class="s">"https://wpaccessibility.org/docs/start/quick-wins/"</span><span class="nt">&gt;</span>Quick wins to improve the accessibility of your website<span class="nt">&lt;/a&gt;</span>
+        <span class="nt">&lt;/h2&gt;</span>
+        <span class="nt">&lt;p&gt;</span>What to do first when you want to make your site more accessible? Start with the low-hanging fruit like sufficient color contrast of text against its background.<span class="nt">&lt;/p&gt;</span>
+        <span class="nt">&lt;p&gt;</span>Last updated: October 22, 2026.<span class="nt">&lt;/p&gt;</span>
+    <span class="nt">&lt;/article&gt;</span>
+
+</code></pre></div></div>
+
+<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">&lt;!-- Use the continue reading text as link and add the page title as screen-reader-text--&gt;</span>
+    <span class="nt">&lt;article</span> <span class="na">class=</span><span class="s">"your-card"</span><span class="nt">&gt;</span>
+        <span class="nt">&lt;h2&gt;</span>
+            Quick wins to improve the accessibility of your website<span class="nt">&lt;/a&gt;</span>
+        <span class="nt">&lt;/h2&gt;</span>
+        <span class="nt">&lt;p&gt;</span>What to do first when you want to make your site more accessible? Start with the low-hanging fruit like sufficient color contrast of text against its background.<span class="nt">&lt;/p&gt;</span>
+        <span class="nt">&lt;p&gt;</span>Last updated: October 01, 2026.<span class="nt">&lt;/p&gt;</span>
+        <span class="nt">&lt;p&gt;&lt;a</span> <span class="na">href=</span><span class="s">"https://wpaccessibility.org/docs/start/quick-wins/"</span><span class="nt">&gt;</span>Continue reading<span class="nt">&lt;span</span> <span class="na">class=</span><span class="s">"screen-reader-text"</span><span class="nt">&gt;</span>Quick wins to improve the accessibility of your website.<span class="nt">&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;</span>
+    <span class="nt">&lt;/article&gt;</span>
+
+</code></pre></div></div>
+
+<div class="callout callout-info">
+<p>
+<strong>Please note:</strong> Linking metadata like categories, dates, and authors in a card also adds to the link clutter. You can link those items on the page itself, but please avoid doing so in cards, for screen reader and keyboard usability.</p>
+</div>
+
+<h4 id="accessible-clickable-card">Accessible clickable card</h4>
+
+<p>One accessible way to make the whole card clickable by a mouse, using JS to add a click handler to elements in the card that will trigger the link. A click handler on the card’s container element triggers the click method on the link inside it. This does not affect the keyboard user, who remains content with the original link.</p>
+
+<p>Heydon Pickering explains how to do this in <a href="https://inclusive-components.design/cards/#theredundantclickevent">The redundant click event</a> in his article about Cards on <a href="https://inclusive-components.design/">Inclusive Components</a>.</p>
+
+<h3 id="the-alternative-text-on-the-image">The alternative text on the image</h3>
+
+<p>If the image is placed inside a link, the <a href="/docs/topics/content/links/link-image/">alt attribute serves as the link text</a>. So it’s important that the alternative (alt) text is not empty and contains the page title of the page it’s linking to.</p>
 
 <p>For example:</p>
 
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;a</span> <span class="na">href=</span><span class="s">"your-url"</span><span class="nt">&gt;</span>
-    <span class="nt">&lt;img</span> <span class="na">src=</span><span class="s">"img-url"</span> <span class="na">alt=</span><span class="s">"Your post title"</span><span class="nt">&gt;</span>
+    <span class="nt">&lt;img</span> <span class="na">src=</span><span class="s">"img-url"</span> <span class="na">alt=</span><span class="s">"Your page title"</span><span class="nt">&gt;</span>
 <span class="nt">&lt;/a&gt;</span>
 </code></pre></div></div>
+<p>If the image is not a link, make sure the alternative text makes sense.</p>
 
-<h3 id="block-level-links">Block level links</h3>
-
-<p>Wrapping a block level element, for example a heading and an image,  inside a link is not helpful for screen readers. The whole content is read and there is no indication if an element inside the block is a heading or an image. Therefore, do not wrap the block level element in a link but place the link inside the child elements of the block.</p>
-
-<p>For example:</p>
-
-<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;div</span> <span class="na">class=</span><span class="s">"your-card"</span><span class="nt">&gt;</span>
-    <span class="nt">&lt;h3&gt;</span>
-        <span class="nt">&lt;a</span> <span class="na">href=</span><span class="s">"your-url"</span><span class="nt">&gt;</span>Your post title<span class="nt">&lt;/a&gt;</span>
-    <span class="nt">&lt;/h3&gt;</span>
-    <span class="nt">&lt;img</span> <span class="na">src=</span><span class="s">"img-url"</span> <span class="na">alt=</span><span class="s">"Your post title"</span><span class="nt">&gt;</span>
-<span class="nt">&lt;/div&gt;</span>
+<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">&lt;!-- if an image has meaningful content or text --&gt;</span>
+<span class="nt">&lt;img</span> <span class="na">src=</span><span class="s">"img-url"</span> <span class="na">alt=</span><span class="s">"Black Friday deal: 50% off on all shoes"</span><span class="nt">&gt;</span>
 </code></pre></div></div>
 
-<h2 id="proposed-solution">Proposed solution</h2>
-
-<p>Putting this all together, the following code will have one link in the link list and one tab stop per block.</p>
-
-<p>Note: this HTML/PHP is only basic, without the styling that a theme may need.</p>
-
-<h3 id="in-html">In HTML</h3>
-
-<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;h2&gt;</span>
-    <span class="nt">&lt;a</span> <span class="na">href=</span><span class="s">"your-url"</span><span class="nt">&gt;</span>Your post title<span class="nt">&lt;/a&gt;</span>
-<span class="nt">&lt;/h2&gt;</span>
-
-<span class="nt">&lt;a</span> <span class="na">href=</span><span class="s">"your-url"</span> <span class="na">tabindex=</span><span class="s">"-1"</span> <span class="na">aria-hidden=</span><span class="s">"true"</span><span class="nt">&gt;</span>
-    <span class="nt">&lt;img</span> <span class="na">src=</span><span class="s">"img-url"</span> <span class="na">alt=</span><span class="s">"Your post title"</span><span class="nt">&gt;</span>
-<span class="nt">&lt;/a&gt;</span>
-
-<span class="cp">&lt;?php the_excerpt(); ?&gt;</span>
-
-<span class="nt">&lt;a</span> <span class="na">href=</span><span class="s">"your-url"</span> <span class="na">tabindex=</span><span class="s">"-1"</span> <span class="na">aria-hidden=</span><span class="s">"true"</span><span class="nt">&gt;</span>
-    Continue reading
-    <span class="nt">&lt;span</span> <span class="na">class=</span><span class="s">"screen-reader-text"</span><span class="nt">&gt;</span> Your post title<span class="nt">&lt;/span&gt;</span>
-<span class="nt">&lt;/a&gt;</span>
+<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c">&lt;!-- if an image is just decorative and adds no additional content --&gt;</span>
+<span class="nt">&lt;img</span> <span class="na">src=</span><span class="s">"img-url"</span> <span class="na">alt=</span><span class="s">""</span><span class="nt">&gt;</span>
 </code></pre></div></div>
 
-<h3 id="in-php">In PHP</h3>
+<p>Find more information about alt texts in the topics <a href="/docs/topics/content/alt-text/">Alternative text for images in the content</a> and <a href="/docs/topics/code/images/alt-text/">Alternative text for images, SVGs, and icons in development</a> in this documentation.</p>
 
-<p>For example for the Twenty Seventeen theme we can remove one tab stop:</p>
+<h3 id="headings-in-cards">Headings in cards</h3>
 
-<div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">&lt;?php the_title( '&lt;h2&gt;&lt;a href="' . esc_url( get_permalink() ) . '" rel="bookmark"&gt;', '&lt;/a&gt;&lt;/h2&gt;' ); ?&gt;</span>
+<p>If you use headings in a card, make sure the heading level fits the heading structure of the entire webpage. It may be necessary to give the content manager the possibility to change the heading level used in a card. The heading level can be dependent on how and where the card is used on a page. Read about semantic heading levels in: <a href="/docs/topics/content/headings/">Headings in the content</a> and <a href="/docs/topics/code/heading-structure/">Heading structure in theme development</a> in this documentation.</p>
 
-<span class="nt">&lt;a</span> <span class="na">href=</span><span class="s">"&lt;?php the_permalink(); ?&gt;"</span><span class="na">tabindex=</span><span class="s">"-1"</span> <span class="na">aria-hidden=</span><span class="s">"true"</span><span class="nt">&gt;</span>
-    <span class="cp">&lt;?php the_post_thumbnail( 'twentyseventeen-featured-image', [ 'alt' =&gt; get_the_title() ] ); ?&gt;</span>
-<span class="nt">&lt;/a&gt;</span>
-<span class="cp">&lt;?php
-the_content( sprintf(
-    __( 'Continue reading&lt;span class="screen-reader-text"&gt; "%s"&lt;/span&gt;', 'twentyseventeen' ),
-    get_the_title()
-) );
-?&gt;</span>
-</code></pre></div></div>
+<h3 id="meaningful-sequence-of-the-card-items">Meaningful sequence of the card items</h3>
 
-<h2 id="discussion">Discussion</h2>
+<p>Screen reader users read a page from to top down, and a popular way to navigate a web page is by using headings. Therefore, make sure all content that belongs to a heading is placed below the heading in the DOM. This is explained, including a CSS workaround, in the topic <a href="/docs/topics/code/meaningful-sequence/">Meaningful sequence</a> and in the video below.</p>
 
-<p>Removing a visible link from the tab order could be confusing for keyboard users.</p>
+<video data-able-player="" data-youtube-nocookie="true" data-youtube-id="Hn2GHgRLzjE" data-heading-level="0"></video>
 
-<p>Adding a link inside a heading is open to debate. But the link will show up in the headings list too this way, so that’s probably not a bad thing. As we are all used to the heading being a link, it has become a WordPress convention. Removing the “continue reading” link could be an option to clean up the link clutter.</p>
+<p>Placing the heading first in the HTML, but moving the image above it using <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Ordering_items">CSS Flexbox order</a> is a legitimate strategy as long as no more than one of the moved items is focusable, as focus will still move in the visible content order.</p>
 
-<p>The “continue reading” link is hidden for screen readers, but it has screen reader text. This is useful because, if a user has her own stylesheet, or watches the sites without stylesheet, the link text is still understandable. Also adding the screen-reader-text class improves the quality of the link text, important for SEO (search engine optimization).</p>
+<h2 id="cards-in-wordpress">Cards in WordPress</h2>
+
+<p>There are many blocks and patterns for card components within WordPress, created by WordPress core and by third parties. Please check their accessibility before you use them on your website. Now you know what to look out for!</p>
+
+<h2 id="resources">Resources</h2>
+
+<h3 class="resource-h3" id="wcag-success-criteria-for-accessible-cards">WCAG Success Criteria for accessible cards</h3>
+
+<ul>
+  <li><a href="https://www.w3.org/WAI/WCAG22/quickref/#non-text-content">1.1.1 Non-text Content</a> (Level A).</li>
+  <li><a href="https://www.w3.org/WAI/WCAG22/quickref/#info-and-relationships">1.3.1 Info and relationships</a> (Level A).</li>
+  <li><a href="https://www.w3.org/WAI/WCAG22/quickref/#meaningful-sequence">1.3.2 Meaningful Sequence</a> (Level A).</li>
+  <li><a href="https://www.w3.org/WAI/WCAG22/quickref/#link-purpose-in-context">2.4.4 Link Purpose (In Context)</a> (Level A).</li>
+  <li><a href="https://www.w3.org/WAI/WCAG22/quickref/#link-purpose-link-only">2.4.9 Link Purpose (Link Only)</a> (Level <strong>AAA)</strong>.</li>
+</ul>
+
+<h3 class="resource-h3" id="related-pages-in-this-documentation">Related pages in this documentation</h3>
+
+<p>In the Theme guidelines for the WordPress accessibility-ready program:</p>
+<ul>
+  <li><a href="/docs/accessibility-ready/theme-guidelines/keyboard-navigation-support/">Keyboard navigation support</a>.</li>
+  <li><a href="/docs/accessibility-ready/theme-guidelines/controls-with-accessible-names/">Controls with accessible names, roles, and states</a>.</li>
+  <li><a href="/docs/accessibility-ready/theme-guidelines/headings-structure/">Headings with meaningful structure</a>.</li>
+  <li><a href="/docs/accessibility-ready/theme-guidelines/no-ambiguous-link-text/">No ambiguous link text</a>.</li>
+  <li><a href="/docs/accessibility-ready/theme-guidelines/alternative-text/">Alternative text on images and graphics</a></li>
+</ul>
+
+<p>In standards and best practice:</p>
+<ul>
+  <li><a href="/docs/topics/code/accessible-name/">Accessible name</a> in Frontend code</li>
+  <li><a href="/docs/topics/content/alt-text/">Alternative text for images in the content</a> in Content and images.</li>
+  <li><a href="/docs/topics/code/images/alt-text/">Alternative text for images, SVGs, and icons in development</a> in Frontend code.</li>
+  <li><a href="/docs/topics/content/headings/">Headings in the content</a> in Content and images.</li>
+  <li><a href="/docs/topics/code/heading-structure/">Heading structure in theme development</a> in Frontend code.</li>
+</ul>
+
+<p>In Test for accessibility:</p>
+<ul>
+  <li><a href="/docs/testing/keyboard/">Keyboard navigation testing</a>.</li>
+  <li><a href="/docs/testing/screen-readers/">Screen reader testing</a>.</li>
+</ul>
+
+<h3 class="resource-h3" id="other-resources">Other resources</h3>
+
+<ul>
+  <li><a href="https://inclusive-components.design/cards/">Inclusive Components: Cards</a> by Heydon Pickering.</li>
+  <li><a href="https://www.youtube.com/watch?v=iIoHdxmC8eM">How to Design and Implement Accessible Cards</a>, presentation by Tina Reis for the WordPress Accessibility Day.</li>
+  <li><a href="https://webaim.org/projects/screenreadersurvey11/">Screen Reader User Survey 2026</a> by WebAIM.</li>
+</ul>
 
 
           
@@ -724,7 +809,7 @@ the_content( sprintf(
         
 
         
-        <li><span>Last updated:</span>  December 12, 2026</li>
+        <li><span>Last updated:</span>  December 20, 2026</li>
         
 
         
@@ -734,6 +819,16 @@ the_content( sprintf(
         </li>
         
 
+        
+        <li><span>Contributors:</span>
+            
+            Rian Rietveld,
+            
+            
+            Joe Dolson.
+            
+            
+        </li>
         
 
     </ul>
