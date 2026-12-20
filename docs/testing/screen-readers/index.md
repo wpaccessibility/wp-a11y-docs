@@ -8,14 +8,23 @@ nav_order: 7
 
 # Screen reader testing
 
-Important content that changes dynamically, like JavaScript generated error messages or content, must also be announced for screen readers. The best way is to test this with a screen reader like Apple VoiceOver (for Mac) or NVDA (for Windows). Listen to your website!
+In screen reader testing it is important to check that a screen reader user gets the same information as a sighted user.
+
+Here are a few key topics to check:
+ - [Feedback on dynamic changes]({{site.baseurl}}/docs/topics/code/dynamic-changes/), the notification of content that changes dynamically.
+ - [Meaningful reading sequence]({{site.baseurl}}/docs/topics/code/meaningful-sequence/), the meaningful order of information.
+ - [The accessible name]({{site.baseurl}}/docs/topics/code/accessible-name/), the proper announcement of the name and state of (interactive) HTML elements.
+ - [Feedback on form errors]({{site.baseurl}}/docs/topics/forms/feedback/screen-reader-feedback), for the use of `aria-required` and `aria-invalid`. 
+ - [Announcement of descriptions in the form field]({{site.baseurl}}/docs/topics/forms/descriptions/connect-description/) for the use of `aria-describedby`.
 
 ## Test feedback on dynamic changes
 
+Important content that changes dynamically, like JavaScript generated error messages or content, must also be announced for screen readers. The best way is to test this with a screen reader like Apple VoiceOver (for Mac) or NVDA (for Windows). Listen to your website!
+
 When using interactive scripts to update content or states of interactive elements, check:
 
-- DOM updates: Interactive scripts correctly update the DOM in response to user actions. Check if the relevant content is added to or changed within an `aria-live` region or `aria-describedby` form error message.
-- ARIA states: ARIA attributes like `aria-expanded` or `aria-invalid` accurately reflect the current UI state after each interaction.
+- **DOM updates**: Interactive scripts correctly update the DOM in response to user actions. Check if the relevant content is added to or changed within an `aria-live`, `role="alert"` or `role="status"` region.
+- **ARIA states**: ARIA attributes like `aria-expanded` or `aria-invalid` accurately reflect the current UI state after each interaction.
 
 Verification methods:
 
