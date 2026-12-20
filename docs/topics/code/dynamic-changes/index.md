@@ -17,7 +17,7 @@ If a message is dynamically generated and visible but doesn't receive keyboard f
 
 Use [ARIA live-regions](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions) for this. Screenreaders announce changes within these regions. To work properly, the live-region must already be present in the DOM (the HTML processed by the browser) before you put anything in it. Often, the browser will only process changes in already-existing live-regions.
 
-WordPress uses the JavaScript function [wp.a11y.speak](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-a11y/#speak) to generate live-regions.
+WordPress uses the JavaScript function [wp.a11y.speak](https://developer.wordpress.org/block-editor/reference-guides/packages/packages-a11y/#speak) to send messages to live regions that are generated for this purpose.
 
 ## Live-regions with role="alert" or aria-live="assertive"
 
@@ -29,7 +29,9 @@ For example:
 
 - Your login session is about to expire.
 - The connection to the server was lost; local changes are now not being saved.
-- You have 20 seconds remaining to submit the form.
+- You have 20 seconds remaining to submit the form. 
+
+**Related**: The [WCAG Guideline Enough Time](https://www.w3.org/WAI/WCAG22/quickref/#enough-time) addresses timing and interruptions in forms and pages. 
 
 ```html
 <div role="alert">
@@ -46,7 +48,7 @@ For example:
 
 ## Live-region with role="status" or aria-live="polite"
 
-A live-region with role="status" provides the user with information that isn't important enough to warrant an 'alert'.
+A live-region with `role="status"` provides the user with information that isn't time-sensitive enough to warrant an 'alert'.
 
 Setting `role="status"` is equivalent to setting `aria-live="polite"` plus `aria-atomic="true"`.
 
@@ -180,4 +182,3 @@ speak( 'The message you want to send to the ARIA live region', 'assertive' );
 - [WordPress speaks with wp.a11y.speak](https://foxland.fi/wordpress-speaks-wp-a11y-speak/) by Sami Keijonen, explanation, examples in GitHub and a demo site.
 - [Why are my live regions not working?](https://tetralogical.com/blog/2024/05/01/why-are-my-live-regions-not-working/) by Patrick H. Lauke.
 - [Live Region Support](https://adrianroselli.com/2026/01/live-region-support.html) by Adrian Roselli.
-
