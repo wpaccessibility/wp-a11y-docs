@@ -7,15 +7,16 @@ has_video: true
 nav_order: 4
 contributors:
   - Rian Rietveld
+  - Joe Dolson
 ---
 
 # The accessible name of the link to home in the header
 
-How do you give a link on a logo in the header a good accessible name? There are two options for adding the accessible name: via the alt attribute of the logo-image or via an aria-label on the link. Which option you choose depends on the framework, CMS, or design system you're using your preference or theme.
+How do you give a link on a logo in the header a good accessible name? There are two options for adding the accessible name: via the alt attribute of the logo-image or via an aria-label on the link. Which option you choose depends on the theme, framework or design system you're using.
 
 <div class="callout callout-info">
 <p>
-<strong>Note:</strong> This topic was originally published on the HTMLHell Advent Calendar as: <a href="#dummy-lhttps://www.htmhell.dev/adventcalendar/2024/1/">A link on a logo in the header, what should the alt-text be?</a> and here updated and rewritten for WordPress specifically.</p>
+<strong>Note:</strong> This topic was originally published on the HTMLHell Advent Calendar as: <a href="#dummy-lhttps://www.htmhell.dev/adventcalendar/2024/1/">A link on a logo in the header, what should the alt-text be?</a>, and has been updated and re-written for WordPress specifically.</p>
 </div>
 
 It's a common pattern to use a logo in the header as a link to the homepage. But what should the accessible name of the link be? "My WordPress plugin", "Homepage," or "Logo of my WordPress plugin"? Does it even matter?
@@ -47,7 +48,7 @@ In the code (simplified):
 Visually:
 
 <a href="https://wordpress.org/">
-    <img alt="WordPress logo, to the homepage" src="{{site.baseurl}}/assets/images/WordPress-logo.png" width="100" height="100" loading="lazy" style=" border: 0 solid #fff;">
+    <img alt="WordPress logo, to the homepage" src="{{site.baseurl}}/assets/images/WordPress-logo.png" width="100" height="100" loading="lazy" style="border: 0 solid #fff;">
 </a>
 
 How do screen readers read this?
@@ -57,11 +58,11 @@ How do screen readers read this?
 
 All the information is present.
 
-There is an advantage to using the alt attribute instead of an aria-label solution. When the connection is slow, the alt text will already appear before the image loads, and it already informs all users about the name of the site and the link destination. It's quite robust.
+There is an advantage to using the alt attribute instead of an aria-label solution. When the connection is slow, the alt text will appear before the image loads, and it informs all users about the name of the site and the link destination. It's quite robust.
 
 ## Option 2: The accessible name in an aria-label on the link itself
 
-When the accessible name is provided by an aria-label on the `<a>` element, it overrides all content within the link, so the content of the image's alt attribute is not announced either. Do give the image itself a good alt text, especially if you often reuse the image on the website.
+When the accessible name is provided by an aria-label on the `<a>` element, it overrides all content within the link, so the content of the image's alt attribute is not announced either.
 
 In the code (simplified):
 ```html
@@ -101,7 +102,7 @@ How do screen readers read this?
 
 ## Discussion
 
-**Disclaimer**: This article is only about assigning the accessible name. Implementing it on a website involves more, such as displaying the focus style, the exact location, and assigning aria-current="page" or removing the link on the front page.
+**Disclaimer**: This article is only about assigning the accessible name. Implementing it on a website involves more, such as displaying the focus style, the exact location, and assigning `aria-current="page"` or removing the link on the front page.
 
 ### Do I need the word "logo"? 
 
@@ -136,11 +137,11 @@ Compare this with the notorious "Read more" link. A common pattern is to use the
 In our use case:
 
 - You see the name of the site and the logo; the visual position indicates the link destination.
-- ou hear the name of the site, the fact that it's a logo, and the link destination.
+- You hear the name of the site, the fact that it's a logo, and the link destination.
 
 All the visible text must be in the accessible name, but extra information, such as the meaning of the image and the link destination, can be added for context. That way, the purpose of the link is explained.
 
-### Does not adding the word "logo" fail for WCAG success criterion 2.5.3 Label in Name?
+### Does **not** adding the word "logo" fail for WCAG success criterion 2.5.3 Label in Name?
 
 It depends on who does the audit and where you live. In the EU and Switzerland, auditors require the description of the logo in the accessible name on the logo link in the header. In the US they may not. Unfortunately, auditing is not "hard science" and opinions differ globally. Ask the accessibility expert that will audit your site for their opinion.
 
