@@ -11,9 +11,9 @@ contributors:
 
 # Feedback on dynamic changes
 
-All users should get the same information, also information given in messages that are dynamically created, without a page reload. A message didn't exist until the moment it was needed, and its content depends on the situation at that moment.
+All users should get the same information. This includes information in messages that are dynamically created, without a page reload. These messages don't exist until the moment they're needed, and their content depends on the situation at that moment.
 
-If a message is dynamically generated and visible but doesn't receive keyboard focus, the notification should be announced for screen reader users to import them too.
+If a message is dynamically generated and visible but doesn't receive keyboard focus, the notification should be announced for screen reader users.
 
 Use [ARIA live-regions](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions) for this. Screenreaders announce changes within these regions. To work properly, the live-region must already be present in the DOM (the HTML processed by the browser) before you put anything in it. Often, the browser will only process changes in already-existing live-regions.
 
