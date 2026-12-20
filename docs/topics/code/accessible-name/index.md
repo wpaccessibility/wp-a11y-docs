@@ -31,7 +31,8 @@ For example, the accessible name of the button <code>&lt;button aria-label="Clos
 ## The accessibility tree shows the accessible name
 
 Next to the [DOM-tree](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction) a browser also generates an accessibility tree. Both are available in the inspector of every browser.
-Assistive technology, like a screen reader, gets the information it needs from that accessibility tree.
+
+The accessibility tree is a subset of the DOM stripped of layout-only characteristics. It exposes the user interface to operating system accessibility APIs and assistive technology. Assistive technology, like a screen reader, gets the information it needs from that accessibility tree.
 
 The way browsers show the accessibility tree differs:
 
