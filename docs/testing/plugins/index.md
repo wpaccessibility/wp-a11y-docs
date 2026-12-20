@@ -25,18 +25,11 @@ These are tools designed to provide front-end accessibility testing.
 These are tools built to offer in-editor or content-specific accessibility support.
 
 - [Accessibility Checker](https://wordpress.org/plugins/accessibility-checker/), an accessibility testing tool that runs directly in your WordPress site.
-- [Fix Alt Text](https://wordpress.org/plugins/fix-alt-text/), a tool that helps user find images with missing alternative text.
 - [WP Accessibility Tools & Missing Alt Text Finder](https://wordpress.org/plugins/tool-for-ada-section-508-and-seo/), a tool that provides accessibility testing and media analysis support.
 - [Block Accessibility Checks](https://wordpress.org/plugins/block-accessibility-checks/), a block editor based suite of accessibility testing tools.
+- [Plainly Accessible – Accessibility Checker](https://wordpress.org/plugins/plainly-accessible/), finds common accessibility problems in published page or posts.
 
 ## Criteria for inclusion on this page
-
-<div class="callout callout-info">
-<p>
-Do you want to add your plugin to this list?
-Please <a href="{{site.baseurl}}/docs/about/contact/">contact the Documentation Team</a> or open an <a href="https://github.com/wpaccessibility/wp-a11y-docs/issues">issue on GitHub</a> with your request.
-</p>
-</div>
 
 The plugin:
 
