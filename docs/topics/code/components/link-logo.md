@@ -16,7 +16,7 @@ How do you give a link on a logo in the header a good accessible name? There are
 
 <div class="callout callout-info">
 <p>
-<strong>Note:</strong> This topic was originally published on the HTMLHell Advent Calendar as: <a href="#dummy-lhttps://www.htmhell.dev/adventcalendar/2024/1/">A link on a logo in the header, what should the alt-text be?</a>, and has been updated and re-written for WordPress specifically.</p>
+<strong>Note:</strong> This topic was originally published on the HTMLHell Advent Calendar as: <a href="https://www.htmhell.dev/adventcalendar/2024/1/">A link on a logo in the header, what should the alt-text be?</a>, and has been updated and re-written for WordPress specifically.</p>
 </div>
 
 It's a common pattern to use a logo in the header as a link to the homepage. But what should the accessible name of the link be? "My WordPress plugin", "Homepage," or "Logo of my WordPress plugin"? Does it even matter?
