@@ -61,7 +61,9 @@ This CSS will bring focusable elements with `.screen-reader-text:focus` into vie
 }
 ```
 
-If you’re using the class ‘.screen-reader-text’ on any other focusable element (buttons, read more links, or form fields), then these focus styles will also apply. If this is the case, you may need to change the positioning rules, depending on the location of the focusable element.
+If you’re using the class `.screen-reader-text` on any other focusable element (buttons, read more links, or form fields), then these focus styles will also apply. If this is the case, you may need to change the positioning rules, depending on the location of the focusable element.
+
+However, while it's ok to use `.screen-reader-text` classes to hide a focusable item, it is visibility on focus must meet WCAG requirements. Read [Styling hover and focus]({{site.baseurl}}/docs/topics/design/focus-hover/) on how to do this.
 
 ### Explanation of some of these CSS properties
 
@@ -70,7 +72,7 @@ If you’re using the class ‘.screen-reader-text’ on any other focusable ele
 - `word-wrap: normal;` to avoid screen readers reading the text letter for letter, as the text is placed in a 1-pixel wide space. Many screen reader and browser combinations announce broken words as they would appear visually.
 - `clip` is deprecated and is being removed from WordPress core as of WordPress 6.8, `clip-path` now has support for this usage for modern browsers (source: [Can I use](https://caniuse.com/?search=clip-path)).
 
-**Beware**: `display: none;` and `visibility: hidden;` hide text from screen, but also for a screen reader, so they can’t be used to give extra information to screen reader users.
+**Beware**: `display: none;` and `visibility: hidden;` hide text from screen, but also for a screen reader, so they can’t be used to give extra information to screen reader users. Also avoid using `position: absolute; left: -9999px; top: -9999px;` that hides the skiplink from keyboard users.
 
 ## Practical examples
 
@@ -92,7 +94,7 @@ A caption of a table:
 </table>
 ```
 
-A heading to make the heading structure meaningful and understandable. This also prevents an overload of H2s in, for example, the footer and gives the heading structure more context:
+A heading to make the heading structure meaningful and understandable. This also prevents an overload of visible H2s in, for example, the footer and gives the heading structure more context:
 
 ```html
 <h2 class="screen-reader-text">Contact Information</h2>
@@ -121,7 +123,7 @@ echo __( 'Continue reading', 'textdomain' ) . ' ' . get_the_title() . '';
 
 <div class="callout callout-tip">
 <p>
-<strong>Do:</strong> make the word order flexible, translators can now change the word order.
+<strong>Do:</strong> make the word order flexible, so translators can change the word order.
 </p>
 </div>
 
