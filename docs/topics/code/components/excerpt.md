@@ -70,8 +70,8 @@ If you want to make a duplicate link only clickable by a mouse, there is a quick
 </div>
 
 The link text of the code construction below will be: 
-> "Quick wins to improve the accessibility of your website
-What to do first when you want to make your site more accessible? Start with the low-hanging fruit like sufficient color contrast of text against its background. Last updated: October 01, 2026." 
+> "Quick wins to improve the accessibility of your website Example of a paragraph of text with poor color contrast.
+What to do first when you want to make your site more accessible? Start with the low-hanging fruit like sufficient color contrast of text against its background. Last updated: October 22, 2026." 
 
 Instead of just:
 
@@ -79,15 +79,18 @@ Instead of just:
 
 ```html
 <!-- Don't copy, this is an inaccessible construction -->
-<a href="https://wpaccessibility.org/docs/start/quick-wins/">
-    <article class="your-card">
+
+<article class="your-card">
+    <a href="https://wpaccessibility.org/docs/start/quick-wins/">     
         <h2>
             Quick wins to improve the accessibility of your website
         </h2>
+        <img src="img-url" alt="Example of a paragraph of text with poor color contrast.">
         <p>What to do first when you want to make your site more accessible? Start with the low-hanging fruit like sufficient color contrast of text against its background.</p>
         <p>Last updated: October 22, 2026.</p>
-    </article>
-</a>
+    </a>
+</article>
+
 ```
 
 <div class="callout callout-tip">
@@ -130,36 +133,9 @@ Adding a link inside a heading is open to debate. But this way the page title wi
 
 #### Accessible clickable card
 
-One accessible way to make the whole card clickable by a mouse, using only one link is by using a CSS pseudo-element link overlay.
+One accessible way to make the whole card clickable by a mouse, using JS to add a click handler to elements in the card that will trigger the link. A click handler on the card's container element triggers the click method on the link inside it. This does not affect the keyboard user, who remains content with the original link. 
 
-```html
-<article class="teaser">
-    <h2>
-        Quick wins to improve the accessibility of your website
-    </h2>
-    <p>What to do first when you want to make your site more accessible? Start with the low-hanging fruit like sufficient color contrast of text against its background.</p>
-    <p>Last updated: October 01, 2026.</p>
-    <a class="teaser-link" href="https://example.com">
-        Read the full article <span class="screen-reader-text">about the title of the page you are linking to</span>
-    </a>
-</article>
-```
-
-```css
-.teaser {
-	position: relative;
-}
-.teaser-link:after {
-	content: '';
-	position: absolute;
-	top: 0;
-	right: 0;
-	bottom: 0;
-	left: 0;
-}
-```
-
-This simplified example is taken from and explained in [Pseudo-element link overlay](https://www.frontendbbq.com/articles/accessible-teaser) by Florian Schroiff. 
+Heydon Pickering explains how to do this in [The redundant click event](https://inclusive-components.design/cards/#theredundantclickevent) in his article about Cards on [Inclusive Components](https://inclusive-components.design/).
 
 ### The alternative text on the image
 
@@ -235,5 +211,6 @@ In Test for accessibility:
 {: .resource-h3}
 ### Other resources
 
+- [Inclusive Components: Cards](https://inclusive-components.design/cards/) by Heydon Pickering.
 - [How to Design and Implement Accessible Cards](https://www.youtube.com/watch?v=iIoHdxmC8eM), presentation by Tina Reis for the WordPress Accessibility Day.
 - [Screen Reader User Survey 2026](https://webaim.org/projects/screenreadersurvey11/) by WebAIM.
