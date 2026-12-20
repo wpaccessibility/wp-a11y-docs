@@ -574,7 +574,7 @@
 
 <p>Use <a href="https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions">ARIA live-regions</a> for this. Screenreaders announce changes within these regions. To work properly, the live-region must already be present in the DOM (the HTML processed by the browser) before you put anything in it. Often, the browser will only process changes in already-existing live-regions.</p>
 
-<p>WordPress uses the JavaScript function <a href="https://developer.wordpress.org/block-editor/reference-guides/packages/packages-a11y/#speak">wp.a11y.speak</a> to generate live-regions.</p>
+<p>WordPress uses the JavaScript function <a href="https://developer.wordpress.org/block-editor/reference-guides/packages/packages-a11y/#speak">wp.a11y.speak</a> to send messages to live regions that are generated for this purpose.</p>
 
 <h2 id="live-regions-with-rolealert-or-aria-liveassertive">Live-regions with role=”alert” or aria-live=”assertive”</h2>
 
@@ -590,6 +590,8 @@
   <li>You have 20 seconds remaining to submit the form.</li>
 </ul>
 
+<p><strong>Related</strong>: The <a href="https://www.w3.org/WAI/WCAG22/quickref/#enough-time">WCAG Guideline Enough Time</a> addresses timing and interruptions in forms and pages.</p>
+
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;div</span> <span class="na">role=</span><span class="s">"alert"</span><span class="nt">&gt;</span>
     Warning: You have 20 seconds remaining to submit the form.
 <span class="nt">&lt;/div&gt;</span>
@@ -604,7 +606,7 @@
 
 <h2 id="live-region-with-rolestatus-or-aria-livepolite">Live-region with role=”status” or aria-live=”polite”</h2>
 
-<p>A live-region with role=”status” provides the user with information that isn’t important enough to warrant an ‘alert’.</p>
+<p>A live-region with <code class="language-plaintext highlighter-rouge">role="status"</code> provides the user with information that isn’t time-sensitive enough to warrant an ‘alert’.</p>
 
 <p>Setting <code class="language-plaintext highlighter-rouge">role="status"</code> is equivalent to setting <code class="language-plaintext highlighter-rouge">aria-live="polite"</code> plus <code class="language-plaintext highlighter-rouge">aria-atomic="true"</code>.</p>
 
@@ -737,7 +739,6 @@ speak( 'The message you want to send to the ARIA live region', 'assertive' );
   <li><a href="https://tetralogical.com/blog/2024/05/01/why-are-my-live-regions-not-working/">Why are my live regions not working?</a> by Patrick H. Lauke.</li>
   <li><a href="https://adrianroselli.com/2026/01/live-region-support.html">Live Region Support</a> by Adrian Roselli.</li>
 </ul>
-
 
 
           
