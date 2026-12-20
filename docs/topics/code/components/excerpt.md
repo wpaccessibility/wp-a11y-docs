@@ -12,7 +12,7 @@ contributors:
 
 # Excerpts, cards, and teasers
 
-Common practice on websites is adding a component referring to another post or page in a block with:
+It is a common practice on websites to include a component that refers to another post or page in a block with:
 
 - The page- or post-title.
 - An image, like a thumbnail or a featured image.
@@ -29,16 +29,16 @@ For convenience, in this topic we will refer to them as a "card" pointing to a "
 
 There are a few things to keep in mind to make a card usable by everyone. They are further explained in examples later in this topic.
 
-- **Link text**: make sure the link texts are meaningful, do not wrap the whole card inside a link.
-- **Link target**: use only one link to the page, avoid duplicate links to the same target within the card.
-- **Image link**: If the image is a link, make sure the link has an appropriate link text.
+- **Link text**: make sure the link texts are meaningful, but do not wrap the whole card inside a link.
+- **Link target**: use only one link to the page, avoiding duplicate links to the same target within the card.
+- **Image link**: If the image is a link, make sure the link still has an appropriate link text.
 - **Image alternative text**: If the image isn't a link, make sure it has an appropriate alt text or is indicated as decorative.
 - **Headings**: if you use headings in a card, make sure the heading level fits the heading structure of the page.
 - **Order of the items**: make sure the order of the items makes sense if you read the card from the top down. 
 
 ### Meaningful link texts
 
-Link texts like “Read more…” or “Continue reading…” are meaningless, especially in a link list for screen reader users. Read more about what? It’s best to give context to links. Include the page title for your “read more” links so screen readers understand what’s being linked to and optionally hide this by using the CSS class [.screen-reader-text]({{site.baseurl}}/docs/topics/code/screen-reader-text).
+Link texts like “Read more…” or “Continue reading…” are meaningless, especially in a link list for screen reader users. Read more about what? It’s best to give context to links. If you use a "read more" link, include the page title so screen reader users understand what’s being linked to. You can optionally hide this using the CSS class [.screen-reader-text]({{site.baseurl}}/docs/topics/code/screen-reader-text).
 
 For example:
 
@@ -52,9 +52,9 @@ For example:
 
 Create a usable card for screen reader and keyboard users by offering only one relevant link per card.
 
-How many links per card will go to the same location? Do the page title, the image, and the "Continue reading" all link to the same destination? That will cause a great deal of link clutter on your page. Screen reader users can call a list of links to navigate a webpage, having three links to the same page for every card really adds up. Keyboard users will have three tab stops per card instead of one. [Duplicate and meaningless links]({{site.baseurl}}/docs/topics/content/links/link-text/) are annoying, time-consuming, and not user-friendly.
+How many links per card will go to the same location? Do the page title, the image, and the "Continue reading" all link to the same destination? That will cause a great deal of link clutter on your page. Screen reader users can call a list of links to navigate a webpage, and having three links to the same page for every card really adds up. Keyboard users will have three tab stops per card instead of one. [Duplicate and meaningless links]({{site.baseurl}}/docs/topics/content/links/link-text/) are annoying, time-consuming, and not user-friendly.
 
-If you want to make a duplicate link only clickable by a mouse, there is a quick and dirty workaround. Add both `aria-hidden="true"` `tabindex="-1"` to the links you want to hide from the screen reader and keyboard users. Although removing a visible link from the tab order could be confusing for keyboard users. Make sure one link to the page stays available for keyboard and screen reader.
+If you want to make a duplicate link only clickable by a mouse, there is a quick and dirty workaround. Add both `aria-hidden="true"` and `tabindex="-1"` to the links you want to hide from the screen reader and keyboard users. Although removing a visible link from the tab order could be confusing for keyboard users. Make sure one link to the page stays available for keyboard and screen reader.
 
 
 ```html
@@ -188,17 +188,17 @@ Find more information about alt texts in the topics [Alternative text for images
 
 ### Headings in cards
 
-If you use headings in a card, make sure the heading level fits the heading structure of the entire webpage. It may be necessary to give the content manager the possibility to change the heading level used in a card. The heading level can be dependent of how and where the card is used on a page. Read about semantic heading levels in: [Headings in the content]({{site.baseurl}}/docs/topics/content/headings/) and [Heading structure in theme development]({{site.baseurl}}/docs/topics/code/heading-structure/) in this documentation.
+If you use headings in a card, make sure the heading level fits the heading structure of the entire webpage. It may be necessary to give the content manager the possibility to change the heading level used in a card. The heading level can be dependent on how and where the card is used on a page. Read about semantic heading levels in: [Headings in the content]({{site.baseurl}}/docs/topics/content/headings/) and [Heading structure in theme development]({{site.baseurl}}/docs/topics/code/heading-structure/) in this documentation.
 
 ### Meaningful sequence of the card items
 
-Screen reader users read a page from to top down, and a populair way to navigate a web page is by using headings. Therefore, make sure all content that belongs to a heading is placed below the heading in the DOM. This is explained, including a CSS workaround, in the topic [Meaningful sequence]({{site.baseurl}}/docs/topics/code/meaningful-sequence/) and in the video below.
+Screen reader users read a page from to top down, and a popular way to navigate a web page is by using headings. Therefore, make sure all content that belongs to a heading is placed below the heading in the DOM. This is explained, including a CSS workaround, in the topic [Meaningful sequence]({{site.baseurl}}/docs/topics/code/meaningful-sequence/) and in the video below.
 
 <video data-able-player data-youtube-nocookie="true" data-youtube-id="Hn2GHgRLzjE" data-heading-level="0"></video>
 
 ## Cards in WordPress
 
-There are many blocks and patterns for card components within WordPress, created by WordPress core and by third parties. Please check the accessibility before you use them on your website. Now you know where to look out for.
+There are many blocks and patterns for card components within WordPress, created by WordPress core and by third parties. Please check their accessibility before you use them on your website. Now you know what to look out for!
 
 ## Resources
 
