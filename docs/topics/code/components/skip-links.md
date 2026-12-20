@@ -13,7 +13,7 @@ contributors:
 
 Navigation links, search forms, social media links, or other elements commonly appear on the page before the main content. 
 
-When [navigating using the keyboard]({{site.baseurl}}/docs/testing/keyboard), it can be frustrating to get to links or a form in the main content of a page because you need to tab through all these focusable elements on each page. 
+When [navigating using the keyboard]({{site.baseurl}}/docs/testing/keyboard), it can be frustrating to get to links or a form in the main content of a page if you need to tab through all these focusable elements on each page. 
 
 A skip link provides users (particularly keyboard users) with a means to skip all these elements and jump directly to the content.
 
@@ -35,7 +35,7 @@ But make sure the skip link is always the first focusable item on the page, then
 
 ### Skip link block themes
 
-Starting in WordPress 6.4, skip links are automatically added to the pages rendered in sites using block templates.
+Starting in WordPress 6.4, skip links are automatically added to sites using block themes, as long as the page template contains a `<main>` element.
 
 The skip link is added with the PHP function [get_the_block_template_html()](https://developer.wordpress.org/reference/functions/get_the_block_template_html/) in the Block template loader functions.
 
@@ -56,42 +56,7 @@ The `id="wp--skip-link--target"` to move the keyboard focus is added to `<main>`
 
 The CSS is added by [wp_enqueue_block_template_skip_link()](https://developer.wordpress.org/reference/functions/wp_enqueue_block_template_skip_link/).
 
-The generated CSS is:
-
-```css
-/*! This file is auto-generated */
-.skip-link.screen-reader-text {
-    border:0;
-    clip-path:inset(50%);
-    height:1px;
-    margin:-1px;
-    overflow:hidden;
-    padding:0;
-    position:absolute!important;
-    width:1px;
-    word-wrap:normal!important;
-    word-break:normal!important
-}
-
-.skip-link.screen-reader-text:focus {
-    background-color:#eee;
-    clip-path:none;
-    color:#444;
-    display:block;
-    font-size:1em;
-    height:auto;
-    left:5px;
-    line-height:normal;
-    padding:15px 23px 14px;
-    text-decoration:none;
-    top:5px;
-    width:auto;
-    z-index:100000
-}
-/*# sourceURL=/wp-includes/css/wp-block-template-skip-link.min.css */
-```
-
-Read more about the [.screen-reader-text class]({{site.baseurl}}/docs/topics/code/screen-reader-text/).
+This uses the standard WordPress [.screen-reader-text class]({{site.baseurl}}/docs/topics/code/screen-reader-text/) CSS styles.
 
 ### Skip link in classic themes
 
