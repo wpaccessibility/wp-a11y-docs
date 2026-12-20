@@ -1786,42 +1786,42 @@
   },"255": {
     "doc": "Landmarks",
     "title": "ARIA Landmarks",
-    "description": "Learn what ARIA landmarks are and how to use them.",
-    "content": "ARIA landmark roles provide a method for screen reader users to navigate structural regions of a site. By default, many HTML elements define ARIA landmark roles which identify these regions. All content should be inside these semantically meaningful elements, so the user does not miss content. ",
+    "description": "Learn what landmarks in HTML are and how to use them.",
+    "content": "Landmark roles in HTML help people screen readers user move around a website more easily. Some HTML elements act as landmarks, they mark important sections like headers, navigation bars (menus and breadcrumbs), main content, and footers so users can jump to them quickly. Note: This page gives you a brief introduction. For more in depth documentation please read ARIA: landmark role on MDN. You can also review the WordPress theme accessibility guidelines, as WordPress themes are required to use landmark roles. ",
     "url": "/docs/topics/code/landmarks/#aria-landmarks",
     "relUrl": "/docs/topics/code/landmarks/#aria-landmarks"
   },"256": {
     "doc": "Landmarks",
     "title": "Most common landmark elements",
-    "description": "Learn what ARIA landmarks are and how to use them.",
-    "content": "HTML sectioning elements | HTML5 element | Default landmark role | . | &lt;header&gt; | banner | . | &lt;nav&gt; | navigation | . | &lt;main&gt; | main | . | &lt;aside&gt; | complementary | . | &lt;footer&gt; | contentinfo | . More information can be found at the W3C ARIA Landmarks Example. You can also review the WordPress theme accessibility guidelines, as WordPress themes are required to use landmark roles in order to apply the accessibility-ready tag. ",
+    "description": "Learn what landmarks in HTML are and how to use them.",
+    "content": "HTML sectioning elements | HTML element | Default landmark role | Purpose | . | header | banner | Site-oriented content at the beginning of each page within a website. | . | nav | navigation | Groups (e.g. lists) of links for website or page content navigation. | . | main | main | The primary content of the page. | . | aside | complementary | Content, complementary to the main content but meaningful when separated from the main content. | . | footer | contentinfo | Common information at the bottom of each page within a website | . Note: &lt;header&gt; and &lt;footer&gt; are not exposed as landmarks when they are nested inside sectioning elements like &lt;article&gt; or landmark elements like &lt;main&gt;. ",
     "url": "/docs/topics/code/landmarks/#most-common-landmark-elements",
     "relUrl": "/docs/topics/code/landmarks/#most-common-landmark-elements"
   },"257": {
     "doc": "Landmarks",
-    "title": "Good example of HTML5 sectional elements",
-    "description": "Learn what ARIA landmarks are and how to use them.",
-    "content": "A basic example of a page structure can look like this: . &lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt; &lt;title&gt;Semantic HTML&lt;/title&gt; &lt;meta charset=\"utf-8\"&gt; &lt;/head&gt; &lt;body&gt; &lt;header&gt; &lt;img src=\"logo.png\" alt=\"We the people\"&gt; &lt;/header&gt; &lt;nav&gt; &lt;ul&gt; &lt;li&gt;&lt;a href=\"/home\"&gt;Home&lt;/a&gt;&lt;/li&gt; &lt;li&gt;&lt;a href=\"/about\"&gt;About&lt;/a&gt;&lt;/li&gt; &lt;li&gt;&lt;a href=\"/semantics\"&gt;Semantics&lt;/a&gt;&lt;/li&gt; &lt;/ul&gt; &lt;/nav&gt; &lt;main&gt; &lt;article&gt; &lt;h1&gt;Semantic HTML&lt;/h1&gt; &lt;p&gt;That wasn’t so hard.&lt;/p&gt; &lt;/article&gt; &lt;/main&gt; &lt;aside&gt; &lt;p&gt;Additional information.&lt;/p&gt; &lt;/aside&gt; &lt;footer&gt; &lt;p&gt;Information about the site.&lt;/p&gt; &lt;/footer&gt; &lt;/body&gt; &lt;/html&gt; . Using this markup, screen reader users can navigate using mapped ARIA landmark roles. For example, in VoiceOver the landmark list will look like this: . Note that the contentinfo role is missing. This is because of a VoiceOver bug. Life isn’t perfect. You can add this role manually: &lt;footer role=\"contentinfo\"&gt;. ",
-    "url": "/docs/topics/code/landmarks/#good-example-of-html5-sectional-elements",
-    "relUrl": "/docs/topics/code/landmarks/#good-example-of-html5-sectional-elements"
+    "title": "Good example of HTML landmarks",
+    "description": "Learn what landmarks in HTML are and how to use them.",
+    "content": "A basic example of a page structure can look like this: . &lt;!DOCTYPE html&gt; &lt;html lang=\"en\"&gt; &lt;head&gt; &lt;title&gt;Semantic HTML&lt;/title&gt; &lt;meta charset=\"utf-8\"&gt; &lt;/head&gt; &lt;body&gt; &lt;header&gt; &lt;img src=\"/assets/images/logo.png\" alt=\"WP Accessibility logo\"&gt; &lt;/header&gt; &lt;nav&gt; &lt;ul&gt; &lt;li&gt;&lt;a href=\"/home\"&gt;Home&lt;/a&gt;&lt;/li&gt; &lt;li&gt;&lt;a href=\"/about\"&gt;About&lt;/a&gt;&lt;/li&gt; &lt;li&gt;&lt;a href=\"/semantics\"&gt;Semantics&lt;/a&gt;&lt;/li&gt; &lt;/ul&gt; &lt;/nav&gt; &lt;main&gt; &lt;article&gt; &lt;h1&gt;Semantic HTML&lt;/h1&gt; &lt;p&gt;That wasn’t so hard.&lt;/p&gt; &lt;/article&gt; &lt;/main&gt; &lt;aside&gt; &lt;p&gt;Additional information.&lt;/p&gt; &lt;/aside&gt; &lt;footer&gt; &lt;p&gt;Information about the site.&lt;/p&gt; &lt;/footer&gt; &lt;/body&gt; &lt;/html&gt; . In VoiceOver the landmark list will look like this: . ",
+    "url": "/docs/topics/code/landmarks/#good-example-of-html-landmarks",
+    "relUrl": "/docs/topics/code/landmarks/#good-example-of-html-landmarks"
   },"258": {
     "doc": "Landmarks",
-    "title": "Notes",
-    "description": "Learn what ARIA landmarks are and how to use them.",
-    "content": "If the same role appears on more than one element on a page, there should be an aria-label attribute on each of those elements. This will distinguish different landmarks. Navigation is the most common example: . &lt;nav aria-label=\"Top\"&gt; &lt;nav aria-label=\"Bottom\"&gt; . With those aria-label attributes, screen readers will announce Top navigation and Bottom navigation, rather than navigation and navigation. Note that the word navigation is already announced by assistive technologies. Therefore, avoid using landmark names like “navigation” in your aria-label content. &lt;header&gt; and &lt;footer&gt; elements can also be inside other elements like &lt;article&gt;. But only elements which are direct descendants of the &lt;body&gt; tag will be exposed as header, footer, banner and ContentInfo landmarks respectively. ",
-    "url": "/docs/topics/code/landmarks/#notes",
-    "relUrl": "/docs/topics/code/landmarks/#notes"
+    "title": "Name multiple of the same landmarks",
+    "description": "Learn what landmarks in HTML are and how to use them.",
+    "content": "If the same role appears on more than one element on a page, add an aria-label attribute on each of those elements to tell them apart. For example in the case of two navigation landmarks: . [...] &lt;nav aria-label=\"Main\"&gt; [...] &lt;footer&gt; &lt;nav aria-label=\"Footer\"&gt; &lt;/footer&gt; [...] . With those aria-label attributes, screen readers will announce Main navigation and Footer navigation, rather than navigation and navigation. Note that the word navigation is already announced by assistive technologies for &lt;nav&gt;. Therefore, avoid including words like “navigation” in your aria-label content. Other examples: . | breadcrumbs: &lt;nav aria-label=\"Breadcrumbs\"&gt;. | pagination: &lt;nav aria-label=\"Pagination\"&gt;. | a sidebar with the latest news &lt;aside aria-label=\"Latest news\"&gt;. | . Make sure the aria-labels are translatable if you use them in a WordPress theme. &lt;nav aria-label=\"&lt;?php esc_attr_e( 'Post navigation', 'twentytwentyfive' ); ?&gt;\" . In VoiceOver the landmark with the added aria-labels list will look like this: . Note about themes: Preferably, all content should be inside these semantically meaningful elements, so the user does not miss content when navigating by landmarks. Some themes place the skip link at the top of a page, above the headerheader, not wrapped inside a landmark. This is not a WCAG violation, but considered against best practice. ",
+    "url": "/docs/topics/code/landmarks/#name-multiple-of-the-same-landmarks",
+    "relUrl": "/docs/topics/code/landmarks/#name-multiple-of-the-same-landmarks"
   },"259": {
     "doc": "Landmarks",
     "title": "Resources",
-    "description": "Learn what ARIA landmarks are and how to use them.",
-    "content": "WCAG Success Criteria for meaningful landmarks . Providing meaningful landmark roles and names is necessary to meet the WCAG success criteria: . | 1.3.1 Info and Relationships (Level A). | 1.3.6 Identify Purpose (Level AAA). | . Related pages in this documentation . | The accessible name in Standards and best practice, Frontend code. | Meaningful landmark roles and names in the Theme guidelines for the WordPress accessibility-ready program. | . Other resources . | W3C ARIA landmark example page by the W3C. | Tutorial of page regions by the W3C | . Note on the W3C techniques below: while the guidance regarding why and how to use these examples is good, some of the code examples pre-date wide availability of native roles for HTML5 elements. It is preferred to use the HTML elements directly for landmarks, not the role attributes. | Technique: Grouping related links using the nav element by the W3C. | Technique: Using ARIA landmarks to identify regions of a page by the W3C. | . ",
+    "description": "Learn what landmarks in HTML are and how to use them.",
+    "content": "WCAG Success Criteria for meaningful landmarks . Providing meaningful landmark roles and names is necessary to meet the WCAG success criteria: . | 1.3.1 Info and Relationships (Level A). | 1.3.6 Identify Purpose (Level AAA). | 2.4.1 Bypass Blocks (Level A). | . Related pages in this documentation . | The accessible name in Standards and best practice, Frontend code. | Skip links in Standards and best practice, Frontend code, Components. | Meaningful landmark roles and names in the Theme guidelines for the WordPress accessibility-ready program. | . Other resources . | ARIA: landmark role, by the MDN. | W3C ARIA landmark example page, by the W3C. | Tutorial of page regions, by the W3C | . ",
     "url": "/docs/topics/code/landmarks/#resources",
     "relUrl": "/docs/topics/code/landmarks/#resources"
   },"260": {
     "doc": "Landmarks",
     "title": "Landmarks",
-    "description": "Learn what ARIA landmarks are and how to use them.",
+    "description": "Learn what landmarks in HTML are and how to use them.",
     "content": " ",
     "url": "/docs/topics/code/landmarks/",
     "relUrl": "/docs/topics/code/landmarks/"
