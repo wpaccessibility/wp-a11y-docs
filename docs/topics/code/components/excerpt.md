@@ -172,6 +172,8 @@ Screen reader users read a page from to top down, and a popular way to navigate 
 
 <video data-able-player data-youtube-nocookie="true" data-youtube-id="Hn2GHgRLzjE" data-heading-level="0"></video>
 
+Placing the heading first in the HTML, but moving the image above it using [CSS Flexbox order](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Ordering_items) is a legitimate strategy as long as no more than one of the moved items is focusable, as focus will still move in the visible content order.
+
 ## Cards in WordPress
 
 There are many blocks and patterns for card components within WordPress, created by WordPress core and by third parties. Please check their accessibility before you use them on your website. Now you know what to look out for!
