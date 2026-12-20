@@ -56,6 +56,8 @@ This page gives you a brief introduction. For more in depth documentation please
     </tr>
 </table>
 
+**Note**: `<header>` and `<footer>` are not exposed as landmarks when they are nested inside sectioning elements like `<article>` or landmark elements like `<main>`. 
+
 ## Good example of HTML landmarks
 
 A basic example of a page structure can look like this:
@@ -105,7 +107,7 @@ In VoiceOver the landmark list will look like this:
 
 ## Name multiple of the same landmarks
 
-If the same role appears on more than one element on a page, add an aria-label attribute on each of those elements to tell them apart. For example in the case of two navigation landmarks:
+If the same role appears on more than one element on a page, add an `aria-label` attribute on each of those elements to tell them apart. For example in the case of two navigation landmarks:
 
 ```html
     [...]
@@ -117,7 +119,7 @@ If the same role appears on more than one element on a page, add an aria-label a
     [...]
 ```
 
-With those aria-label attributes, screen readers will announce **Main navigation** and **Footer navigation**, rather than **navigation** and **navigation**. Note that the word navigation is already announced by assistive technologies for `<nav>`. Therefore, avoid adding landmark names like “navigation” in your aria-label content.
+With those aria-label attributes, screen readers will announce **Main navigation** and **Footer navigation**, rather than **navigation** and **navigation**. Note that the word navigation is already announced by assistive technologies for `<nav>`. Therefore, avoid including words like “navigation” in your aria-label content.
 
 Other examples:
 
@@ -134,11 +136,9 @@ In VoiceOver the landmark with the added aria-labels list will look like this:
 
 ![Multiple nav landmarks with different aria-labels for navigation in the VoiceOver web rotor.]({{site.baseurl}}/assets/images/aria-landmarks-with-aria-label.png)
 
-`<header>` and `<footer>` elements can also be inside other elements like `<article>`. But only elements which are direct descendants of the `<body>` tag will be exposed as `header`, `footer`, `banner` and `contentinfo` landmarks respectively.
-
 <div class="callout callout-tip">
 <p>
-<strong>Note about themes:</strong> Preferably, all content should be inside these semantically meaningful elements, so the user does not miss content when navigating by landmarks. Some themes place the <a href="{{site.baseurl}}/docs/topics/code/components/skip-links/">skip link</a> above the header landmark. This is <strong>not</strong> a WCAG violation, but considered against best practice.
+<strong>Note about themes:</strong> Preferably, all content should be inside these semantically meaningful elements, so the user does not miss content when navigating by landmarks. Some themes place the <a href="{{site.baseurl}}/docs/topics/code/components/skip-links/">skip link</a> at the top of a page, above the <code>header</code>header, not wrapped inside a landmark. This is <strong>not</strong> a WCAG violation, but considered against best practice. 
 </p>
 </div>
 
