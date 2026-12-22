@@ -28,6 +28,7 @@ These are tools built to offer in-editor or content-specific accessibility suppo
 - [WP Accessibility Tools & Missing Alt Text Finder](https://wordpress.org/plugins/tool-for-ada-section-508-and-seo/), a tool that provides accessibility testing and media analysis support.
 - [Block Accessibility Checks](https://wordpress.org/plugins/block-accessibility-checks/), a block editor based suite of accessibility testing tools.
 - [Plainly Accessible – Accessibility Checker](https://wordpress.org/plugins/plainly-accessible/), finds common accessibility problems in published page or posts.
+- [BEARS – Block Editor Accessibility Repair System](https://wordpress.org/plugins/bears-accessibility/), checks content in the block editor and helps authors repair the issues in the content itself. 
 
 ## Criteria for inclusion on this page
 
