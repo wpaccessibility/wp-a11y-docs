@@ -1,0 +1,52 @@
+{%- for node in include.pages -%}
+    {% unless node.url contains "/blog/page" or node.url contains "/about/" or node.url contains "wp-a11y" %}
+        {%- if include.all == true or node.nav_exclude != true -%}
+            {%- if node.path == "index.md" -%}
+    "index": {
+        "title": "WordPress accessibility documentation",
+        "slug": "accessibility-handbook",
+        "markdown_source": "https://github.com/wpaccessibility/wp-a11y-docs/blob/main/index.md",
+        "parent": null,
+        "order": -1
+    },
+            {%- else -%}
+                {%- include components/nav/children-sitemap.html node=node ancestors=include.ancestors all=include.all -%}
+
+                {%  assign order = node.nav_order %}
+
+                {%- if include.ancestors.size < 1 -%}
+                    {%- assign parent = null -%}
+                    {%- if  node.title == "Disclaimer"-%}
+                        {%  assign order = 5 %}
+                    {%- else -%}
+                        {%  assign order = order | minus: 1 %}
+                    {% endif %}
+
+                {%- else -%}
+                    {%- assign parent = null -%}
+                    {%- assign path = node.url -%}
+                    {%- assign parts = path | split: "/" -%}
+                    {%- assign cleaned = parts | join: "/" | split: "/" -%}
+                    {%- assign idx = cleaned.size | minus: 2 -%}
+                    {%- assign parent = cleaned[idx] -%}
+
+                {% endif %}
+
+    {{ node.path | remove: "index.md" | remove: "docs" | remove: ".md" |  append: "/" | replace: "//", "/" | jsonify }}: {
+        "title": {{ node.title | jsonify }},
+        "slug": {{ node.url | split: "/" | last | split: "." | first | jsonify }},
+        "markdown_source": "https://github.com/wpaccessibility/wp-a11y-docs/blob/main/{{ node.path }}",
+        "parent": {{ parent | jsonify }},
+        "order": {{ order | jsonify }}
+    }{% unless node.title == "Disclaimer" %},{% endunless %}
+                {%- if nav_children.size >= 1 -%}
+                    {%- if node.child_nav_order == 'desc' or node.child_nav_order == 'reversed' -%}
+                        {%- assign nav_children = nav_children | reverse -%}
+                    {%- endif -%}
+                    {%- assign nav_ancestors = include.ancestors | push: node.title -%}
+                    {%- include components/sync-handbook/json-manifest.liquid pages=nav_children ancestors=nav_ancestors all=include.all -%}
+                {%- endif -%}
+            {%- endif -%}
+        {%- endif -%}
+    {% endunless %}
+{%- endfor -%}
