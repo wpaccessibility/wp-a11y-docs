@@ -4,7 +4,7 @@ layout: default
 parent: Accessibility-ready program
 meta_data: false
 description: Learn about the accessibility-ready guidelines on WordPress.org.
-nav_order: 1
+nav_order: 2
 contributors:
   - Amber Hinds
   - Joe Dolson

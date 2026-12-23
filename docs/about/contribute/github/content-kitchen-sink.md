@@ -1,7 +1,7 @@
 ---
 title: Content kitchen sink
 parent: Technical documentation
-nav_order: 4
+nav_order: 3
 has_video: true
 description: Options and code available for creating content in this documentation.
 ---

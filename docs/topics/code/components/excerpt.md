@@ -3,7 +3,7 @@ title: Excerpts, cards, and teasers
 layout: default
 parent: Components
 description: How to set up an accessible post excerpt, card or tile.
-nav_order: 3
+nav_order: 2
 has_video: true
 contributors:
   - Rian Rietveld

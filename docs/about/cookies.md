@@ -3,7 +3,7 @@ title: Cookie Statement
 description: wpaccessibility.org does not use cookies.
 layout: default
 parent: About this documentation
-nav_order: 7
+nav_order: 11
 ---
 
 # Cookie Statement

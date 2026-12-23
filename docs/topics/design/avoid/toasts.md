@@ -3,7 +3,7 @@ title: Disappearing toast notifications
 layout: default
 parent: Patterns to avoid
 description: In order to understand the message on a toast notification, the user must discover the message appears on the screen and have enough time to read it. This may not work for all users.
-nav_order: 3
+nav_order: 2
 contributors:
   - Rian Rietveld
   - Joe Dolson

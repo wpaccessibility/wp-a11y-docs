@@ -3,7 +3,7 @@ title: Heading structure
 layout: default
 parent: Frontend code
 description: How to use headings in theme development in an accessible way.
-nav_order: 3
+nav_order: 4
 ---
 
 # Heading structure in theme development

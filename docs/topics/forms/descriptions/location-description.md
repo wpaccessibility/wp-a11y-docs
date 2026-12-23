@@ -3,7 +3,7 @@ title: Description location
 layout: default
 parent: Input and description
 description: Place descriptions in a consistent location, preferably between the label and the text form field.
-nav_order: 4
+nav_order: 3
 ---
 
 # Place descriptions between label and form field

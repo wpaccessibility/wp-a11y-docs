@@ -3,7 +3,7 @@ title: Accessibility statement
 layout: default
 parent: About this documentation
 description: Accessibility statement of the website wpaccessibility.org.
-nav_order: 6
+nav_order: 10
 ---
 
 # Accessibility statement

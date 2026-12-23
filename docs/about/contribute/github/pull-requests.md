@@ -3,7 +3,7 @@ title: Pull requests
 layout: default
 parent: Technical documentation
 description: Learn how to make a pull request to contribute to this documentation.
-nav_order: 3
+nav_order: 2
 ---
 
 # GitHub pull requests for the documentation

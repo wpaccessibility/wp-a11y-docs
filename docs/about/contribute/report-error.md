@@ -3,7 +3,7 @@ title: Report an error
 layout: default
 parent: How to contribute
 description: How to report an error or bug in the website or documentation
-nav_order: 4
+nav_order: 3
 ---
 
 # Report an error

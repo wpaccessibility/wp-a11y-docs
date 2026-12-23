@@ -3,7 +3,7 @@ title: Reading guide
 layout: default
 parent: Start with accessibility
 description: Find documentation for your work role, work field and expertise.
-nav_order: 2
+nav_order: 1
 ---
 
 # Reading guide

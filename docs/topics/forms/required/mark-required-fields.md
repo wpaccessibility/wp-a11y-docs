@@ -2,7 +2,7 @@
 title: Mark required form fields
 layout: default
 parent: Required fields
-nav_order: 2
+nav_order: 1
 description: Clearly indicate to the user if a form field is required.
 ---
 

@@ -3,7 +3,7 @@ title: Feedback on dynamic changes
 layout: default
 parent: Frontend code
 description: How and when to announce dynamically generated notifications and changes for screenreader users in WordPress.
-nav_order: 7
+nav_order: 11
 contributors:
   - Rian Rietveld
   - Joe Dolson

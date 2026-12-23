@@ -3,7 +3,7 @@ title: Pattern libraries
 layout: default
 parent: Frontend code
 description: Libraries with accessible patterns for web components.
-nav_order: 4
+nav_order: 5
 ---
 
 # Libraries with accessible patterns for web components.

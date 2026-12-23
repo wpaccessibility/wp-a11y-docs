@@ -3,7 +3,7 @@ title: Meaningful sequence
 layout: default
 parent: Frontend code
 description: A screen reader user hears page content in the DOM order, which should correspond to what a sighted visitor sees on screen. Ensure everyone understands which information belongs to which section regardless of how they use the page.
-nav_order: 5
+nav_order: 9
 has_video: true
 date_created: October 09, 2026
 contributors:

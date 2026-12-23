@@ -3,7 +3,7 @@ title: Review documentation
 layout: default
 parent: How to contribute
 description: Learn how to review existing or new documentation in multiple ways.
-nav_order: 5
+nav_order: 4
 ---
 
 # Review documentation

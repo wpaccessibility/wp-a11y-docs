@@ -4,7 +4,7 @@ layout: default
 parent: Frontend code
 description: How to create data tables in front-end development.
 has_video: true
-nav_order: 5
+nav_order: 8
 contributors:
   - Rian Rietveld
   - Joe Dolson

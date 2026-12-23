@@ -4,7 +4,7 @@ layout: default
 parent: Accessibility-ready program
 meta_data: false
 description: How to set up an accessibility test for the accessibility-ready program on WordPress.org.
-nav_order: 2
+nav_order: 3
 contributors:
   - Amber Hinds
   - Joe Dolson

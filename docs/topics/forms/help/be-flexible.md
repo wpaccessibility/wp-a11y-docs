@@ -2,7 +2,7 @@
 title: Be flexible
 layout: default
 parent: Provide help
-nav_order: 3
+nav_order: 4
 description: Be flexible in accepting the data a user fills out in a field.
 ---
 
