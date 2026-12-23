@@ -3,7 +3,7 @@ title: Fonts
 layout: default
 parent: Design & user experience
 description: Visitors should be able to read and also adjust the text appearance without the use of assistive technology. Learn what is important to offer readable and resizable fonts.
-nav_order: 2
+nav_order: 1
 contributors:
   - Joe Dolson
   - Rian Rietveld

@@ -2,7 +2,7 @@
 title: Write documentation
 layout: default
 parent: How to contribute
-nav_order: 7
+nav_order: 6
 description: How to write new content for this documentation.
 ---
 

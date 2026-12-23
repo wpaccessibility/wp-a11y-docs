@@ -2,7 +2,7 @@
 title: Fieldset legend
 layout: default
 parent: Group form fields
-nav_order: 2
+nav_order: 1
 description: A legend serves as the name of grouped form fields in a fieldset.
 ---
 

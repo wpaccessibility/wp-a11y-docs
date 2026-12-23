@@ -3,7 +3,7 @@ title: Alt text images
 layout: default
 parent: Images
 description: How to add alternative text for images, SVGs and icons in development.
-nav_order: 2
+nav_order: 1
 contributors:
   - Rian Rietveld
   - Joe Dolson

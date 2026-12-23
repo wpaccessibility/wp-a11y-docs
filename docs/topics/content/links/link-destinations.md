@@ -3,7 +3,7 @@ title: Link destinations
 layout: default
 parent: Links
 description: Always tell a visitor what to expect when selecting a link.
-nav_order: 4
+nav_order: 3
 contributors:
   - Joe Dolson
   - Rian Rietveld

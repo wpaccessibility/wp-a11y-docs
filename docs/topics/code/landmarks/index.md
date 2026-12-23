@@ -3,7 +3,7 @@ title: Landmarks
 layout: default
 parent: Frontend code
 description: Learn what landmarks in HTML are and how to use them.
-nav_order: 4
+nav_order: 6
 contributors:
   - Rian Rietveld
   - Joe Dolson

@@ -2,7 +2,7 @@
 title: Disclaimer
 description: This documentation is intended to help the WordPress community understand and implement accessible practices. It is not a replacement for the official Web Content Accessibility Guidelines.
 layout: default
-nav_order: 7
+nav_order: 8
 ---
 
 # Disclaimer

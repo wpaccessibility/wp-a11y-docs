@@ -1,7 +1,7 @@
 ---
 title: About this documentation
 layout: default
-nav_order: 6
+nav_order: 7
 description: wpaccessibility.org is a documentation website about web accessibility, for the WordPress community and beyond.
 meta_data: false
 ---

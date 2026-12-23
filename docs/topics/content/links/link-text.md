@@ -3,7 +3,7 @@ title: Meaningful link text
 layout: default
 parent: Links
 description: A link text should describe the resource that it links to.
-nav_order: 2
+nav_order: 1
 contributors:
   - Joe Dolson
   - Rian Rietveld

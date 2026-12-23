@@ -3,7 +3,7 @@ title: Skip links
 layout: default
 parent: Components
 description: How to set up an accessible skip link.
-nav_order: 2
+nav_order: 1
 contributors:
   - Joe Dolson
   - Rian Rietveld

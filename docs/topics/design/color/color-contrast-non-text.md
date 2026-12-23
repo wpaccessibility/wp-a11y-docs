@@ -3,7 +3,7 @@ title: Color contrast of non-text
 layout: default
 parent: Color
 description: Ensure sufficient color contrast between the background color and the color of components that carry important visual information.
-nav_order: 3
+nav_order: 2
 contributors:
   - Rian Rietveld
   - Joe Dolson

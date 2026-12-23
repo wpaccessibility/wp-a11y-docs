@@ -3,7 +3,7 @@ title: Standards and best practice
 layout: default
 description: Accessibility guidelines and best practices for everyone working on websites, themes or plugins.
 meta_data: false
-nav_order: 3
+nav_order: 4
 ---
 
 # Accessibility standards and best practice

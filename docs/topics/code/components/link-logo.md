@@ -4,7 +4,7 @@ layout: default
 parent: Components
 description: How do you give a link on a logo in the header an informative accessible name? 
 has_video: true
-nav_order: 4
+nav_order: 3
 contributors:
   - Rian Rietveld
   - Joe Dolson

@@ -2,7 +2,7 @@
 title: Fieldset description
 layout: default
 parent: Group form fields
-nav_order: 3
+nav_order: 2
 description: Connect the description of a fieldset to the fieldset element
 ---
 

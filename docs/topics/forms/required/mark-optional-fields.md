@@ -2,7 +2,7 @@
 title: Mark optional form fields
 layout: default
 parent: Required fields
-nav_order: 3
+nav_order: 2
 description: Clearly indicate to the user if a form field is optional.
 ---
 

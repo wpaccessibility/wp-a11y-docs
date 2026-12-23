@@ -3,7 +3,7 @@ title: The dialog modal
 layout: default
 parent: Components
 description: How to set up an accessible dialog modal.
-nav_order: 5
+nav_order: 4
 ---
 
 # The dialog modal

@@ -3,7 +3,7 @@ title: Image animation
 layout: default
 parent: Images
 description: Learn what is important for animation in images.
-nav_order: 5
+nav_order: 2
 contributors:
   - Rian Rietveld
   - Joe Dolson

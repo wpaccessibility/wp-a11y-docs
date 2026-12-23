@@ -2,7 +2,7 @@
 title: Must not recommend inaccessible plugins
 layout: default
 parent: Theme accessibility-ready guidelines
-nav_order: 17
+nav_order: 18
 description: Accessibility-ready themes must not recommend inaccessible plugins.
 contributors:
   - Amber Hinds

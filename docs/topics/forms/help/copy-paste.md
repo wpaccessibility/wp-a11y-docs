@@ -2,7 +2,7 @@
 title: Allow copy/paste
 layout: default
 parent: Provide help
-nav_order: 2
+nav_order: 1
 description: Copying and pasting is a much easier and safer way for users to enter secure data.
 ---
 

@@ -2,7 +2,7 @@
 title: Review, modify, undo
 layout: default
 parent: Provide help
-nav_order: 3
+nav_order: 5
 description: Make sure users can review legal, financial, or personal information and correct it if needed.
 ---
 

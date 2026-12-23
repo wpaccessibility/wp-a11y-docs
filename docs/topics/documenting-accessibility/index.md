@@ -4,7 +4,7 @@ layout: default
 parent: Standards and best practice
 meta_data: false
 description: Recommended ways for documenting accessibility in WordPress themes and plugins.
-nav_order: 7
+nav_order: 5
 ---
 
 # Documenting accessibility

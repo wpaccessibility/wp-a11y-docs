@@ -2,7 +2,7 @@
 title: Indicate required fields for screen readers
 layout: default
 parent: Required fields
-nav_order: 4
+nav_order: 3
 description: Screen readers announce form fields as required if they have the HTML attributes aria-required or required on the form field.
 ---
 

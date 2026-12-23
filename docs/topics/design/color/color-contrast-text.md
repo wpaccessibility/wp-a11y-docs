@@ -3,7 +3,7 @@ title: Color contrast of text
 layout: default
 parent: Color
 description: Sufficient contrast between text and its background ensures that content is easier to read. Learn about color contrast and how to comply to accessibility guidelines.
-nav_order: 2
+nav_order: 1
 contributors:
   - Rian Rietveld
   - Joe Dolson

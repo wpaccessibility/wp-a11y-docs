@@ -3,7 +3,7 @@ title: Legislation
 layout: default
 parent: Standards and best practice
 description: Information about accessibility legislation, including the Americans with Disabilities Act, Section 508, the European Accessibility Act, the EU Web Accessibility Directive, and EN 301 549.
-nav_order: 8
+nav_order: 6
 contributors:
   - Annelies Verhelst
   - Bet Hannon

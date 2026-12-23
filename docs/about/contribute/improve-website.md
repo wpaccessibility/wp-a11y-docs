@@ -3,7 +3,7 @@ title: Improve this website
 layout: default
 parent: How to contribute
 description: Help to improve the website wpaccessibility.org.
-nav_order: 3
+nav_order: 2
 ---
 
 # Improve the website wpaccessibility.org
