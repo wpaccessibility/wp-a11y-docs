@@ -2379,96 +2379,96 @@
     "url": "/docs/topics/content/readability/#resources",
     "relUrl": "/docs/topics/content/readability/#resources"
   },"340": {
+    "doc": "Digital documents",
+    "title": "Digital documents",
+    "description": "Similar accessibility rules apply to both digital documents and web pages.  When you add a digital document as a download to your content, users must be able to access and read it.",
+    "content": "“Digital documents” refers to all digital documents that are not rendered as web pages. When you add a digital document as a download to your content, users must be able to access and read it. Note: This website is primarily about web accessibility. In this page we briefly explain what is important for PDFs (Portable Document Format) and point you to resources specialized in accessibility for digital documents. All WCAG success criteria for web content also apply for digital documents if they are included in a website that needs to comply to WCAG. Additionally, for digital documents, the W3C publishes the WCAG2ICT: Guidance on Applying WCAG 2 to Non-Web Information and Communications Technologies. The best advice is to avoid publishing important information only in digital downloads. A webpage is much easier to make accessible than a PDF. If you must, aim for the best of both worlds: publish the information on the website and also provide the PDF as a download. Then the user has a choice. ",
+    "url": "/docs/topics/content/documents/",
+    "relUrl": "/docs/topics/content/documents/"
+  },"341": {
+    "doc": "Digital documents",
+    "title": "Accessible PDFs in short",
+    "description": "Similar accessibility rules apply to both digital documents and web pages.  When you add a digital document as a download to your content, users must be able to access and read it.",
+    "content": "PDFs (Portable Document Format) are often referred to as tagged PDFs. Similar accessibility rules apply for PDFs as for HTML documents: . | headings structure. | appropriate link texts. | color contrast. | alternative text for images. | . What is a tagged PDF? . PDF tags are the semantic content marks and indicate the logical document structure and reading order. They are similar to HTML tags but are not identical. In a source document created using common platforms like Microsoft Word or Adobe InDesign, you are able to set the tag structure. If you use document styles to set headings, rather than changing the font and sizes manually, then PDF tags will be set in the resulting document. General content will be inside &lt;p&gt; tags. It is also important to format your lists and tables correctly to get the best results while exporting your PDF. Export as accessible PDF . The list of software which is able to export a PDF is quite long. In the export settings of your software, you should watch for an option which is called Tagged PDF or similar. | Create accessible PDFs by Microsoft. | Create and verify PDF accessibility (Acrobat Pro) by Adobe for Acrobat Pro. | . Note: Google Docs doesn’t support the export of a tagged and accessible PDF natively; they will require the help of a plugin. ",
+    "url": "/docs/topics/content/documents/#accessible-pdfs-in-short",
+    "relUrl": "/docs/topics/content/documents/#accessible-pdfs-in-short"
+  },"342": {
+    "doc": "Digital documents",
+    "title": "Resources",
+    "description": "Similar accessibility rules apply to both digital documents and web pages.  When you add a digital document as a download to your content, users must be able to access and read it.",
+    "content": "WCAG Success Criteria for digital documents . | WCAG success criteria for web content. | Guidance on Applying WCAG 2 to Non-Web Information and Communications Technologies. | . Other resources . | PDF Accessibility on WebAIM. | PDF/UA in a Nutshell by the PDF association. | Techniques for Accessible PDF by the PDF Association. | Create accessible PDFs by Microsoft. | PDF Accessibility Overview by Adobe. | Create and verify PDF accessibility by Adobe for Acrobat Pro. | Tagged PDF by Tagged PDF. | . ",
+    "url": "/docs/topics/content/documents/#resources",
+    "relUrl": "/docs/topics/content/documents/#resources"
+  },"343": {
     "doc": "Headings",
     "title": "Headings in the content",
     "description": "A heading should simply and concisely describe the content that follows.",
     "content": " ",
     "url": "/docs/topics/content/headings/#headings-in-the-content",
     "relUrl": "/docs/topics/content/headings/#headings-in-the-content"
-  },"341": {
+  },"344": {
     "doc": "Headings",
     "title": "What are headings?",
     "description": "A heading should simply and concisely describe the content that follows.",
     "content": "Headings are the framework of your content. A good heading should simply and concisely describe the content that follows. There should not be text before the heading that is part of what that heading describes, and there must be content following the heading. The heading level is important. The H1 (heading level 1) is reserved for the post or page title. In most themes that is the title you give a page or post. Use other heading levels from h2 to h6 to divide your content into meaningful sections, like the index of a book. Choose heading levels by their meaning, not by their visible size. This way, artificial intelligence (AI) agents, search engines and screen readers understand the structure and meaning of the content better. How to implement headings in development is addressed in the “Frontend code” section Heading structure in theme development. Best practices for headings summarized . | The H1 (heading level 1) is reserved for the post or page title. | Use the other headings to divide content into scannable blocks. | Use headings to describe the content below. Do not use a heading just to make the text appear bigger or stand out. | Don’t skip a heading level from the top down. | Use real HTML heading elements instead of making text bold or large. | . Tip: If you don’t like the sizes of the headings in your content, you should adjust the design of the heading rather than selecting a different heading level. Ask your web developer if needed. This helps with accessibility as well as with content adaptability. Selecting a heading based on size might make a change of theme more difficult. ",
     "url": "/docs/topics/content/headings/#what-are-headings",
     "relUrl": "/docs/topics/content/headings/#what-are-headings"
-  },"342": {
+  },"345": {
     "doc": "Headings",
     "title": "Examples of heading structures",
     "description": "A heading should simply and concisely describe the content that follows.",
     "content": "Your page’s headings might resemble a structure similar to this one on a complex page: . Heading 1 (post title) Heading 2 (major section) Heading 3 (subsection) Heading 2 (additional major section) Heading 3 Heading 4 Heading 3 Heading 4 Heading 2 Heading 3 (post sub-heading) Heading 3 (post sub-heading) . If we use this post as an example, the heading structure for the content looks like this: . Heading 1: Using Headings in the content (main post topic) Heading 2: What are headings? (subsection) Heading 3: Best practices for headings summarized Heading 2: Examples of heading structures (subsection) Heading 2: How to test for a proper heading structure (subsection) Heading 2: Resources (subsection) Heading 3: WCAG Success Criteria for the heading structure heading 3: Other resources . ",
     "url": "/docs/topics/content/headings/#examples-of-heading-structures",
     "relUrl": "/docs/topics/content/headings/#examples-of-heading-structures"
-  },"343": {
+  },"346": {
     "doc": "Headings",
     "title": "How to test for a proper heading structure",
     "description": "A heading should simply and concisely describe the content that follows.",
     "content": "In WordPress, you can check the heading structure in the “Outline” tab. The outline tab is visible after clicking the button “Document Overview” in the top bar of the editor. Use the browser tool HeadingsMap to test the heading structure of an entire web page: . | Headings Map toolbar for Edge | Headings Map toolbar for Chrome | Headings Map toolbar for Firefox | . Note: If you use a headings validation tool, a warning may pop up when the first heading is not an H1. This only applies when your web page needs to comply with WCAG 2 AAA (triple A). The global web standard is WCAG 2 AA (double A) and starting with an H2 (such as in the navigation) is allowed at the AA standard. ",
     "url": "/docs/topics/content/headings/#how-to-test-for-a-proper-heading-structure",
     "relUrl": "/docs/topics/content/headings/#how-to-test-for-a-proper-heading-structure"
-  },"344": {
+  },"347": {
     "doc": "Headings",
     "title": "Resources",
     "description": "A heading should simply and concisely describe the content that follows.",
     "content": "WCAG Success Criteria for the heading structure . Using a meaningful heading structure is necessary to meet the WCAG success criteria: . | WCAG 1.3.1 Info and Relationships (Level A). | WCAG 2.4.6 Headings and Labels (Level AA). | WCAG 2.4.10 Section Headings (Level AAA). | . Related pages in this documentation . | Headings with meaningful structure in the Theme guidelines for the WordPress accessibility-ready program. | Heading structure in theme development in Standards and best practice, Frontend code. | . Other resources . | How to Properly Use Heading Tags in WordPress (H1-H6 Explained) by WPBeginner. | Accessible heading structure by Rian Rietveld on the A11y Project. | Headings and why you should use them by Brendan Reid on Yoast. | . ",
     "url": "/docs/topics/content/headings/#resources",
     "relUrl": "/docs/topics/content/headings/#resources"
-  },"345": {
+  },"348": {
     "doc": "Headings",
     "title": "Headings",
     "description": "A heading should simply and concisely describe the content that follows.",
     "content": " ",
     "url": "/docs/topics/content/headings/",
     "relUrl": "/docs/topics/content/headings/"
-  },"346": {
+  },"349": {
     "doc": "Tables in the content",
     "title": "Tables in the content",
     "description": "How to add a table to the content in an accessible way.",
     "content": "When you want to show information in a structured way, a table made up of rows and columns is a clear way to present your data. How do you do this so that everyone understands the information? . Important to make the data understandable for users that rely on assistive technology like a screen reader: . | Make sure you use a real HTML table and not, for example, spaces or other dividers to separate the data. | Use table headers to describe the columns and rows. | If possible, give the table a caption to describe the purpose of the table. If that is not possible, add a heading just above the table with a heading level that fits within the heading structure of the page. | . How to create tables in frontend development is addressed in the “Frontend code” section Tables in code. The cities of WordCamp Europe | Year | City | Country | . | 2026 | Kraków | Poland | . | 2025 | Basel | Switzerland | . | 2024 | Turin | Italy | . Entering the table, the caption is announced, then the table headers, and then with each cell the header is repeated with the cell data. In the table above “The cities of WordCamp Europe” is the caption. “Year”, “City”, and “Country” are the table headers. Watch the video “A table announced in VoiceOver” on YouTube. When designing the structure of a table, keep in mind: when a complex table is hard to make accessible, it’s probably also hard to understand for every reader. It’s sometimes best to split up a complex table into multiple tables or use a different structure, such as unordered lists. Try to display the data as simply as possible, always keeping your reader in mind. Warning: Using a table only for layout and not for displaying data makes the content hard to understand for screen reader users. It is actually a WCAG violation to use a table for layout only. See WCAG 1.3.1 Info and Relationships. ",
     "url": "/docs/topics/content/tables/",
     "relUrl": "/docs/topics/content/tables/"
-  },"347": {
+  },"350": {
     "doc": "Tables in the content",
     "title": "The table block in WordPress Admin",
     "description": "How to add a table to the content in an accessible way.",
     "content": "With the default Table block you can create simple accessible tables. This example is created with WordPress 7.1. Step 1. When editing or adding a post, search for the table block and select it. Step 2. Select how many columns and rows you want in the table and add the table to the content. Step 3. Give the table a sort heading that describes the purpose of the table. Step 4. Select the table block and select with the options: Header section. Step 5. Fill in the table headers and the cells. Step 6. Save the post and check the table on the webpage . Read Table block in the WordPress documentation for more information about how to use the Table block in the Admin read. These are the current options to create an accessible table in the WordPress Admin. If you want more, try out one of the plugins that can add more features to the table block, like row headers and captions. Before using a plugin, make sure it creates accessible tables in the website. You can test this by using a test tool like the WAVE Browser Extension on the webpage with the table. Work is currently underway to improve and enhance the table block in the WordPress Admin. You can follow this in the GitHub issues labeled Block Table. There are plans for expanding the capabilities of the table block, assistance is welcome in making this happen. ",
     "url": "/docs/topics/content/tables/#the-table-block-in-wordpress-admin",
     "relUrl": "/docs/topics/content/tables/#the-table-block-in-wordpress-admin"
-  },"348": {
+  },"351": {
     "doc": "Tables in the content",
     "title": "Tables copied from other sources",
     "description": "How to add a table to the content in an accessible way.",
     "content": "Tables copied from spreadsheets or other applications can look correct while missing the structure that assistive technologies need. Bold text or visual formatting does not make a row a table header, and a screenshot of a table is not accessible table data. When you paste a table into WordPress, check that it has a real header row. If the first row contains column headings but is not marked as a header, recreate the table with the Table block, enable the Header section, and enter the headings there. If the table was pasted as an image or screenshot, recreate it as a real table instead of using the image as a replacement. For complex tables, consider simplifying the data or splitting it into several smaller tables. This makes the relationships between headers and data clearer for everyone, especially people using screen readers. See the Table block documentation and the W3C Tables Tutorial for more information. ",
     "url": "/docs/topics/content/tables/#tables-copied-from-other-sources",
     "relUrl": "/docs/topics/content/tables/#tables-copied-from-other-sources"
-  },"349": {
+  },"352": {
     "doc": "Tables in the content",
     "title": "Resources",
     "description": "How to add a table to the content in an accessible way.",
     "content": "Related WCAG success criteria for tables . | 1.3.1 Info and Relationships (Level A). | 1.3.2 Meaningful Sequence (Level A). | . Related pages in this documentation . | Tables in frontend development in Frontend code. | Semantic HTML in Frontend code. | . Other resources . | Creating Accessible Tables, by WebAIM. | Tables Tutorial, by the W3C. | How to Create Tables in WordPress Using the Block Editor, Plugins, and External Sources, by Jordana Alexandrea on Hostinger. | . ",
     "url": "/docs/topics/content/tables/#resources",
     "relUrl": "/docs/topics/content/tables/#resources"
-  },"350": {
-    "doc": "Digital documents",
-    "title": "Digital documents",
-    "description": "Similar accessibility rules apply to both digital documents and web pages.  When you add a digital document as a download to your content, users must be able to access and read it.",
-    "content": "“Digital documents” refers to all digital documents that are not rendered as web pages. When you add a digital document as a download to your content, users must be able to access and read it. Note: This website is primarily about web accessibility. In this page we briefly explain what is important for PDFs (Portable Document Format) and point you to resources specialized in accessibility for digital documents. All WCAG success criteria for web content also apply for digital documents if they are included in a website that needs to comply to WCAG. Additionally, for digital documents, the W3C publishes the WCAG2ICT: Guidance on Applying WCAG 2 to Non-Web Information and Communications Technologies. The best advice is to avoid publishing important information only in digital downloads. A webpage is much easier to make accessible than a PDF. If you must, aim for the best of both worlds: publish the information on the website and also provide the PDF as a download. Then the user has a choice. ",
-    "url": "/docs/topics/content/docs/",
-    "relUrl": "/docs/topics/content/docs/"
-  },"351": {
-    "doc": "Digital documents",
-    "title": "Accessible PDFs in short",
-    "description": "Similar accessibility rules apply to both digital documents and web pages.  When you add a digital document as a download to your content, users must be able to access and read it.",
-    "content": "PDFs (Portable Document Format) are often referred to as tagged PDFs. Similar accessibility rules apply for PDFs as for HTML documents: . | headings structure. | appropriate link texts. | color contrast. | alternative text for images. | . What is a tagged PDF? . PDF tags are the semantic content marks and indicate the logical document structure and reading order. They are similar to HTML tags but are not identical. In a source document created using common platforms like Microsoft Word or Adobe InDesign, you are able to set the tag structure. If you use document styles to set headings, rather than changing the font and sizes manually, then PDF tags will be set in the resulting document. General content will be inside &lt;p&gt; tags. It is also important to format your lists and tables correctly to get the best results while exporting your PDF. Export as accessible PDF . The list of software which is able to export a PDF is quite long. In the export settings of your software, you should watch for an option which is called Tagged PDF or similar. | Create accessible PDFs by Microsoft. | Create and verify PDF accessibility (Acrobat Pro) by Adobe for Acrobat Pro. | . Note: Google Docs doesn’t support the export of a tagged and accessible PDF natively; they will require the help of a plugin. ",
-    "url": "/docs/topics/content/docs/#accessible-pdfs-in-short",
-    "relUrl": "/docs/topics/content/docs/#accessible-pdfs-in-short"
-  },"352": {
-    "doc": "Digital documents",
-    "title": "Resources",
-    "description": "Similar accessibility rules apply to both digital documents and web pages.  When you add a digital document as a download to your content, users must be able to access and read it.",
-    "content": "WCAG Success Criteria for digital documents . | WCAG success criteria for web content. | Guidance on Applying WCAG 2 to Non-Web Information and Communications Technologies. | . Other resources . | PDF Accessibility on WebAIM. | PDF/UA in a Nutshell by the PDF association. | Techniques for Accessible PDF by the PDF Association. | Create accessible PDFs by Microsoft. | PDF Accessibility Overview by Adobe. | Create and verify PDF accessibility by Adobe for Acrobat Pro. | Tagged PDF by Tagged PDF. | . ",
-    "url": "/docs/topics/content/docs/#resources",
-    "relUrl": "/docs/topics/content/docs/#resources"
   },"353": {
     "doc": "Content and images",
     "title": "Content and images",
