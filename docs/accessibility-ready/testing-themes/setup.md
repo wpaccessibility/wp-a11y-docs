@@ -75,23 +75,21 @@ After creating the site, you need to install and setup the theme for testing. He
 
 #### Configuring the theme
 
-Once the theme is active, you need to configure the theme content for testing. The following steps assume you're starting with our InstaWP template content, in which case the setup work should be minimal.
+Once the theme is active, you need to configure the theme for testing. These steps assume you're starting with our InstaWP template content, in which case the setup work should be minimal.
+
+Setup is different for block themes and classic themes. To ease setup, the InstaWP site uses the plugin "[Classic Menu in Navigation Block](https://wordpress.org/plugins/classic-menu-in-navigation-block/)" so that navigation blocks can use classic menus. Follow the instructions in the plugin's Frequently Asked Questions section "How does it work?" to setup menus in block themes.
 
 After activating the theme, do the following:
 
 1. If prompted to install "required" plugins, install and activate those plugins.
 2. If prompted to import demo content, import the content. Important: Add demo content to the existing content rather than overwriting it.
-3. Set up the menus:
+3. Setup the menus:
     1. Set the primary menu in the header to the menu named "Primary".
     2. If a "mobile" menu exists, also assign the Primary menu to this menu area.
     3. If a footer or other menu area exists, assign the "Social menu" or "All Pages Flat" menu to these areas.
-4. Set up the Block Patterns page:
+4. Check the Block Patterns page:
     1. Go to the Block Patterns page (`/accessibility-ready-test-pages/block-patterns/`).
-    2. Edit the Block Patterns page.
-    3. In the editing screen, click the Block inserter (+) in the top-left corner.
-    4. Click the Patterns tab.
-    5. Insert all available patterns into the page. Do not change any content or settings for the patterns.
-    6. Save the page.
+    2. Patterns should be automatically rendered on this page - verify that the patterns page displays the theme's block patterns.
 5. Configure any other available settings.
     1. If the theme supports the Customizer, open the Customizer and check for theme settings that need to be configured.
     2. Check for a theme settings page and enable settings there as needed.
@@ -102,7 +100,7 @@ Examples of other settings you may need to enable in the theme Customizer or set
 * Add related posts below content on post single.
 * Adding URLs to fields for social media profiles.
 
-Note: Each theme is different so the exact configuration process will vary by theme. Use these steps to guide you, however you may need to do something different if prompted by the theme. Ultimately the goal is to configure the theme in a way that is representative of how a typical website owner might configure it and to cover as many of the possible settings as is reasonably possible.
+Note: Each theme is different so the exact configuration process will vary by theme. Use these steps to guide you, but you may need to do something different if prompted by the theme. Ultimately the goal is to configure the theme in a way that is representative of how a typical website owner might configure it and to cover as many of the possible settings as is reasonably possible.
 
 ## Creating the report
 
