@@ -3,11 +3,11 @@
 # Run manually from https://github.com/wpaccessibility/wp-a11y-docs/ (workflow "Open PR
 # in accessibility-handbook to sync the documentation").
 # This workflow creates a PR in the fork wpaccessibility/accessibility-handbook taken from WordPress/accessibility-handbook.
-# After creation of the PR in the fork you can use the PR to create a PR on WordPress/accessibility-handbook and merg the changes there in the handbook.
+# After creation of the PR in the fork you can use the PR to create a PR on WordPress/accessibility-handbook and merge the changes there in the handbook.
 #
 # Steps:
-# - Open a PR on wpaccessibility/accessibility-handbook.
-# - Copy the relevant documentation into the PR.
+# - Base the sync branch on WordPress/accessibility-handbook main (not on the fork's main).
+# - Copy the relevant documentation into the branch.
 # - Replace {{site.baseurl}} with a hardcoded url and remove all kramdown.
 # - Copy and add the handbook-manifest.json from the url
 #   wpaccessibility.org/assets/manifest/handbook-manifest.json.
@@ -46,6 +46,17 @@ jobs:
           repository: wpaccessibility/accessibility-handbook
           token: ${{ secrets.TARGET_REPO_TOKEN }}
           path: target
+          fetch-depth: 0   # full history: a shallow base cannot be force-pushed safely
+
+      - name: Base sync branch on upstream main
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd target
+          git remote add upstream https://github.com/WordPress/accessibility-handbook.git 2>/dev/null \
+            || git remote set-url upstream https://github.com/WordPress/accessibility-handbook.git
+          git fetch --no-tags upstream main:refs/remotes/upstream/main
+          git checkout -B sync-from-source upstream/main
 
       - name: Copy and modify content
         shell: bash
@@ -96,9 +107,7 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          # Create/switch the branch BEFORE staging, so everything is staged on it.
-          git checkout -B sync-from-source
-
+          # Branch already exists from "Base sync branch on upstream main".
           git add -A
           if git diff --cached --quiet; then
             echo "No changes to commit"
