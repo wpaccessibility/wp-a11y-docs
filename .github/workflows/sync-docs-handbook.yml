@@ -1,0 +1,126 @@
+# GitHub Workflow for synchronizing the accessibility documentation on wpaccessibility.org
+# with developer.wordpress.org/accessibility.
+# Run manually from https://github.com/wpaccessibility/wp-a11y-docs/ (workflow "Open PR
+# in accessibility-handbook to sync the documentation").
+# This workflow creates a PR in the fork wpaccessibility/accessibility-handbook taken from WordPress/accessibility-handbook.
+# After creation of the PR in the fork you can use the PR to create a PR on WordPress/accessibility-handbook and merg the changes there in the handbook.
+#
+# Steps:
+# - Open a PR on wpaccessibility/accessibility-handbook.
+# - Copy the relevant documentation into the PR.
+# - Replace {{site.baseurl}} with a hardcoded url and remove all kramdown.
+# - Copy and add the handbook-manifest.json from the url
+#   wpaccessibility.org/assets/manifest/handbook-manifest.json.
+#
+# Requirements:
+# - TARGET_REPO_TOKEN (fine-grained PAT, resource owner rianrietveld) must be set as an
+#   Actions secret in wpaccessibility/wp-a11y-docs — the only repo that runs this workflow.
+# - The PAT must have "Only select repositories" -> wpaccessibility/accessibility-handbook,
+#   with Contents: Read and write, Pull requests: Read and write, Metadata: Read.
+# - vars.JSON_SOURCE_URL must be set in wpaccessibility/wp-a11y-docs > Settings > Variables > Actions > Repository variables.
+# - The token expires after one year; regenerate it and update the secret.
+
+name: Open PR in accessibility-handbook to sync the documentation
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: sync-accessibility-handbook
+  cancel-in-progress: false
+
+jobs:
+  open-pr:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read   # GITHUB_TOKEN only — TARGET_REPO_TOKEN is a PAT with its own scopes.
+    steps:
+      - name: Check out source repo
+        uses: actions/checkout@v4
+        with:
+          path: source
+
+      - name: Check out target repo
+        uses: actions/checkout@v4
+        with:
+          repository: wpaccessibility/accessibility-handbook
+          token: ${{ secrets.TARGET_REPO_TOKEN }}
+          path: target
+
+      - name: Copy and modify content
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          cp -R source/index.md target/index.md
+          cp -R source/docs/accessibility-ready/. target/accessibility-ready/
+          cp -R source/docs/disclaimer/. target/disclaimer/
+          cp -R source/docs/start/. target/start/
+          cp -R source/docs/testing/. target/testing/
+          cp -R source/docs/topics/. target/topics/
+
+          find target -type f -name '*.md' -exec sed -i \
+            -e 's|{{site.baseurl}}/assets|https://wpaccessibility.org/assets|g' \
+            -e 's|{{site.baseurl}}/docs|https://developer.wordpress.org/accessibility|g' \
+            -e 's|{{site.baseurl}}/disclaimer|https://developer.wordpress.org/accessibility/disclaimer|g' \
+            -e 's|{: \.resource-h3}||g' \
+            -e 's|{: \.lead}||g' \
+            -e 's|<video[^>]*data-youtube-id="[^"]*"[^>]*></video>||g' \
+            -e 's|](/docs/|](https://developer.wordpress.org/accessibility/|g' \
+            {} +
+
+          find target -type f -name '*.md' -exec perl -0pi -e \
+            's/\A---\r?\n.*?\r?\n---\r?\n?//s; s/\A(?:\r?\n)+//' {} +
+
+          # Fail loudly if Liquid/kramdown markup survived the rewrite.
+          if grep -rIn -E '\{\{|\{%|\{:' target --include='*.md'; then
+            echo "Unreplaced template markup found (see above)." >&2
+            exit 1
+          fi
+
+      - name: Add handbook-manifest.json
+        env:
+          SOURCE_URL: ${{ vars.JSON_SOURCE_URL }}  # set in Settings > Variables > Actions > Repository variables.
+        run: |
+          set -euo pipefail
+          : "${SOURCE_URL:?vars.JSON_SOURCE_URL is not set}"
+          curl -fsSL --retry 3 --retry-delay 5 -o /tmp/handbook-manifest.json "$SOURCE_URL"
+          jq empty /tmp/handbook-manifest.json
+          install -Dm644 /tmp/handbook-manifest.json target/manifest/handbook-manifest.json
+
+      - name: Push branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd target
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Create/switch the branch BEFORE staging, so everything is staged on it.
+          git checkout -B sync-from-source
+
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "docs: Sync from ${{ github.repository }}@${{ github.sha }}"
+          git push --force origin HEAD:sync-from-source
+
+      - name: Create PR if none exists
+        env:
+          GH_TOKEN: ${{ secrets.TARGET_REPO_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd target
+          existing="$(gh pr list --repo wpaccessibility/accessibility-handbook \
+            --head sync-from-source --state open --json number -q '.[].number')"
+          if [ -n "$existing" ]; then
+            echo "PR #$existing already open — branch updated."
+          else
+            gh pr create --repo wpaccessibility/accessibility-handbook \
+              --base main --head sync-from-source \
+              --title "Sync from ${{ github.repository }}" \
+              --body "Automated update from ${{ github.repository }}@${{ github.sha }}."
+          fi
