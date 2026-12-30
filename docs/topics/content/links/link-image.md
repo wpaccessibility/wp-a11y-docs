@@ -30,7 +30,7 @@ It is not helpful to use the word ‘link’ or 'this link goes to' in your alt 
 </p>
 </div>
 
-<a href="{{site.baseurl}}"><img src="{{site.baseurl}}/assets/images/logo-wa11ypuu.png" alt=""></a>
+<a href="https://wpaccessibility.org"><img src="{{site.baseurl}}/assets/images/logo-wa11ypuu.png" alt=""></a>
 
 The screen reader VoiceOver announces this as: "**Link, link image**". So there is no information about where the link leads.
 
@@ -41,7 +41,7 @@ The screen reader VoiceOver announces this as: "**Link, link image**". So there 
 </div>
 
 With alt text:      
-<a href="{{site.baseurl}}"><img src="{{site.baseurl}}/assets/images/logo-wa11ypuu.png" alt="WP Accessibility Knowledge Base"></a>  
+<a href="https://wpaccessibility.org"><img src="{{site.baseurl}}/assets/images/logo-wa11ypuu.png" alt="WP Accessibility Knowledge Base"></a>  
 
 The screen reader VoiceOver announces this as: "**Link, image, WP Accessibility Knowledge Base**". The user now knows it's a link with an image, and the link leads to the WP Accessibility Knowledge Base.
 
