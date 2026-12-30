@@ -36,12 +36,12 @@ jobs:
       contents: read   # GITHUB_TOKEN only — TARGET_REPO_TOKEN is a PAT with its own scopes.
     steps:
       - name: Check out source repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: source
 
       - name: Check out target repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: wpaccessibility/accessibility-handbook
           token: ${{ secrets.TARGET_REPO_TOKEN }}
