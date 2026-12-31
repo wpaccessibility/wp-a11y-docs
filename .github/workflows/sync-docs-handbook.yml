@@ -3,11 +3,11 @@
 # Run manually from https://github.com/wpaccessibility/wp-a11y-docs/ (workflow "Open PR
 # in accessibility-handbook to sync the documentation").
 # This workflow creates a PR in the fork wpaccessibility/accessibility-handbook taken from WordPress/accessibility-handbook.
-# After creation of the PR in the fork you can use the PR to create a PR on WordPress/accessibility-handbook and merge the changes there in the handbook.
+# After creation of the PR in the fork, you can use the PR to create a PR on WordPress/accessibility-handbook and merge the changes there in the handbook.
 #
-# Steps:
+# The workflow does:
 # - Base the sync branch on WordPress/accessibility-handbook main (not on the fork's main).
-# - Copy the relevant documentation into the branch.
+# - Copy the relevant documentation in the /docs/ directory only into the branch.
 # - Replace {{site.baseurl}} with a hardcoded url and remove all kramdown.
 # - Copy and add the handbook-manifest.json from the url
 #   wpaccessibility.org/assets/manifest/handbook-manifest.json.
@@ -19,6 +19,18 @@
 #   with Contents: Read and write, Pull requests: Read and write, Metadata: Read.
 # - vars.JSON_SOURCE_URL must be set in wpaccessibility/wp-a11y-docs > Settings > Variables > Actions > Repository variables.
 # - The token expires after one year; regenerate it and update the secret.
+#
+# Steps to update the handbook on wordpress.developer.org/accessibility:
+# 1. Go to the fork https://github.com/wpaccessibility/accessibility-handbook.
+# 2. Press Sync fork and update if needed.
+# 3. Go to https://github.com/wpaccessibility/wp-a11y-docs/actions.
+# 4. Select the workflow "Open PR in accessibility-handbook to sync the documentation".
+# 5. Press Run workflow.
+# 6. If the workflow ran successfully go to the fork https://github.com/wpaccessibility/accessibility-handbook
+# 7. Go to the created PR https://github.com/wpaccessibility/accessibility-handbook/tree/sync-from-source
+# 8. Merge the PR into the main branch of https://github.com/wpaccessibility/accessibility-handbook.
+# 9. Press "Contribute" and open a PR on WordPress/accessibility-handbook
+# 10. Ask for a review and after approvement merge the PR into main, the docs are updated.
 
 name: Open PR in accessibility-handbook to sync the documentation
 
@@ -63,7 +75,6 @@ jobs:
         run: |
           set -euo pipefail
 
-          cp -R source/index.md target/index.md
           cp -R source/docs/accessibility-ready/. target/accessibility-ready/
           cp -R source/docs/disclaimer/. target/disclaimer/
           cp -R source/docs/start/. target/start/
