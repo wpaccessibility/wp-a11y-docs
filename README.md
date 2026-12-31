@@ -60,3 +60,10 @@ If you submit code or documentation using a local build:
 
 For more information, see the [How to contribute to this documentation](https://wpaccessibility.org/docs/about/contribute/) guide.
 
+## Synchronize docs with the Dev Hub
+
+The accessibility documentation in this website is synchronized manually with the Accessibility Handbook on the WordPress Dev Hub using a GitHub workflow. To do this you must be a collaborator with "Write" permission in this repository.  
+
+The steps needed for the synchronization are described in the comments of the GitHub workflow [Open PR in accessibility-handbook to sync the documentation](https://github.com/wpaccessibility/wp-a11y-docs/blob/main/.github/workflows/sync-docs-handbook.yml).
+
+
