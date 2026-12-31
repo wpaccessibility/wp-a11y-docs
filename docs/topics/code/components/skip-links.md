@@ -11,7 +11,7 @@ contributors:
 
 # Skip links
 
-Navigation links, search forms, social media links, or other elements commonly appear on the page before the main content. 
+Navigation links, search forms, social media links, or other elements commonly appear on the page before the main content.
 
 When [navigating using the keyboard]({{site.baseurl}}/docs/testing/keyboard), it can be frustrating to get to links or a form in the main content of a page if you need to tab through all these focusable elements on each page. 
 
